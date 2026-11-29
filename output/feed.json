@@ -1,84 +1,83 @@
 {
-  "updatedAt": "2026-11-29T09:26:20Z",
+  "updatedAt": "2026-11-29T18:10:06Z",
   "alerts": [
     {
-      "id": "zaporizhzhia-oblast-danger-1795944192",
-      "regionId": "zaporizhzhia-oblast",
-      "regionName": "Запорожская область",
-      "level": "danger",
-      "summary": "ЛДНР Запорожская область РФ Авиационная ракетно бомбовая опасность",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-11-29T09:23:12Z",
-      "expiresAt": "2026-11-29T13:23:12Z"
-    },
-    {
-      "id": "kherson-oblast-danger-1795943001",
-      "regionId": "kherson-oblast",
-      "regionName": "Херсонская область",
-      "level": "danger",
-      "summary": "Железный Порт, Приморское, Лазурное и близлежащие населенные пункты Херсонская область РФ Тревога по БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-11-29T09:03:21Z",
-      "expiresAt": "2026-11-29T13:03:21Z"
-    },
-    {
-      "id": "crimea-danger-1795940567",
-      "regionId": "crimea",
-      "regionName": "Республика Крым",
-      "level": "danger",
-      "summary": "Ставки, Мирное, Каланчак, Хорлы и близлежащие тревога по БПЛА Хорнет АПП Армянск, Армянск опасность по БПЛА Хорнет",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-11-29T08:22:47Z",
-      "expiresAt": "2026-11-29T12:22:47Z",
-      "locality": "Армянск"
-    },
-    {
-      "id": "belgorod-oblast-danger-1795936576",
-      "regionId": "belgorod-oblast",
-      "regionName": "Белгородская область",
-      "level": "danger",
-      "summary": "Валуйский район Опасность по БПЛА Белгородская область",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-11-29T07:16:16Z",
-      "expiresAt": "2026-11-29T11:16:16Z"
-    },
-    {
-      "id": "bryansk-oblast-danger-1795931342",
+      "id": "bryansk-oblast-danger-1795975707",
       "regionId": "bryansk-oblast",
       "regionName": "Брянская область",
       "level": "danger",
-      "summary": "Кокоревка Брянской области Опасность по БПЛА",
+      "summary": "Выгоничский район Выгоничи Тревога по БПЛА Брянская область",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-11-29T05:49:02Z",
-      "expiresAt": "2026-11-29T09:49:02Z"
+      "timestamp": "2026-11-29T18:08:27Z",
+      "expiresAt": "2026-11-29T22:08:27Z"
     },
     {
-      "id": "primorsky-krai-danger-1795931035",
-      "regionId": "primorsky-krai",
-      "regionName": "Приморский край",
+      "id": "oryol-oblast-danger-1795975545",
+      "regionId": "oryol-oblast",
+      "regionName": "Орловская область",
       "level": "danger",
-      "summary": "Находка. Уважаемые жители Смоленской области! Прошедшей ночью совершена массированная атака вражеских беспилотников на регион. Силами Министерства обороны России сбито 44 БПЛА. Среди населения пострадавших нет, объекты инфраструктуры не повреждены. Выражаю благодарность нашим военным за защиту Смоленской области. Обращаю внимание жителей на необходимость соб",
-      "sourceName": "Василий Анохин",
-      "sourceURL": "https://t.me/anohin67/16769",
-      "timestamp": "2026-11-29T05:43:55Z",
-      "expiresAt": "2026-11-29T09:43:55Z",
-      "locality": "Находка"
+      "summary": "Орловская область Опасность по БПЛА сохраняется Пока единичные фиксации",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-11-29T18:05:45Z",
+      "expiresAt": "2026-11-29T22:05:45Z"
     },
     {
-      "id": "voronezh-oblast-attention-1795932920",
-      "regionId": "voronezh-oblast",
-      "regionName": "Воронежская область",
-      "level": "attention",
-      "summary": "Минувшей ночью в небе над одним городским округом и шестью районами Воронежской области были обнаружены и уничтожены 29 беспилотных летательных аппаратов. В результате атаки в одном из муниципалитетов на юге региона четверым жителям (мужчине и трём женщинам) понадобилась помощь медиков из-за перенесенного стресса. Двоих из них уже отпустили к родственникам. ",
-      "sourceName": "Александр Гусев",
-      "sourceURL": "https://t.me/gusev_36/8035",
-      "timestamp": "2026-11-29T06:15:20Z",
-      "expiresAt": "2026-11-29T10:15:20Z"
+      "id": "zaporizhzhia-oblast-danger-1795975447",
+      "regionId": "zaporizhzhia-oblast",
+      "regionName": "Запорожская область",
+      "level": "danger",
+      "summary": "Черниговка и близлежащие Запорожская область РФ Тревога по БПЛА Соблюдайте меры безопасности",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-11-29T18:04:07Z",
+      "expiresAt": "2026-11-29T22:04:07Z"
+    },
+    {
+      "id": "lnr-danger-1795974913",
+      "regionId": "lnr",
+      "regionName": "Луганская Народная Республика",
+      "level": "danger",
+      "summary": "Старобельск, Новоайдар и близлежащие Тревога по БПЛА ЛНР",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-11-29T17:55:13Z",
+      "expiresAt": "2026-11-29T21:55:13Z"
+    },
+    {
+      "id": "kaluga-oblast-danger-1795973576",
+      "regionId": "kaluga-oblast",
+      "regionName": "Калужская область",
+      "level": "danger",
+      "summary": "Калужская область Опасность по БПЛА",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-11-29T17:32:56Z",
+      "expiresAt": "2026-11-29T21:32:56Z"
+    },
+    {
+      "id": "smolensk-oblast-danger-1795970828",
+      "regionId": "smolensk-oblast",
+      "regionName": "Смоленская область",
+      "level": "danger",
+      "summary": "Смоленская область, Калужская область - опасность по БПЛА. 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-11-29T16:47:08Z",
+      "expiresAt": "2026-11-29T20:47:08Z"
+    },
+    {
+      "id": "kherson-oblast-danger-1795970693",
+      "regionId": "kherson-oblast",
+      "regionName": "Херсонская область",
+      "level": "danger",
+      "summary": "Скадовск И близлежащие Опасность по БПЛА Херсонская область РФ",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-11-29T16:44:53Z",
+      "expiresAt": "2026-11-29T20:44:53Z",
+      "locality": "Скадовск"
     }
   ]
 }
