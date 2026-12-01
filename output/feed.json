@@ -1,128 +1,118 @@
 {
-  "updatedAt": "2026-11-30T21:42:22Z",
+  "updatedAt": "2026-12-01T10:15:26Z",
   "alerts": [
     {
-      "id": "zaporizhzhia-oblast-danger-1796074757",
-      "regionId": "zaporizhzhia-oblast",
-      "regionName": "Запорожская область",
-      "level": "danger",
-      "summary": "Кириловка и близлежащие Тревога по БПЛА Запорожская область РФ",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-11-30T21:39:17Z",
-      "expiresAt": "2026-12-01T01:39:17Z"
-    },
-    {
-      "id": "oryol-oblast-danger-1796074540",
-      "regionId": "oryol-oblast",
-      "regionName": "Орловская область",
-      "level": "danger",
-      "summary": "Орловская область, тревога по БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-11-30T21:35:40Z",
-      "expiresAt": "2026-12-01T01:35:40Z"
-    },
-    {
-      "id": "bryansk-oblast-danger-1796074444",
+      "id": "bryansk-oblast-danger-1796119986",
       "regionId": "bryansk-oblast",
       "regionName": "Брянская область",
       "level": "danger",
-      "summary": "Очередная группа БПЛА от Гг Брянской области. Меры безопасности",
+      "summary": "Брянская область Опасность по БПЛА сохраняется",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-11-30T21:34:04Z",
-      "expiresAt": "2026-12-01T01:34:04Z"
+      "timestamp": "2026-12-01T10:13:06Z",
+      "expiresAt": "2026-12-01T14:13:06Z"
     },
     {
-      "id": "kherson-oblast-danger-1796074263",
-      "regionId": "kherson-oblast",
-      "regionName": "Херсонская область",
-      "level": "danger",
-      "summary": "Геническ и близлежащие, тревога по БПЛА Херсонская область РФ",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-11-30T21:31:03Z",
-      "expiresAt": "2026-12-01T01:31:03Z",
-      "locality": "Геническ"
-    },
-    {
-      "id": "kursk-oblast-danger-1796072509",
-      "regionId": "kursk-oblast",
-      "regionName": "Курская область",
-      "level": "danger",
-      "summary": "От Трояново в направлении Студенок опасность по БПЛА Курская область",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-11-30T21:01:49Z",
-      "expiresAt": "2026-12-01T01:01:49Z"
-    },
-    {
-      "id": "crimea-danger-1796070401",
+      "id": "crimea-danger-1796119497",
       "regionId": "crimea",
       "regionName": "Республика Крым",
       "level": "danger",
-      "summary": "Запад Северо-запад Республика Крым опасность по БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-11-30T20:26:41Z",
-      "expiresAt": "2026-12-01T00:26:41Z"
+      "summary": "На территории Крыма действует запрет на распространение фото- и видеоматериалов, географических координат и иных данных о работе систем противовоздушной обороны, последствиях применения беспилотных летательных аппаратов и других чрезвычайных происшествиях 📝 Соответствующий указ принят с целью обеспечения общественной безопасности, охраны военных, важных госу",
+      "sourceName": "Правительство Республики Крым",
+      "sourceURL": "https://t.me/rk_gov/51520",
+      "timestamp": "2026-12-01T10:04:57Z",
+      "expiresAt": "2026-12-01T14:04:57Z"
     },
     {
-      "id": "belgorod-oblast-danger-1796067392",
+      "id": "belgorod-oblast-danger-1796119354",
       "regionId": "belgorod-oblast",
       "regionName": "Белгородская область",
       "level": "danger",
-      "summary": "Новая Таволжанка И близлежащие Тревога по БПЛА Шебенский МО Белгородская область",
+      "summary": "Шебекино Тревога по БПЛА Белгородская область",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-11-30T19:36:32Z",
-      "expiresAt": "2026-11-30T23:36:32Z"
+      "timestamp": "2026-12-01T10:02:34Z",
+      "expiresAt": "2026-12-01T14:02:34Z",
+      "locality": "Шебекино"
     },
     {
-      "id": "dnr-danger-1796066102",
+      "id": "dnr-danger-1796118954",
       "regionId": "dnr",
       "regionName": "Донецкая Народная Республика",
       "level": "danger",
-      "summary": "Донецк и близлежащие Опасность по БПЛА ДНР",
+      "summary": "Горловка и близлежащие Опасность по БПЛА и ФПВ сохраняется, ещё фиксации ДНР",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-11-30T19:15:02Z",
-      "expiresAt": "2026-11-30T23:15:02Z",
-      "locality": "Донецк"
+      "timestamp": "2026-12-01T09:55:54Z",
+      "expiresAt": "2026-12-01T13:55:54Z",
+      "locality": "Горловка"
     },
     {
-      "id": "smolensk-oblast-attention-1796074768",
+      "id": "zaporizhzhia-oblast-danger-1796118600",
+      "regionId": "zaporizhzhia-oblast",
+      "regionName": "Запорожская область",
+      "level": "danger",
+      "summary": "Участок трассы Р 280 Луначарское Бердянское Осипенко Опасность по БПЛА Высокая активность Запорожская область РФ",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-01T09:50:00Z",
+      "expiresAt": "2026-12-01T13:50:00Z"
+    },
+    {
+      "id": "kursk-oblast-danger-1796117981",
+      "regionId": "kursk-oblast",
+      "regionName": "Курская область",
+      "level": "danger",
+      "summary": "Курская область и близлежащие Авиационно ракетно бомбовая опасность",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-01T09:39:41Z",
+      "expiresAt": "2026-12-01T13:39:41Z"
+    },
+    {
+      "id": "kherson-oblast-danger-1796115094",
+      "regionId": "kherson-oblast",
+      "regionName": "Херсонская область",
+      "level": "danger",
+      "summary": "Новоалексеевка и близлежащие Тревога по БПЛА Хорнет Херсонская область РФ",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-01T08:51:34Z",
+      "expiresAt": "2026-12-01T12:51:34Z"
+    },
+    {
+      "id": "lnr-danger-1796107004",
+      "regionId": "lnr",
+      "regionName": "Луганская Народная Республика",
+      "level": "danger",
+      "summary": "Лисичанска, Северодонецк ЛНР тревога по БПЛА на электротяге",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-01T06:36:44Z",
+      "expiresAt": "2026-12-01T10:36:44Z",
+      "locality": "Северодонецк"
+    },
+    {
+      "id": "smolensk-oblast-danger-1796106421",
+      "regionId": "smolensk-oblast",
+      "regionName": "Смоленская область",
+      "level": "danger",
+      "summary": "Уважаемые жители Смоленской области! Прошедшей ночью силами Министерства обороны России сбито 29 вражеских БПЛА. Среди населения пострадавших нет, объекты инфраструктуры не получили повреждений. Спасибо нашим военным за защиту Смоленской области. Прошу жителей соблюдать меры безопасности. При обнаружении обломков беспилотников не приближайтесь к ним, сообщит",
+      "sourceName": "Василий Анохин",
+      "sourceURL": "https://t.me/anohin67/16831",
+      "timestamp": "2026-12-01T06:27:01Z",
+      "expiresAt": "2026-12-01T10:27:01Z"
+    },
+    {
+      "id": "smolensk-oblast-attention-1796118017",
       "regionId": "smolensk-oblast",
       "regionName": "Смоленская область",
       "level": "attention",
-      "summary": "Десногорск Угранский район Дорогобужский район Сафоновский район Рославльский район Починковский район Хиславичский район Шумячский район Смоленский район Руднянский район Краснинский район Глинковский район Смоленская область Фиксации групп БПЛА",
+      "summary": "Смоленская область внимание по бпла",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-11-30T21:39:28Z",
-      "expiresAt": "2026-12-01T01:39:28Z"
-    },
-    {
-      "id": "kaluga-oblast-attention-1796074704",
-      "regionId": "kaluga-oblast",
-      "regionName": "Калужская область",
-      "level": "attention",
-      "summary": "Спас-Деменский район Куйбышевский район Сухиничский район Людиновский район Калужская область Фиксации БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-11-30T21:38:24Z",
-      "expiresAt": "2026-12-01T01:38:24Z"
-    },
-    {
-      "id": "tula-oblast-attention-1796074532",
-      "regionId": "tula-oblast",
-      "regionName": "Тульская область",
-      "level": "attention",
-      "summary": "Тульская область внимание по бпла",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-11-30T21:35:32Z",
-      "expiresAt": "2026-12-01T01:35:32Z"
+      "timestamp": "2026-12-01T09:40:17Z",
+      "expiresAt": "2026-12-01T13:40:17Z"
     }
   ]
 }
