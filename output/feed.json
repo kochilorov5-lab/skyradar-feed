@@ -1,105 +1,97 @@
 {
-  "updatedAt": "2026-12-04T07:11:34Z",
+  "updatedAt": "2026-12-04T16:05:54Z",
   "alerts": [
     {
-      "id": "kherson-oblast-danger-1796368056",
-      "regionId": "kherson-oblast",
-      "regionName": "Херсонская область",
-      "level": "danger",
-      "summary": "Чаплинка и близлежащие опасность по БПЛА Херсонская область РФ",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-04T07:07:36Z",
-      "expiresAt": "2026-12-04T11:07:36Z"
-    },
-    {
-      "id": "sevastopol-danger-1796367797",
-      "regionId": "sevastopol",
-      "regionName": "Севастополь",
-      "level": "danger",
-      "summary": "Коротко о главном: За минувшие сутки наши военные нейтрализовали над Севастополем девять вражеских беспилотников. Люди во время атак не пострадали, инфраструктура не повреждена. Спасибо нашим защитникам. ✅ Оперативные штабы. По моему поручению в Севастополе начали работу оперативные штабы по вопросам электроснабжения . Они открыты на базе 4 администраций рай",
-      "sourceName": "Михаил Развожаев",
-      "sourceURL": "https://t.me/razvozhaev/25502",
-      "timestamp": "2026-12-04T07:03:17Z",
-      "expiresAt": "2026-12-04T11:03:17Z"
-    },
-    {
-      "id": "dnr-danger-1796367103",
-      "regionId": "dnr",
-      "regionName": "Донецкая Народная Республика",
-      "level": "danger",
-      "summary": "Донецк, Макеевка и близлежащие Опасность по БПЛА ДНР Особое внимание на дорогах!",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-04T06:51:43Z",
-      "expiresAt": "2026-12-04T10:51:43Z",
-      "locality": "Макеевка, Донецк"
-    },
-    {
-      "id": "crimea-danger-1796365916",
-      "regionId": "crimea",
-      "regionName": "Республика Крым",
-      "level": "danger",
-      "summary": "Бакальская коса Славное, Аврора и близлежащие Республика Крым С моря тревога по БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-04T06:31:56Z",
-      "expiresAt": "2026-12-04T10:31:56Z"
-    },
-    {
-      "id": "belgorod-oblast-danger-1796365731",
-      "regionId": "belgorod-oblast",
-      "regionName": "Белгородская область",
-      "level": "danger",
-      "summary": "Майский Белгородского района Опасность по БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-04T06:28:51Z",
-      "expiresAt": "2026-12-04T10:28:51Z"
-    },
-    {
-      "id": "crimea-danger-1796364922",
-      "regionId": "crimea",
-      "regionName": "Республика Крым",
-      "level": "danger",
-      "summary": "⚡ Ночью дежурными средствами ПВО над Крымом, Черным и Азовским морями, а также регионами России уничтожено 332 БПЛА — Минобороны РФ #РеспубликаКрым | Читайте нас в МАХ",
-      "sourceName": "Правительство Республики Крым",
-      "sourceURL": "https://t.me/rk_gov/51642",
-      "timestamp": "2026-12-04T06:15:22Z",
-      "expiresAt": "2026-12-04T10:15:22Z"
-    },
-    {
-      "id": "zaporizhzhia-oblast-danger-1796364572",
+      "id": "zaporizhzhia-oblast-danger-1796397789",
       "regionId": "zaporizhzhia-oblast",
       "regionName": "Запорожская область",
       "level": "danger",
-      "summary": "Трасса Р280 Приазовское Приморск Луначарское Осипенко Опасность по БПЛА Запорожская область РФ",
+      "summary": "Трасса Мелитополь - Акимовка Тревога по БПЛА Запорожская область РФ",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-04T06:09:32Z",
-      "expiresAt": "2026-12-04T10:09:32Z"
+      "timestamp": "2026-12-04T15:23:09Z",
+      "expiresAt": "2026-12-04T19:23:09Z",
+      "locality": "Мелитополь"
     },
     {
-      "id": "voronezh-oblast-danger-1796360992",
+      "id": "krasnodar-krai-danger-1796397779",
+      "regionId": "krasnodar-krai",
+      "regionName": "Краснодарский край",
+      "level": "danger",
+      "summary": "г.Анапа, г.Новороссийск, г.Сочи, Туапскийский МО, Абинский район, Крымский район, Темрюкский район, Мостовской район, Краснодарский край - опасность по БПЛА. 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-04T15:22:59Z",
+      "expiresAt": "2026-12-04T19:22:59Z",
+      "locality": "Новороссийск, Анапа, Сочи"
+    },
+    {
+      "id": "voronezh-oblast-danger-1796397148",
       "regionId": "voronezh-oblast",
       "regionName": "Воронежская область",
       "level": "danger",
-      "summary": "Отбой опасности атаки БПЛА в регионе! Минувшей ночью в небе над двумя районами Воронежской области были обнаружены и уничтожены 16 беспилотных летательных аппаратов. По предварительным данным, пострадавших и разрушений нет.",
+      "summary": "Отбой опасности атаки БПЛА в регионе!",
       "sourceName": "Александр Гусев",
-      "sourceURL": "https://t.me/gusev_36/8097",
-      "timestamp": "2026-12-04T05:09:52Z",
-      "expiresAt": "2026-12-04T09:09:52Z"
+      "sourceURL": "https://t.me/gusev_36/8105",
+      "timestamp": "2026-12-04T15:12:28Z",
+      "expiresAt": "2026-12-04T19:12:28Z"
     },
     {
-      "id": "rostov-oblast-attention-1796356426",
-      "regionId": "rostov-oblast",
-      "regionName": "Ростовская область",
-      "level": "attention",
-      "summary": "Минувшей ночью в ходе отражения воздушной атаки на Ростовскую область более 80 БПЛА уничтожены 4 районах области: Верхнедонском, Миллеровском, Чертковском, Шолоховском. Информация о пострадавших и разрушениях на земле не поступала. Будет уточняться. ‼️ На Дону продолжает действовать запрет на фото- и видеосъемку беспилотных атак, а также размещение такой инф",
-      "sourceName": "Юрий Слюсарь",
-      "sourceURL": "https://t.me/Yuri_Slusar/8129",
-      "timestamp": "2026-12-04T03:53:46Z",
-      "expiresAt": "2026-12-04T07:53:46Z"
+      "id": "adygea-danger-1796396078",
+      "regionId": "adygea",
+      "regionName": "Республика Адыгея",
+      "level": "danger",
+      "summary": "Краснодарский край Республика Адыгея Опасность по БПЛА",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-04T14:54:38Z",
+      "expiresAt": "2026-12-04T18:54:38Z"
+    },
+    {
+      "id": "crimea-danger-1796395472",
+      "regionId": "crimea",
+      "regionName": "Республика Крым",
+      "level": "danger",
+      "summary": "Джанкой и близлежащие, тревога по БПЛА Соблюдаем меры безопасности. Республика Крым.",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-04T14:44:32Z",
+      "expiresAt": "2026-12-04T18:44:32Z",
+      "locality": "Джанкой"
+    },
+    {
+      "id": "dnr-danger-1796390860",
+      "regionId": "dnr",
+      "regionName": "Донецкая Народная Республика",
+      "level": "danger",
+      "summary": "Трасса Бердянск - Урзуф - Мариуполь Тревога по БПЛА",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-04T13:27:40Z",
+      "expiresAt": "2026-12-04T17:27:40Z",
+      "locality": "Мариуполь"
+    },
+    {
+      "id": "voronezh-oblast-danger-1796387881",
+      "regionId": "voronezh-oblast",
+      "regionName": "Воронежская область",
+      "level": "danger",
+      "summary": "Внимание! Уважаемые жители Воронежской области, на территории региона вновь объявлена опасность атаки БПЛА. Зайдите в помещение, отойдите от окон. Если увидели БПЛА — сразу уходите из зоны его видимости и позвоните по телефону 112.",
+      "sourceName": "Александр Гусев",
+      "sourceURL": "https://t.me/gusev_36/8104",
+      "timestamp": "2026-12-04T12:38:01Z",
+      "expiresAt": "2026-12-04T16:38:01Z"
+    },
+    {
+      "id": "oryol-oblast-danger-1796387877",
+      "regionId": "oryol-oblast",
+      "regionName": "Орловская область",
+      "level": "danger",
+      "summary": "Орловская область, Воронежская область - опасность по БПЛА. 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-04T12:37:57Z",
+      "expiresAt": "2026-12-04T16:37:57Z"
     }
   ]
 }
