@@ -1,97 +1,115 @@
 {
-  "updatedAt": "2026-12-04T16:05:54Z",
+  "updatedAt": "2026-12-05T04:29:33Z",
   "alerts": [
     {
-      "id": "zaporizhzhia-oblast-danger-1796397789",
-      "regionId": "zaporizhzhia-oblast",
-      "regionName": "Запорожская область",
+      "id": "bryansk-oblast-danger-1796444731",
+      "regionId": "bryansk-oblast",
+      "regionName": "Брянская область",
       "level": "danger",
-      "summary": "Трасса Мелитополь - Акимовка Тревога по БПЛА Запорожская область РФ",
+      "summary": "Брянская область Ракетная опасность",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-04T15:23:09Z",
-      "expiresAt": "2026-12-04T19:23:09Z",
-      "locality": "Мелитополь"
+      "timestamp": "2026-12-05T04:25:31Z",
+      "expiresAt": "2026-12-05T08:25:31Z"
     },
     {
-      "id": "krasnodar-krai-danger-1796397779",
-      "regionId": "krasnodar-krai",
-      "regionName": "Краснодарский край",
+      "id": "arkhangelsk-oblast-danger-1796443616",
+      "regionId": "arkhangelsk-oblast",
+      "regionName": "Архангельская область",
       "level": "danger",
-      "summary": "г.Анапа, г.Новороссийск, г.Сочи, Туапскийский МО, Абинский район, Крымский район, Темрюкский район, Мостовской район, Краснодарский край - опасность по БПЛА. 📡",
+      "summary": "Архангельская область Опасность по БПЛА",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-04T15:22:59Z",
-      "expiresAt": "2026-12-04T19:22:59Z",
-      "locality": "Новороссийск, Анапа, Сочи"
+      "timestamp": "2026-12-05T04:06:56Z",
+      "expiresAt": "2026-12-05T08:06:56Z"
     },
     {
-      "id": "voronezh-oblast-danger-1796397148",
-      "regionId": "voronezh-oblast",
-      "regionName": "Воронежская область",
+      "id": "vologda-oblast-danger-1796437955",
+      "regionId": "vologda-oblast",
+      "regionName": "Вологодская область",
       "level": "danger",
-      "summary": "Отбой опасности атаки БПЛА в регионе!",
-      "sourceName": "Александр Гусев",
-      "sourceURL": "https://t.me/gusev_36/8105",
-      "timestamp": "2026-12-04T15:12:28Z",
-      "expiresAt": "2026-12-04T19:12:28Z"
-    },
-    {
-      "id": "adygea-danger-1796396078",
-      "regionId": "adygea",
-      "regionName": "Республика Адыгея",
-      "level": "danger",
-      "summary": "Краснодарский край Республика Адыгея Опасность по БПЛА",
+      "summary": "Брянская область, Смоленская область, Калужская область, Курская область, Орловская область, Тверская область, Московская область, Вологодская область - опасность по БПЛА сохраняется. 📡",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-04T14:54:38Z",
-      "expiresAt": "2026-12-04T18:54:38Z"
+      "timestamp": "2026-12-05T02:32:35Z",
+      "expiresAt": "2026-12-05T06:32:35Z"
     },
     {
-      "id": "crimea-danger-1796395472",
-      "regionId": "crimea",
-      "regionName": "Республика Крым",
+      "id": "kaluga-oblast-danger-1796437955",
+      "regionId": "kaluga-oblast",
+      "regionName": "Калужская область",
       "level": "danger",
-      "summary": "Джанкой и близлежащие, тревога по БПЛА Соблюдаем меры безопасности. Республика Крым.",
+      "summary": "Брянская область, Смоленская область, Калужская область, Курская область, Орловская область, Тверская область, Московская область, Вологодская область - опасность по БПЛА сохраняется. 📡",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-04T14:44:32Z",
-      "expiresAt": "2026-12-04T18:44:32Z",
-      "locality": "Джанкой"
+      "timestamp": "2026-12-05T02:32:35Z",
+      "expiresAt": "2026-12-05T06:32:35Z"
     },
     {
-      "id": "dnr-danger-1796390860",
-      "regionId": "dnr",
-      "regionName": "Донецкая Народная Республика",
+      "id": "kursk-oblast-danger-1796437955",
+      "regionId": "kursk-oblast",
+      "regionName": "Курская область",
       "level": "danger",
-      "summary": "Трасса Бердянск - Урзуф - Мариуполь Тревога по БПЛА",
+      "summary": "Брянская область, Смоленская область, Калужская область, Курская область, Орловская область, Тверская область, Московская область, Вологодская область - опасность по БПЛА сохраняется. 📡",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-04T13:27:40Z",
-      "expiresAt": "2026-12-04T17:27:40Z",
-      "locality": "Мариуполь"
+      "timestamp": "2026-12-05T02:32:35Z",
+      "expiresAt": "2026-12-05T06:32:35Z"
     },
     {
-      "id": "voronezh-oblast-danger-1796387881",
-      "regionId": "voronezh-oblast",
-      "regionName": "Воронежская область",
+      "id": "moscow-oblast-danger-1796437955",
+      "regionId": "moscow-oblast",
+      "regionName": "Московская область",
       "level": "danger",
-      "summary": "Внимание! Уважаемые жители Воронежской области, на территории региона вновь объявлена опасность атаки БПЛА. Зайдите в помещение, отойдите от окон. Если увидели БПЛА — сразу уходите из зоны его видимости и позвоните по телефону 112.",
-      "sourceName": "Александр Гусев",
-      "sourceURL": "https://t.me/gusev_36/8104",
-      "timestamp": "2026-12-04T12:38:01Z",
-      "expiresAt": "2026-12-04T16:38:01Z"
+      "summary": "Брянская область, Смоленская область, Калужская область, Курская область, Орловская область, Тверская область, Московская область, Вологодская область - опасность по БПЛА сохраняется. 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-05T02:32:35Z",
+      "expiresAt": "2026-12-05T06:32:35Z"
     },
     {
-      "id": "oryol-oblast-danger-1796387877",
+      "id": "oryol-oblast-danger-1796437955",
       "regionId": "oryol-oblast",
       "regionName": "Орловская область",
       "level": "danger",
-      "summary": "Орловская область, Воронежская область - опасность по БПЛА. 📡",
+      "summary": "Брянская область, Смоленская область, Калужская область, Курская область, Орловская область, Тверская область, Московская область, Вологодская область - опасность по БПЛА сохраняется. 📡",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-04T12:37:57Z",
-      "expiresAt": "2026-12-04T16:37:57Z"
+      "timestamp": "2026-12-05T02:32:35Z",
+      "expiresAt": "2026-12-05T06:32:35Z"
+    },
+    {
+      "id": "smolensk-oblast-danger-1796437955",
+      "regionId": "smolensk-oblast",
+      "regionName": "Смоленская область",
+      "level": "danger",
+      "summary": "Брянская область, Смоленская область, Калужская область, Курская область, Орловская область, Тверская область, Московская область, Вологодская область - опасность по БПЛА сохраняется. 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-05T02:32:35Z",
+      "expiresAt": "2026-12-05T06:32:35Z"
+    },
+    {
+      "id": "tver-oblast-danger-1796437955",
+      "regionId": "tver-oblast",
+      "regionName": "Тверская область",
+      "level": "danger",
+      "summary": "Брянская область, Смоленская область, Калужская область, Курская область, Орловская область, Тверская область, Московская область, Вологодская область - опасность по БПЛА сохраняется. 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-05T02:32:35Z",
+      "expiresAt": "2026-12-05T06:32:35Z"
+    },
+    {
+      "id": "novgorod-oblast-attention-1796435127",
+      "regionId": "novgorod-oblast",
+      "regionName": "Новгородская область",
+      "level": "attention",
+      "summary": "Мошенской район Новгородская область Фиксация БПЛА",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-05T01:45:27Z",
+      "expiresAt": "2026-12-05T05:45:27Z"
     }
   ]
 }
