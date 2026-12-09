@@ -1,129 +1,127 @@
 {
-  "updatedAt": "2026-12-09T05:31:13Z",
+  "updatedAt": "2026-12-09T19:26:09Z",
   "alerts": [
     {
-      "id": "bryansk-oblast-danger-1796790810",
-      "regionId": "bryansk-oblast",
-      "regionName": "Брянская область",
+      "id": "rostov-oblast-danger-1796844250",
+      "regionId": "rostov-oblast",
+      "regionName": "Ростовская область",
       "level": "danger",
-      "summary": "От Гг в направлении Погарский район Тревога по БПЛА Дартс Брянская область",
+      "summary": "Юг Ростовская область Опасность по БПЛА",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-09T04:33:30Z",
-      "expiresAt": "2026-12-09T08:33:30Z"
+      "timestamp": "2026-12-09T19:24:10Z",
+      "expiresAt": "2026-12-09T23:24:10Z"
     },
     {
-      "id": "udmurtia-danger-1796790138",
-      "regionId": "udmurtia",
-      "regionName": "Удмуртская Республика",
+      "id": "zaporizhzhia-oblast-danger-1796844248",
+      "regionId": "zaporizhzhia-oblast",
+      "regionName": "Запорожская область",
       "level": "danger",
-      "summary": "Республика Удмуртия Опасность по БПЛА",
+      "summary": "Луначарское Бердянский МО Тревога по БПЛА",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-09T04:22:18Z",
-      "expiresAt": "2026-12-09T08:22:18Z"
+      "timestamp": "2026-12-09T19:24:08Z",
+      "expiresAt": "2026-12-09T23:24:08Z"
     },
     {
-      "id": "voronezh-oblast-danger-1796790118",
-      "regionId": "voronezh-oblast",
-      "regionName": "Воронежская область",
-      "level": "danger",
-      "summary": "Минувшей ночью дежурными силами ПВО в небе над одним городским округом и шестью районами Воронежской области был обнаружен и уничтожен 41 беспилотный летательный аппарат. По предварительным данным, пострадавших и разрушений нет.",
-      "sourceName": "Александр Гусев",
-      "sourceURL": "https://t.me/gusev_36/8154",
-      "timestamp": "2026-12-09T04:21:58Z",
-      "expiresAt": "2026-12-09T08:21:58Z"
-    },
-    {
-      "id": "perm-krai-danger-1796789782",
-      "regionId": "perm-krai",
-      "regionName": "Пермский край",
-      "level": "danger",
-      "summary": "Пермский край Опасность по БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-09T04:16:22Z",
-      "expiresAt": "2026-12-09T08:16:22Z"
-    },
-    {
-      "id": "chelyabinsk-oblast-danger-1796788654",
-      "regionId": "chelyabinsk-oblast",
-      "regionName": "Челябинская область",
-      "level": "danger",
-      "summary": "Челябинская область Опасность по БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-09T03:57:34Z",
-      "expiresAt": "2026-12-09T07:57:34Z"
-    },
-    {
-      "id": "lnr-danger-1796788002",
+      "id": "lnr-danger-1796844151",
       "regionId": "lnr",
       "regionName": "Луганская Народная Республика",
       "level": "danger",
-      "summary": "Песчаное Станично-Луганский МО ЛНР Тревога по БПЛА Хорнет",
+      "summary": "Юг ЛНР Опасность по БПЛА Принять меры безопасности",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-09T03:46:42Z",
-      "expiresAt": "2026-12-09T07:46:42Z"
+      "timestamp": "2026-12-09T19:22:31Z",
+      "expiresAt": "2026-12-09T23:22:31Z"
     },
     {
-      "id": "bashkortostan-danger-1796786318",
-      "regionId": "bashkortostan",
-      "regionName": "Республика Башкортостан",
+      "id": "kherson-oblast-danger-1796844002",
+      "regionId": "kherson-oblast",
+      "regionName": "Херсонская область",
       "level": "danger",
-      "summary": "Салават Республика Башкортостан Работа ПВО по БПЛА",
+      "summary": "Херсонская область РФ Авиационная ракетно бомбовая опасность",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-09T03:18:38Z",
-      "expiresAt": "2026-12-09T07:18:38Z",
-      "locality": "Салават"
+      "timestamp": "2026-12-09T19:20:02Z",
+      "expiresAt": "2026-12-09T23:20:02Z"
     },
     {
-      "id": "voronezh-oblast-danger-1796785597",
+      "id": "adygea-danger-1796843827",
+      "regionId": "adygea",
+      "regionName": "Республика Адыгея",
+      "level": "danger",
+      "summary": "Республика Адыгея - опасность по БПЛА. 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-09T19:17:07Z",
+      "expiresAt": "2026-12-09T23:17:07Z"
+    },
+    {
+      "id": "voronezh-oblast-danger-1796840627",
       "regionId": "voronezh-oblast",
       "regionName": "Воронежская область",
       "level": "danger",
-      "summary": "Отбой опасности атаки БПЛА в регионе!",
-      "sourceName": "Александр Гусев",
-      "sourceURL": "https://t.me/gusev_36/8153",
-      "timestamp": "2026-12-09T03:06:37Z",
-      "expiresAt": "2026-12-09T07:06:37Z"
+      "summary": "Ростовская область, Белгородская область, Воронежская область - опасность по БПЛА. 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-09T18:23:47Z",
+      "expiresAt": "2026-12-09T22:23:47Z"
     },
     {
-      "id": "voronezh-oblast-danger-1796781707",
-      "regionId": "voronezh-oblast",
-      "regionName": "Воронежская область",
-      "level": "danger",
-      "summary": "Отмена непосредственной опасности атаки БПЛА во всех муниципалитетах Воронежской области! Режим опасности атаки БПЛА сохраняется на всей территории региона!",
-      "sourceName": "Александр Гусев",
-      "sourceURL": "https://t.me/gusev_36/8152",
-      "timestamp": "2026-12-09T02:01:47Z",
-      "expiresAt": "2026-12-09T06:01:47Z"
-    },
-    {
-      "id": "dnr-attention-1796788570",
-      "regionId": "dnr",
-      "regionName": "Донецкая Народная Республика",
-      "level": "attention",
-      "summary": "Минувшей ночью в ходе отражения воздушной атаки на Ростовскую область более 50 БПЛА уничтожены в городах Таганроге и Шахтах, а также в 6 районах области: Неклиновском, Усть-Донецком, Чертковском, Шолоховском, Миллеровском, Верхнедонском. В Шахтах в результате падения обломков БПЛА повреждено остекление в трех многоквартирных домах. Пострадавших нет. Жильцам ",
-      "sourceName": "Юрий Слюсарь",
-      "sourceURL": "https://t.me/Yuri_Slusar/8155",
-      "timestamp": "2026-12-09T03:56:10Z",
-      "expiresAt": "2026-12-09T07:56:10Z",
-      "locality": "Донецк"
-    },
-    {
-      "id": "rostov-oblast-attention-1796788570",
+      "id": "rostov-oblast-danger-1796840337",
       "regionId": "rostov-oblast",
       "regionName": "Ростовская область",
+      "level": "danger",
+      "summary": "Город Таганрог Ростовской области сегодня подвергся массированной вражеской атаке . В результате комбинированного ракетно-беспилотного налета повреждены жилые дома, образовательные учреждения, мирные производства. Но самое печальное, пострадали люди. В данный момент известно, что восемь человек погибли и около 80 обратились за медицинской помощью. Совершен о",
+      "sourceName": "Александр Гусев",
+      "sourceURL": "https://t.me/gusev_36/8163",
+      "timestamp": "2026-12-09T18:18:57Z",
+      "expiresAt": "2026-12-09T22:18:57Z",
+      "locality": "Таганрог"
+    },
+    {
+      "id": "voronezh-oblast-danger-1796834274",
+      "regionId": "voronezh-oblast",
+      "regionName": "Воронежская область",
+      "level": "danger",
+      "summary": "Внимание! Уважаемые жители Воронежской области, на территории региона объявлена опасность атаки БПЛА. Зайдите в помещение, отойдите от окон. Если увидели БПЛА — сразу уходите из зоны его видимости и позвоните по телефону 112.",
+      "sourceName": "Александр Гусев",
+      "sourceURL": "https://t.me/gusev_36/8162",
+      "timestamp": "2026-12-09T16:37:54Z",
+      "expiresAt": "2026-12-09T20:37:54Z"
+    },
+    {
+      "id": "krasnodar-krai-attention-1796844120",
+      "regionId": "krasnodar-krai",
+      "regionName": "Краснодарский край",
       "level": "attention",
-      "summary": "Таганрог, Шахты. Минувшей ночью в ходе отражения воздушной атаки на Ростовскую область более 50 БПЛА уничтожены в городах Таганроге и Шахтах, а также в 6 районах области: Неклиновском, Усть-Донецком, Чертковском, Шолоховском, Миллеровском, Верхнедонском. В Шахтах в результате падения обломков БПЛА повреждено остекление в трех многоквартирных домах. Пострадав",
-      "sourceName": "Юрий Слюсарь",
-      "sourceURL": "https://t.me/Yuri_Slusar/8155",
-      "timestamp": "2026-12-09T03:56:10Z",
-      "expiresAt": "2026-12-09T07:56:10Z",
-      "locality": "Таганрог, Шахты"
+      "summary": "Множественные фиксации БПЛА в обход Крыма Предположительно в направлении Причерноморье Краснодарский край",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-09T19:22:00Z",
+      "expiresAt": "2026-12-09T23:22:00Z"
+    },
+    {
+      "id": "belgorod-oblast-attention-1796840885",
+      "regionId": "belgorod-oblast",
+      "regionName": "Белгородская область",
+      "level": "attention",
+      "summary": "Волоконовка и район, Белгородская область - пролёты БПЛА в тыл. 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-09T18:28:05Z",
+      "expiresAt": "2026-12-09T22:28:05Z"
+    },
+    {
+      "id": "bryansk-oblast-attention-1796838963",
+      "regionId": "bryansk-oblast",
+      "regionName": "Брянская область",
+      "level": "attention",
+      "summary": "Брянская область Внимание по БПЛА Стародубский район, единичная фиксация",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-09T17:56:03Z",
+      "expiresAt": "2026-12-09T21:56:03Z"
     }
   ]
 }
