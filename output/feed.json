@@ -1,72 +1,227 @@
 {
-  "updatedAt": "2026-12-10T08:31:41Z",
+  "updatedAt": "2026-12-11T01:59:54Z",
   "alerts": [
     {
-      "id": "zaporizhzhia-oblast-danger-1796891417",
+      "id": "kaluga-oblast-danger-1796954044",
+      "regionId": "kaluga-oblast",
+      "regionName": "Калужская область",
+      "level": "danger",
+      "summary": "Калужская область Смоленская область Ракетная опасность",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-11T01:54:04Z",
+      "expiresAt": "2026-12-11T05:54:04Z"
+    },
+    {
+      "id": "leningrad-oblast-danger-1796953547",
+      "regionId": "leningrad-oblast",
+      "regionName": "Ленинградская область",
+      "level": "danger",
+      "summary": "Кировский район Ленинградская область Работа ПВО по БПЛА",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-11T01:45:47Z",
+      "expiresAt": "2026-12-11T05:45:47Z"
+    },
+    {
+      "id": "lipetsk-oblast-danger-1796953507",
+      "regionId": "lipetsk-oblast",
+      "regionName": "Липецкая область",
+      "level": "danger",
+      "summary": "Липецкая область - ракетная опасность! 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-11T01:45:07Z",
+      "expiresAt": "2026-12-11T05:45:07Z"
+    },
+    {
+      "id": "tambov-oblast-danger-1796953415",
+      "regionId": "tambov-oblast",
+      "regionName": "Тамбовская область",
+      "level": "danger",
+      "summary": "Тамбовская область - ракетная опасность! 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-11T01:43:35Z",
+      "expiresAt": "2026-12-11T05:43:35Z"
+    },
+    {
+      "id": "kursk-oblast-danger-1796953410",
+      "regionId": "kursk-oblast",
+      "regionName": "Курская область",
+      "level": "danger",
+      "summary": "Курская область и близлежащие ракетная опасность",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-11T01:43:30Z",
+      "expiresAt": "2026-12-11T05:43:30Z"
+    },
+    {
+      "id": "bryansk-oblast-danger-1796953251",
+      "regionId": "bryansk-oblast",
+      "regionName": "Брянская область",
+      "level": "danger",
+      "summary": "Брянская область ракетная опасность",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-11T01:40:51Z",
+      "expiresAt": "2026-12-11T05:40:51Z"
+    },
+    {
+      "id": "smolensk-oblast-danger-1796953220",
+      "regionId": "smolensk-oblast",
+      "regionName": "Смоленская область",
+      "level": "danger",
+      "summary": "Калужская область Смоленская область Ракетная опасность",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-11T01:40:20Z",
+      "expiresAt": "2026-12-11T05:40:20Z"
+    },
+    {
+      "id": "tula-oblast-danger-1796953201",
+      "regionId": "tula-oblast",
+      "regionName": "Тульская область",
+      "level": "danger",
+      "summary": "Тульская область - ракетная опасность! 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-11T01:40:01Z",
+      "expiresAt": "2026-12-11T05:40:01Z"
+    },
+    {
+      "id": "dnr-danger-1796950724",
+      "regionId": "dnr",
+      "regionName": "Донецкая Народная Республика",
+      "level": "danger",
+      "summary": "Спартак и близлежащие Тревога по БПЛА на электротяге ДНР",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-11T00:58:44Z",
+      "expiresAt": "2026-12-11T04:58:44Z"
+    },
+    {
+      "id": "zaporizhzhia-oblast-danger-1796948619",
       "regionId": "zaporizhzhia-oblast",
       "regionName": "Запорожская область",
       "level": "danger",
-      "summary": "Запорожская область РФ ЛДНР Авиационно ракетно бомбовая опасность",
+      "summary": "Бердянск Порт Бердянск Тревога по БПЛА Запорожская область РФ",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-10T08:30:17Z",
-      "expiresAt": "2026-12-10T12:30:17Z"
+      "timestamp": "2026-12-11T00:23:39Z",
+      "expiresAt": "2026-12-11T04:23:39Z",
+      "locality": "Бердянск"
     },
     {
-      "id": "kherson-oblast-danger-1796890724",
+      "id": "yaroslavl-oblast-danger-1796948591",
+      "regionId": "yaroslavl-oblast",
+      "regionName": "Ярославская область",
+      "level": "danger",
+      "summary": "Ярославская область Опасность по БПЛА сохраняется",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-11T00:23:11Z",
+      "expiresAt": "2026-12-11T04:23:11Z"
+    },
+    {
+      "id": "rostov-oblast-danger-1796947183",
+      "regionId": "rostov-oblast",
+      "regionName": "Ростовская область",
+      "level": "danger",
+      "summary": "Ростовская область Ракетная опасность",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-10T23:59:43Z",
+      "expiresAt": "2026-12-11T03:59:43Z"
+    },
+    {
+      "id": "moscow-oblast-danger-1796944290",
+      "regionId": "moscow-oblast",
+      "regionName": "Московская область",
+      "level": "danger",
+      "summary": "Московская область - опасность по БПЛА сохраняется. 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-10T23:11:30Z",
+      "expiresAt": "2026-12-11T03:11:30Z"
+    },
+    {
+      "id": "crimea-danger-1796940329",
+      "regionId": "crimea",
+      "regionName": "Республика Крым",
+      "level": "danger",
+      "summary": "Красноперекопский район Красноперекопск Армянск и близлежащие Опасность по БПЛА Республика Крым",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-10T22:05:29Z",
+      "expiresAt": "2026-12-11T02:05:29Z",
+      "locality": "Красноперекопск, Армянск"
+    },
+    {
+      "id": "novgorod-oblast-attention-1796951122",
+      "regionId": "novgorod-oblast",
+      "regionName": "Новгородская область",
+      "level": "attention",
+      "summary": "Через Чудово Новгородская область Продолжаются фиксации БПЛА в направлении Усть-Луга, Ленинградская область внимание по бпла",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-11T01:05:22Z",
+      "expiresAt": "2026-12-11T05:05:22Z"
+    },
+    {
+      "id": "krasnodar-krai-attention-1796949822",
+      "regionId": "krasnodar-krai",
+      "regionName": "Краснодарский край",
+      "level": "attention",
+      "summary": "Динская, Краснодарский край - пролёт БПЛА в сторону Усть-Лабинск. 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-11T00:43:42Z",
+      "expiresAt": "2026-12-11T04:43:42Z"
+    },
+    {
+      "id": "pskov-oblast-attention-1796949087",
+      "regionId": "pskov-oblast",
+      "regionName": "Псковская область",
+      "level": "attention",
+      "summary": "Плюсса, Псковская область - от 20 БПЛА в сторону примерно Усть-Луга. Близлежащие населенные пункты, внимательно! 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-11T00:31:27Z",
+      "expiresAt": "2026-12-11T04:31:27Z"
+    },
+    {
+      "id": "tver-oblast-attention-1796946176",
+      "regionId": "tver-oblast",
+      "regionName": "Тверская область",
+      "level": "attention",
+      "summary": "Андреапольский район Тверская область Фиксация группы БПЛА",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-10T23:42:56Z",
+      "expiresAt": "2026-12-11T03:42:56Z"
+    },
+    {
+      "id": "oryol-oblast-attention-1796943713",
+      "regionId": "oryol-oblast",
+      "regionName": "Орловская область",
+      "level": "attention",
+      "summary": "Колпнянский район Орловская область Фиксация БПЛА",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-10T23:01:53Z",
+      "expiresAt": "2026-12-11T03:01:53Z"
+    },
+    {
+      "id": "kherson-oblast-attention-1796940243",
       "regionId": "kherson-oblast",
       "regionName": "Херсонская область",
-      "level": "danger",
-      "summary": "Грушевка Новониколаевка и близлежащие Опасность по БПЛА Хорнет Херсонская область РФ",
+      "level": "attention",
+      "summary": "Мирное Калачанский район Ещё фиксации БПЛА Херсонская область РФ",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-10T08:18:44Z",
-      "expiresAt": "2026-12-10T12:18:44Z"
-    },
-    {
-      "id": "crimea-danger-1796890556",
-      "regionId": "crimea",
-      "regionName": "Республика Крым",
-      "level": "danger",
-      "summary": "Красноперекопск и близлежащие Опасность по БПЛА Республика Крым",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-10T08:15:56Z",
-      "expiresAt": "2026-12-10T12:15:56Z",
-      "locality": "Красноперекопск"
-    },
-    {
-      "id": "sevastopol-danger-1796884972",
-      "regionId": "sevastopol",
-      "regionName": "Севастополь",
-      "level": "danger",
-      "summary": "Коротко о главном: За прошедшие сутки наши военные нейтрализовали над Севастополем два вражеских беспилотника. Люди во время атаки не пострадали, инфраструктура не повреждена. Спасибо нашим защитникам. ✅ Оперативные штабы. Провёл планёрку с руководителями энергоштабов, которые по моему поручению работают во всех районах Севастополя . Сформирован перечень про",
-      "sourceName": "Михаил Развожаев",
-      "sourceURL": "https://t.me/razvozhaev/25635",
-      "timestamp": "2026-12-10T06:42:52Z",
-      "expiresAt": "2026-12-10T10:42:52Z"
-    },
-    {
-      "id": "belgorod-oblast-danger-1796884797",
-      "regionId": "belgorod-oblast",
-      "regionName": "Белгородская область",
-      "level": "danger",
-      "summary": "Волоконовский МО Опасность по БПЛА Белгородская область",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-10T06:39:57Z",
-      "expiresAt": "2026-12-10T10:39:57Z"
-    },
-    {
-      "id": "crimea-danger-1796883312",
-      "regionId": "crimea",
-      "regionName": "Республика Крым",
-      "level": "danger",
-      "summary": "⚡️ Ночью дежурными средствами ПВО над Крымом, Черным и Азовским морями, а также регионами России уничтожено 122 БПЛА — Минобороны РФ #РеспубликаКрым | Читайте нас в MAX",
-      "sourceName": "Правительство Республики Крым",
-      "sourceURL": "https://t.me/rk_gov/51870",
-      "timestamp": "2026-12-10T06:15:12Z",
-      "expiresAt": "2026-12-10T10:15:12Z"
+      "timestamp": "2026-12-10T22:04:03Z",
+      "expiresAt": "2026-12-11T02:04:03Z"
     }
   ]
 }
