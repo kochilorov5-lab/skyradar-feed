@@ -1,84 +1,71 @@
 {
-  "updatedAt": "2026-12-13T01:26:35Z",
+  "updatedAt": "2026-12-13T14:56:47Z",
   "alerts": [
     {
-      "id": "bryansk-oblast-danger-1797124662",
-      "regionId": "bryansk-oblast",
-      "regionName": "Брянская область",
-      "level": "danger",
-      "summary": "Жуковка и близлежащие Тревога по БПЛА Брянская область",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-13T01:17:42Z",
-      "expiresAt": "2026-12-13T05:17:42Z"
-    },
-    {
-      "id": "kaluga-oblast-danger-1797121202",
-      "regionId": "kaluga-oblast",
-      "regionName": "Калужская область",
-      "level": "danger",
-      "summary": "Брянская область, Калужская область, Орловская область - опасность по БПЛА сохраняется. По всем остальным регионам тишина и спокойствие. 📡",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-13T00:20:02Z",
-      "expiresAt": "2026-12-13T04:20:02Z"
-    },
-    {
-      "id": "oryol-oblast-danger-1797121202",
-      "regionId": "oryol-oblast",
-      "regionName": "Орловская область",
-      "level": "danger",
-      "summary": "Брянская область, Калужская область, Орловская область - опасность по БПЛА сохраняется. По всем остальным регионам тишина и спокойствие. 📡",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-13T00:20:02Z",
-      "expiresAt": "2026-12-13T04:20:02Z"
-    },
-    {
-      "id": "krasnodar-krai-danger-1797119956",
-      "regionId": "krasnodar-krai",
-      "regionName": "Краснодарский край",
-      "level": "danger",
-      "summary": "Ейское шоссе Краснодар и близлежащие Тревога по БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-12T23:59:16Z",
-      "expiresAt": "2026-12-13T03:59:16Z",
-      "locality": "Краснодар"
-    },
-    {
-      "id": "belgorod-oblast-danger-1797114707",
+      "id": "belgorod-oblast-danger-1797173615",
       "regionId": "belgorod-oblast",
       "regionName": "Белгородская область",
       "level": "danger",
-      "summary": "Майское Белгород и близлежащие Тревога по БПЛА Белгородская область",
+      "summary": "Безлюдовка Шебенский МО И близлежащие Опасность по БПЛА Белгородская область",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-12T22:31:47Z",
-      "expiresAt": "2026-12-13T02:31:47Z",
-      "locality": "Белгород"
+      "timestamp": "2026-12-13T14:53:35Z",
+      "expiresAt": "2026-12-13T18:53:35Z"
     },
     {
-      "id": "smolensk-oblast-attention-1797123786",
-      "regionId": "smolensk-oblast",
-      "regionName": "Смоленская область",
-      "level": "attention",
-      "summary": "Смоленская область Единичные фиксации от Почепского района Брянской области внимание по бпла",
+      "id": "zaporizhzhia-oblast-danger-1797172283",
+      "regionId": "zaporizhzhia-oblast",
+      "regionName": "Запорожская область",
+      "level": "danger",
+      "summary": "Трасса Акимовка-Волчанское Тревога по БПЛА Запорожская область РФ",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-13T01:03:06Z",
-      "expiresAt": "2026-12-13T05:03:06Z"
+      "timestamp": "2026-12-13T14:31:23Z",
+      "expiresAt": "2026-12-13T18:31:23Z"
     },
     {
-      "id": "crimea-attention-1797117684",
+      "id": "lnr-danger-1797171538",
+      "regionId": "lnr",
+      "regionName": "Луганская Народная Республика",
+      "level": "danger",
+      "summary": "Старобельск И близлежащие Тревога по БПЛА ЛНР",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-13T14:18:58Z",
+      "expiresAt": "2026-12-13T18:18:58Z"
+    },
+    {
+      "id": "dnr-danger-1797170915",
+      "regionId": "dnr",
+      "regionName": "Донецкая Народная Республика",
+      "level": "danger",
+      "summary": "Трасса Мирное - Тельманово Тревога по БПЛА на электротяге ДНР",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-13T14:08:35Z",
+      "expiresAt": "2026-12-13T18:08:35Z"
+    },
+    {
+      "id": "kherson-oblast-danger-1797160406",
+      "regionId": "kherson-oblast",
+      "regionName": "Херсонская область",
+      "level": "danger",
+      "summary": "Каланчак и близлежащие Херсонская область РФ опасность по БПЛА Хорнет",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-13T11:13:26Z",
+      "expiresAt": "2026-12-13T15:13:26Z"
+    },
+    {
+      "id": "crimea-danger-1797159598",
       "regionId": "crimea",
       "regionName": "Республика Крым",
-      "level": "attention",
-      "summary": "Николаевская область Ожидаются пуски БПЛА в направлении Херсонской области РФ с выходом в море Республика Крым, приготовиться к возможным фиксациям",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-12T23:21:24Z",
-      "expiresAt": "2026-12-13T03:21:24Z"
+      "level": "danger",
+      "summary": "На территории Крыма действует запрет на распространение фото- и видеоматериалов, географических координат и иных данных о работе систем противовоздушной обороны, последствиях применения беспилотных летательных аппаратов и других чрезвычайных происшествиях 📝 Соответствующий указ принят с целью обеспечения общественной безопасности, охраны военных, важных госу",
+      "sourceName": "Правительство Республики Крым",
+      "sourceURL": "https://t.me/rk_gov/52053",
+      "timestamp": "2026-12-13T10:59:58Z",
+      "expiresAt": "2026-12-13T14:59:58Z"
     }
   ]
 }
