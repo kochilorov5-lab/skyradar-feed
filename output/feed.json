@@ -1,118 +1,84 @@
 {
-  "updatedAt": "2026-12-12T09:24:24Z",
+  "updatedAt": "2026-12-13T01:26:35Z",
   "alerts": [
     {
-      "id": "belgorod-oblast-danger-1797067138",
-      "regionId": "belgorod-oblast",
-      "regionName": "Белгородская область",
+      "id": "bryansk-oblast-danger-1797124662",
+      "regionId": "bryansk-oblast",
+      "regionName": "Брянская область",
       "level": "danger",
-      "summary": "Салтыков, Болдыревка Политогельское, Головино Белгородская область Тревога по БПЛА",
+      "summary": "Жуковка и близлежащие Тревога по БПЛА Брянская область",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-12T09:18:58Z",
-      "expiresAt": "2026-12-12T13:18:58Z"
+      "timestamp": "2026-12-13T01:17:42Z",
+      "expiresAt": "2026-12-13T05:17:42Z"
     },
     {
-      "id": "kherson-oblast-danger-1797064017",
-      "regionId": "kherson-oblast",
-      "regionName": "Херсонская область",
-      "level": "danger",
-      "summary": "Скадовский район Ракетная опасность Херсонская область РФ",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-12T08:26:57Z",
-      "expiresAt": "2026-12-12T12:26:57Z"
-    },
-    {
-      "id": "voronezh-oblast-danger-1797063757",
-      "regionId": "voronezh-oblast",
-      "regionName": "Воронежская область",
-      "level": "danger",
-      "summary": "Россошь Россошанский район И близлежащие Тревога по БПЛА Воронежская область",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-12T08:22:37Z",
-      "expiresAt": "2026-12-12T12:22:37Z",
-      "locality": "Россошь"
-    },
-    {
-      "id": "lnr-danger-1797061811",
-      "regionId": "lnr",
-      "regionName": "Луганская Народная Республика",
-      "level": "danger",
-      "summary": "ЛДНР Запорожская, Херсонская области РФ Авиационная ракетная бомбовая опасность",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-12T07:50:11Z",
-      "expiresAt": "2026-12-12T11:50:11Z"
-    },
-    {
-      "id": "dnr-danger-1797061728",
-      "regionId": "dnr",
-      "regionName": "Донецкая Народная Республика",
-      "level": "danger",
-      "summary": "ЛДНР Запорожская, Херсонская области РФ Авиационная ракетная бомбовая опасность",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-12T07:48:48Z",
-      "expiresAt": "2026-12-12T11:48:48Z"
-    },
-    {
-      "id": "crimea-danger-1797056087",
-      "regionId": "crimea",
-      "regionName": "Республика Крым",
-      "level": "danger",
-      "summary": "Белогорский район Зуя Особое внимание Трасса Таврида Опасность по МРШ Республика Крым",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-12T06:14:47Z",
-      "expiresAt": "2026-12-12T10:14:47Z"
-    },
-    {
-      "id": "kaluga-oblast-danger-1797053828",
+      "id": "kaluga-oblast-danger-1797121202",
       "regionId": "kaluga-oblast",
       "regionName": "Калужская область",
       "level": "danger",
-      "summary": "Вчера вечером и сегодня ночью силами ПВО уничтожены 66 БПЛА над территориями Боровского, Дзержинского, Думиничского, Жуковского, Кировского, Людиновского, Малоярославецкого, Перемышльского, Сухиничского, Ферзиковского, Хвастовичского муниципальных округов, а также на окраинах Калуги и Обнинска. На местах работают оперативные группы. По предварительной информ",
-      "sourceName": "Владислав Шапша",
-      "sourceURL": "https://t.me/Shapsha_VV/21269",
-      "timestamp": "2026-12-12T05:37:08Z",
-      "expiresAt": "2026-12-12T09:37:08Z",
-      "locality": "Обнинск"
+      "summary": "Брянская область, Калужская область, Орловская область - опасность по БПЛА сохраняется. По всем остальным регионам тишина и спокойствие. 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-13T00:20:02Z",
+      "expiresAt": "2026-12-13T04:20:02Z"
     },
     {
-      "id": "primorsky-krai-danger-1797053712",
-      "regionId": "primorsky-krai",
-      "regionName": "Приморский край",
+      "id": "oryol-oblast-danger-1797121202",
+      "regionId": "oryol-oblast",
+      "regionName": "Орловская область",
       "level": "danger",
-      "summary": "Находка. Уважаемые жители Смоленской области! Прошедшей ночью силами Министерства обороны России сбито 39 БПЛА. Среди населения пострадавших нет, объекты инфраструктуры не получили повреждений. Спасибо нашим военным за защиту Смоленской области. Прошу жителей соблюдать меры безопасности. Если вы обнаружите обломки беспилотников, отойдите на безопасное рассто",
-      "sourceName": "Василий Анохин",
-      "sourceURL": "https://t.me/anohin67/17093",
-      "timestamp": "2026-12-12T05:35:12Z",
-      "expiresAt": "2026-12-12T09:35:12Z",
-      "locality": "Находка"
+      "summary": "Брянская область, Калужская область, Орловская область - опасность по БПЛА сохраняется. По всем остальным регионам тишина и спокойствие. 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-13T00:20:02Z",
+      "expiresAt": "2026-12-13T04:20:02Z"
     },
     {
-      "id": "crimea-danger-1797053612",
+      "id": "krasnodar-krai-danger-1797119956",
+      "regionId": "krasnodar-krai",
+      "regionName": "Краснодарский край",
+      "level": "danger",
+      "summary": "Ейское шоссе Краснодар и близлежащие Тревога по БПЛА",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-12T23:59:16Z",
+      "expiresAt": "2026-12-13T03:59:16Z",
+      "locality": "Краснодар"
+    },
+    {
+      "id": "belgorod-oblast-danger-1797114707",
+      "regionId": "belgorod-oblast",
+      "regionName": "Белгородская область",
+      "level": "danger",
+      "summary": "Майское Белгород и близлежащие Тревога по БПЛА Белгородская область",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-12T22:31:47Z",
+      "expiresAt": "2026-12-13T02:31:47Z",
+      "locality": "Белгород"
+    },
+    {
+      "id": "smolensk-oblast-attention-1797123786",
+      "regionId": "smolensk-oblast",
+      "regionName": "Смоленская область",
+      "level": "attention",
+      "summary": "Смоленская область Единичные фиксации от Почепского района Брянской области внимание по бпла",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-13T01:03:06Z",
+      "expiresAt": "2026-12-13T05:03:06Z"
+    },
+    {
+      "id": "crimea-attention-1797117684",
       "regionId": "crimea",
       "regionName": "Республика Крым",
-      "level": "danger",
-      "summary": "⚡️ Ночью дежурными средствами ПВО над Крымом, Черным морем и регионами России уничтожено 892 БПЛА — Минобороны РФ #РеспубликаКрым | Читайте нас в MAX",
-      "sourceName": "Правительство Республики Крым",
-      "sourceURL": "https://t.me/rk_gov/52019",
-      "timestamp": "2026-12-12T05:33:32Z",
-      "expiresAt": "2026-12-12T09:33:32Z"
-    },
-    {
-      "id": "sevastopol-attention-1797057499",
-      "regionId": "sevastopol",
-      "regionName": "Севастополь",
       "level": "attention",
-      "summary": "Коротко о главном: За прошедшие сутки наши военные нейтрализовали над Севастополем два вражеских беспилотника. Люди во время атаки не пострадали, инфраструктура не повреждена. Спасибо нашим защитникам! ✅ Энергоштабы. Оперативные штабы продолжают работу во всех районах города . Специалисты выезжают к людям, которые столкнулись с длительными отключениями света",
-      "sourceName": "Михаил Развожаев",
-      "sourceURL": "https://t.me/razvozhaev/25684",
-      "timestamp": "2026-12-12T06:38:19Z",
-      "expiresAt": "2026-12-12T10:38:19Z"
+      "summary": "Николаевская область Ожидаются пуски БПЛА в направлении Херсонской области РФ с выходом в море Республика Крым, приготовиться к возможным фиксациям",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-12T23:21:24Z",
+      "expiresAt": "2026-12-13T03:21:24Z"
     }
   ]
 }
