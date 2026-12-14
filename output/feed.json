@@ -1,185 +1,105 @@
 {
-  "updatedAt": "2026-12-14T05:33:01Z",
+  "updatedAt": "2026-12-14T23:24:55Z",
   "alerts": [
     {
-      "id": "lnr-danger-1797226083",
-      "regionId": "lnr",
-      "regionName": "Луганская Народная Республика",
-      "level": "danger",
-      "summary": "Антрацит и близлежащие ЛНР опасность по БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-14T05:28:03Z",
-      "expiresAt": "2026-12-14T09:28:03Z"
-    },
-    {
-      "id": "tyumen-oblast-danger-1797225480",
-      "regionId": "tyumen-oblast",
-      "regionName": "Тюменская область",
-      "level": "danger",
-      "summary": "Тюменская область Опасность по БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-14T05:18:00Z",
-      "expiresAt": "2026-12-14T09:18:00Z"
-    },
-    {
-      "id": "zaporizhzhia-oblast-danger-1797224831",
+      "id": "zaporizhzhia-oblast-danger-1797290561",
       "regionId": "zaporizhzhia-oblast",
       "regionName": "Запорожская область",
       "level": "danger",
-      "summary": "Приморский район Бердянский район Запорожская область РФ опасность по БПЛА",
+      "summary": "Кирилловка и близлежащие Опасность по БПЛА сохраняется Ещё фиксации БПЛА Запорожская область РФ",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-14T05:07:11Z",
-      "expiresAt": "2026-12-14T09:07:11Z"
+      "timestamp": "2026-12-14T23:22:41Z",
+      "expiresAt": "2026-12-15T03:22:41Z"
     },
     {
-      "id": "sevastopol-danger-1797224634",
-      "regionId": "sevastopol",
-      "regionName": "Севастополь",
+      "id": "belgorod-oblast-danger-1797290392",
+      "regionId": "belgorod-oblast",
+      "regionName": "Белгородская область",
       "level": "danger",
-      "summary": "Севастополь Мыс Херсонес Бухты Казачья, Камышовая, Стрелецкая, Севастопольская С моря с запада опасность по БПЛА",
+      "summary": "По обстановке относительно тихо! Опасность по БПЛА в приграничных регионах по умолчанию. 📡",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-14T05:03:54Z",
-      "expiresAt": "2026-12-14T09:03:54Z"
+      "timestamp": "2026-12-14T23:19:52Z",
+      "expiresAt": "2026-12-15T03:19:52Z"
     },
     {
-      "id": "crimea-danger-1797224343",
-      "regionId": "crimea",
-      "regionName": "Республика Крым",
+      "id": "bryansk-oblast-danger-1797290392",
+      "regionId": "bryansk-oblast",
+      "regionName": "Брянская область",
       "level": "danger",
-      "summary": "Керчь Крымский мост Керченский пролив Опасность по БПЛА от Азовского моря",
+      "summary": "По обстановке относительно тихо! Опасность по БПЛА в приграничных регионах по умолчанию. 📡",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-14T04:59:03Z",
-      "expiresAt": "2026-12-14T08:59:03Z",
-      "locality": "Керчь"
+      "timestamp": "2026-12-14T23:19:52Z",
+      "expiresAt": "2026-12-15T03:19:52Z"
     },
     {
-      "id": "voronezh-oblast-danger-1797223765",
+      "id": "voronezh-oblast-danger-1797290392",
       "regionId": "voronezh-oblast",
       "regionName": "Воронежская область",
       "level": "danger",
-      "summary": "Отмена непосредственной опасности атаки БПЛА во всех муниципалитетах Воронежской области! Режим опасности атаки БПЛА сохраняется на всей территории региона!",
-      "sourceName": "Александр Гусев",
-      "sourceURL": "https://t.me/gusev_36/8193",
-      "timestamp": "2026-12-14T04:49:25Z",
-      "expiresAt": "2026-12-14T08:49:25Z"
-    },
-    {
-      "id": "udmurtia-danger-1797223638",
-      "regionId": "udmurtia",
-      "regionName": "Удмуртская Республика",
-      "level": "danger",
-      "summary": "Глазов Республика Удмуртия опасность по БПЛА",
+      "summary": "По обстановке относительно тихо! Опасность по БПЛА в приграничных регионах по умолчанию. 📡",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-14T04:47:18Z",
-      "expiresAt": "2026-12-14T08:47:18Z"
+      "timestamp": "2026-12-14T23:19:52Z",
+      "expiresAt": "2026-12-15T03:19:52Z"
     },
     {
-      "id": "kaluga-oblast-danger-1797223286",
-      "regionId": "kaluga-oblast",
-      "regionName": "Калужская область",
+      "id": "kursk-oblast-danger-1797290392",
+      "regionId": "kursk-oblast",
+      "regionName": "Курская область",
       "level": "danger",
-      "summary": "Вчера вечером и сегодня ночью силами ПВО уничтожены 15 БПЛА над территориями Бабынинского, Дзержинского, Жуковского, Износковского, Козельского, Перемышльского, Ферзиковского, Хвастовичского муниципальных округов, а также на окраинах Калуги и Обнинска. На местах работают оперативные группы. По предварительной информации, пострадавших и разрушений инфраструкт",
-      "sourceName": "Владислав Шапша",
-      "sourceURL": "https://t.me/Shapsha_VV/21277",
-      "timestamp": "2026-12-14T04:41:26Z",
-      "expiresAt": "2026-12-14T08:41:26Z",
-      "locality": "Обнинск"
-    },
-    {
-      "id": "tula-oblast-danger-1797219581",
-      "regionId": "tula-oblast",
-      "regionName": "Тульская область",
-      "level": "danger",
-      "summary": "Прошедшей ночью, в период беспилотной опасности, подразделениями ПВО Минобороны России уничтожены 6 украинских беспилотников Пострадавших нет. По предварительной информации, повреждений зданий и инфраструктуры не зафиксировано.",
-      "sourceName": "Дмитрий Миляев",
-      "sourceURL": "https://t.me/dmilyaev/24374",
-      "timestamp": "2026-12-14T03:39:41Z",
-      "expiresAt": "2026-12-14T07:39:41Z"
-    },
-    {
-      "id": "sverdlovsk-oblast-danger-1797219276",
-      "regionId": "sverdlovsk-oblast",
-      "regionName": "Свердловская область",
-      "level": "danger",
-      "summary": "Свердловская область - опасность по БПЛА от Пермского края. 📡",
+      "summary": "По обстановке относительно тихо! Опасность по БПЛА в приграничных регионах по умолчанию. 📡",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-14T03:34:36Z",
-      "expiresAt": "2026-12-14T07:34:36Z"
+      "timestamp": "2026-12-14T23:19:52Z",
+      "expiresAt": "2026-12-15T03:19:52Z"
     },
     {
-      "id": "bashkortostan-danger-1797213378",
-      "regionId": "bashkortostan",
-      "regionName": "Республика Башкортостан",
+      "id": "rostov-oblast-danger-1797290392",
+      "regionId": "rostov-oblast",
+      "regionName": "Ростовская область",
       "level": "danger",
-      "summary": "Республика Башкортостан - опасность по БПЛА. 📡",
+      "summary": "По обстановке относительно тихо! Опасность по БПЛА в приграничных регионах по умолчанию. 📡",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-14T01:56:18Z",
-      "expiresAt": "2026-12-14T05:56:18Z"
+      "timestamp": "2026-12-14T23:19:52Z",
+      "expiresAt": "2026-12-15T03:19:52Z"
     },
     {
-      "id": "kherson-oblast-danger-1797213089",
+      "id": "crimea-danger-1797290066",
+      "regionId": "crimea",
+      "regionName": "Республика Крым",
+      "level": "danger",
+      "summary": "Армянск и близлежащие Опасность по БПЛА Республика Крым",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-14T23:14:26Z",
+      "expiresAt": "2026-12-15T03:14:26Z",
+      "locality": "Армянск"
+    },
+    {
+      "id": "kherson-oblast-danger-1797288405",
       "regionId": "kherson-oblast",
       "regionName": "Херсонская область",
       "level": "danger",
-      "summary": "Каланчак и близлежащие Тревога по БПЛА Херсонская область РФ",
+      "summary": "Сокологорное Дружба Новогригоровка Кирилловка и близлежащие Опасность по БПЛА Херсонская область РФ",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-14T01:51:29Z",
-      "expiresAt": "2026-12-14T05:51:29Z"
+      "timestamp": "2026-12-14T22:46:45Z",
+      "expiresAt": "2026-12-15T02:46:45Z"
     },
     {
-      "id": "dnr-danger-1797212327",
-      "regionId": "dnr",
-      "regionName": "Донецкая Народная Республика",
+      "id": "lnr-danger-1797276513",
+      "regionId": "lnr",
+      "regionName": "Луганская Народная Республика",
       "level": "danger",
-      "summary": "Низовка Кировское Черноморский район Тревога по БПЛА",
+      "summary": "Красный Луч и близлежащие Опасность по БПЛА ЛНР",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-14T01:38:47Z",
-      "expiresAt": "2026-12-14T05:38:47Z"
-    },
-    {
-      "id": "adygea-danger-1797212050",
-      "regionId": "adygea",
-      "regionName": "Республика Адыгея",
-      "level": "danger",
-      "summary": "Краснодарский край Республика Адыгея Опасность по БПЛА повторно",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-14T01:34:10Z",
-      "expiresAt": "2026-12-14T05:34:10Z"
-    },
-    {
-      "id": "perm-krai-attention-1797225270",
-      "regionId": "perm-krai",
-      "regionName": "Пермский край",
-      "level": "attention",
-      "summary": "Пермь Пермский край Сбития БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-14T05:14:30Z",
-      "expiresAt": "2026-12-14T09:14:30Z",
-      "locality": "Пермь"
-    },
-    {
-      "id": "rostov-oblast-attention-1797221857",
-      "regionId": "rostov-oblast",
-      "regionName": "Ростовская область",
-      "level": "attention",
-      "summary": "Каменск-Шахтинский, Ростов-на-Дону, Таганрог, Шахты. Минувшей ночью в ходе отражения воздушной атаки на Ростовскую область более 20 БПЛА уничтожены в 4 городах: Ростове-на-Дону, Таганроге, Шахтах, Каменске-Шахтинском, а также 5 районах области: Белокалитвенском, Верхнедонском, Шолоховском, Неклиновском, Мясниковском. В Таганроге в результате падения обломков",
-      "sourceName": "Юрий Слюсарь",
-      "sourceURL": "https://t.me/Yuri_Slusar/8212",
-      "timestamp": "2026-12-14T04:17:37Z",
-      "expiresAt": "2026-12-14T08:17:37Z",
-      "locality": "Каменск-Шахтинский, Ростов-на-Дону, Таганрог, Шахты"
+      "timestamp": "2026-12-14T19:28:33Z",
+      "expiresAt": "2026-12-14T23:28:33Z"
     }
   ]
 }
