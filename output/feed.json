@@ -1,107 +1,126 @@
 {
-  "updatedAt": "2026-12-15T16:57:06Z",
+  "updatedAt": "2026-12-16T07:57:19Z",
   "alerts": [
     {
-      "id": "kherson-oblast-danger-1797353617",
-      "regionId": "kherson-oblast",
-      "regionName": "Херсонская область",
+      "id": "rostov-oblast-danger-1797406587",
+      "regionId": "rostov-oblast",
+      "regionName": "Ростовская область",
       "level": "danger",
-      "summary": "Азовское Геническ Генкорка и близлежащие Опасность по БПЛА Херсонская область РФ",
+      "summary": "Новошахтинск и близлежащие Опасность по МРШ со сбросами Ростовская область",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-15T16:53:37Z",
-      "expiresAt": "2026-12-15T20:53:37Z",
-      "locality": "Геническ"
+      "timestamp": "2026-12-16T07:36:27Z",
+      "expiresAt": "2026-12-16T11:36:27Z"
     },
     {
-      "id": "kursk-oblast-danger-1797353387",
-      "regionId": "kursk-oblast",
-      "regionName": "Курская область",
-      "level": "danger",
-      "summary": "Хомутовский район Курская область Тревога по БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-15T16:49:47Z",
-      "expiresAt": "2026-12-15T20:49:47Z"
-    },
-    {
-      "id": "voronezh-oblast-danger-1797353319",
-      "regionId": "voronezh-oblast",
-      "regionName": "Воронежская область",
-      "level": "danger",
-      "summary": "Воронежская область Опасность по БПЛА от Белгородской области",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-15T16:48:39Z",
-      "expiresAt": "2026-12-15T20:48:39Z"
-    },
-    {
-      "id": "crimea-danger-1797353032",
+      "id": "crimea-danger-1797405601",
       "regionId": "crimea",
       "regionName": "Республика Крым",
       "level": "danger",
-      "summary": "Приазовье Республики Крым, Краснодарского края, Ростовской области Суда, находящиеся на рейде Азовского моря Тревога по БПЛА",
+      "summary": "Октябрьское Республика Крым Опасность по Фпв",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-15T16:43:52Z",
-      "expiresAt": "2026-12-15T20:43:52Z"
+      "timestamp": "2026-12-16T07:20:01Z",
+      "expiresAt": "2026-12-16T11:20:01Z"
     },
     {
-      "id": "zaporizhzhia-oblast-danger-1797352769",
-      "regionId": "zaporizhzhia-oblast",
-      "regionName": "Запорожская область",
+      "id": "kherson-oblast-danger-1797404486",
+      "regionId": "kherson-oblast",
+      "regionName": "Херсонская область",
       "level": "danger",
-      "summary": "Мелитополь Мелитопольский район Тревога по БПЛА сохраняется",
+      "summary": "Скадовский район Опасность по БПЛА Херсонская область РФ",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-15T16:39:29Z",
-      "expiresAt": "2026-12-15T20:39:29Z",
-      "locality": "Мелитополь"
+      "timestamp": "2026-12-16T07:01:26Z",
+      "expiresAt": "2026-12-16T11:01:26Z"
     },
     {
-      "id": "lnr-danger-1797352224",
+      "id": "belgorod-oblast-danger-1797404049",
+      "regionId": "belgorod-oblast",
+      "regionName": "Белгородская область",
+      "level": "danger",
+      "summary": "Белгородский МО Опасность по БПЛА повторно Белгородская область",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-16T06:54:09Z",
+      "expiresAt": "2026-12-16T10:54:09Z"
+    },
+    {
+      "id": "lnr-danger-1797403986",
       "regionId": "lnr",
       "regionName": "Луганская Народная Республика",
       "level": "danger",
-      "summary": "Калмыковка Старобельский район Опасность по БПЛА ЛНР",
+      "summary": "Рубежное Старобельск Особое внимание трассы Опасность по БПЛА Хорнет ЛНР",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-15T16:30:24Z",
-      "expiresAt": "2026-12-15T20:30:24Z"
+      "timestamp": "2026-12-16T06:53:06Z",
+      "expiresAt": "2026-12-16T10:53:06Z"
     },
     {
-      "id": "bryansk-oblast-danger-1797352120",
-      "regionId": "bryansk-oblast",
-      "regionName": "Брянская область",
+      "id": "dnr-danger-1797403131",
+      "regionId": "dnr",
+      "regionName": "Донецкая Народная Республика",
       "level": "danger",
-      "summary": "Белая Берёзка опасность по БПЛА Баба Яга Брянская область",
+      "summary": "Селидово, Новогродовка и близлежащие Тревога по БПЛА Хорнет Особое внимание трассы ДНР",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-15T16:28:40Z",
-      "expiresAt": "2026-12-15T20:28:40Z"
+      "timestamp": "2026-12-16T06:38:51Z",
+      "expiresAt": "2026-12-16T10:38:51Z"
     },
     {
-      "id": "belgorod-oblast-attention-1797353643",
-      "regionId": "belgorod-oblast",
-      "regionName": "Белгородская область",
+      "id": "crimea-danger-1797401697",
+      "regionId": "crimea",
+      "regionName": "Республика Крым",
+      "level": "danger",
+      "summary": "⚡️ Ночью дежурными средствами ПВО над Крымом и регионами России уничтожено 224 БПЛА — Минобороны РФ #РеспубликаКрым | Читайте нас в MAX",
+      "sourceName": "Правительство Республики Крым",
+      "sourceURL": "https://t.me/rk_gov/52159",
+      "timestamp": "2026-12-16T06:14:57Z",
+      "expiresAt": "2026-12-16T10:14:57Z"
+    },
+    {
+      "id": "voronezh-oblast-danger-1797400865",
+      "regionId": "voronezh-oblast",
+      "regionName": "Воронежская область",
+      "level": "danger",
+      "summary": "Отбой опасности атаки БПЛА в регионе!",
+      "sourceName": "Александр Гусев",
+      "sourceURL": "https://t.me/gusev_36/8215",
+      "timestamp": "2026-12-16T06:01:05Z",
+      "expiresAt": "2026-12-16T10:01:05Z"
+    },
+    {
+      "id": "kaluga-oblast-danger-1797394261",
+      "regionId": "kaluga-oblast",
+      "regionName": "Калужская область",
+      "level": "danger",
+      "summary": "Сегодня ночью силами ПВО уничтожены 9 БПЛА над территориями Барятинского, Жиздринского, Кировского, Козельского и Ферзиковского муниципальных округов, а также на окраине города Калуги. На местах работают оперативные группы. По предварительной информации, пострадавших и разрушений инфраструктуры нет.",
+      "sourceName": "Владислав Шапша",
+      "sourceURL": "https://t.me/Shapsha_VV/21307",
+      "timestamp": "2026-12-16T04:11:01Z",
+      "expiresAt": "2026-12-16T08:11:01Z"
+    },
+    {
+      "id": "zaporizhzhia-oblast-attention-1797407009",
+      "regionId": "zaporizhzhia-oblast",
+      "regionName": "Запорожская область",
       "level": "attention",
-      "summary": "г.Белгород - ещё фиксации БПЛА от госграницы. 📡",
+      "summary": "ЮГ Токмака фиксация БПЛА курсом на юг Запорожская область РФ",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-15T16:54:03Z",
-      "expiresAt": "2026-12-15T20:54:03Z",
-      "locality": "Белгород"
+      "timestamp": "2026-12-16T07:43:29Z",
+      "expiresAt": "2026-12-16T11:43:29Z"
     },
     {
-      "id": "tula-oblast-attention-1797352350",
-      "regionId": "tula-oblast",
-      "regionName": "Тульская область",
+      "id": "smolensk-oblast-attention-1797401031",
+      "regionId": "smolensk-oblast",
+      "regionName": "Смоленская область",
       "level": "attention",
-      "summary": "Региональная единовременная выплата при заключении контракта с ВС РФ в Тульской области — одна из самых больших в Центральном федеральном округе 🇷🇺 17 ноября Губернатор Дмитрий Миляев подписал указ о денежных выплатах военнослужащим, проходящим службу по контракту. 📌 Войска беспилотных систем (БпС) — новый род войск для ведения воздушных, наземных и морских ",
-      "sourceName": "Правительство Тульской области",
-      "sourceURL": "https://t.me/tularegion71/34008",
-      "timestamp": "2026-12-15T16:32:30Z",
-      "expiresAt": "2026-12-15T20:32:30Z"
+      "summary": "Уважаемые жители Смоленской области, прошедшей ночью над территорией региона силами Министерства обороны России сбит украинский БПЛА. Среди населения пострадавших нет, инфраструктура не повреждена. Единый номер экстренных служб – 112.",
+      "sourceName": "Василий Анохин",
+      "sourceURL": "https://t.me/anohin67/17191",
+      "timestamp": "2026-12-16T06:03:51Z",
+      "expiresAt": "2026-12-16T10:03:51Z"
     }
   ]
 }
