@@ -1,108 +1,39 @@
 {
-  "updatedAt": "2026-12-18T01:49:32Z",
+  "updatedAt": "2026-12-18T07:27:11Z",
   "alerts": [
     {
-      "id": "krasnodar-krai-danger-1797558183",
-      "regionId": "krasnodar-krai",
-      "regionName": "Краснодарский край",
-      "level": "danger",
-      "summary": "Краснодарский край, Ростовская область - опасность по БПЛА сохраняется. 📡",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-18T01:43:03Z",
-      "expiresAt": "2026-12-18T05:43:03Z"
-    },
-    {
-      "id": "rostov-oblast-danger-1797558183",
-      "regionId": "rostov-oblast",
-      "regionName": "Ростовская область",
-      "level": "danger",
-      "summary": "Краснодарский край, Ростовская область - опасность по БПЛА сохраняется. 📡",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-18T01:43:03Z",
-      "expiresAt": "2026-12-18T05:43:03Z"
-    },
-    {
-      "id": "crimea-danger-1797557335",
-      "regionId": "crimea",
-      "regionName": "Республика Крым",
-      "level": "danger",
-      "summary": "Южное Луговое Ленино и близлежащие Тревога по БПЛА Республика Крым",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-18T01:28:55Z",
-      "expiresAt": "2026-12-18T05:28:55Z"
-    },
-    {
-      "id": "kherson-oblast-danger-1797555158",
-      "regionId": "kherson-oblast",
-      "regionName": "Херсонская область",
-      "level": "danger",
-      "summary": "Геническ Николаевка Чонгар Предмостное и близлежащие Опасность по БПЛА Херсонская область РФ",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-18T00:52:38Z",
-      "expiresAt": "2026-12-18T04:52:38Z",
-      "locality": "Геническ"
-    },
-    {
-      "id": "bryansk-oblast-danger-1797551031",
-      "regionId": "bryansk-oblast",
-      "regionName": "Брянская область",
-      "level": "danger",
-      "summary": "Выгоничи Брянск Сельцо и близлежащие Опасность по БПЛА Брянская область",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-17T23:43:51Z",
-      "expiresAt": "2026-12-18T03:43:51Z",
-      "locality": "Брянск"
-    },
-    {
-      "id": "lnr-danger-1797548450",
+      "id": "lnr-danger-1797578208",
       "regionId": "lnr",
       "regionName": "Луганская Народная Республика",
       "level": "danger",
-      "summary": "Луганск Над город фиксация БПЛА Принять меры безопасности ЛНР",
+      "summary": "Лисичанск и близлежащие ЛНР опасность по БПЛА",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-17T23:00:50Z",
-      "expiresAt": "2026-12-18T03:00:50Z",
-      "locality": "Луганск"
+      "timestamp": "2026-12-18T07:16:48Z",
+      "expiresAt": "2026-12-18T11:16:48Z"
     },
     {
-      "id": "dnr-danger-1797546504",
-      "regionId": "dnr",
-      "regionName": "Донецкая Народная Республика",
+      "id": "crimea-danger-1797574518",
+      "regionId": "crimea",
+      "regionName": "Республика Крым",
       "level": "danger",
-      "summary": "Донецк Кировский район Опасность по БПЛА ДНР",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-17T22:28:24Z",
-      "expiresAt": "2026-12-18T02:28:24Z",
-      "locality": "Донецк"
+      "summary": "⚡️ Ночью дежурными средствами ПВО над Крымом, Черным и Азовским морями, а также регионами России уничтожено 341 БПЛА — Минобороны РФ #РеспубликаКрым | Читайте нас в MAX",
+      "sourceName": "Правительство Республики Крым",
+      "sourceURL": "https://t.me/rk_gov/52235",
+      "timestamp": "2026-12-18T06:15:18Z",
+      "expiresAt": "2026-12-18T10:15:18Z"
     },
     {
-      "id": "belgorod-oblast-danger-1797545503",
-      "regionId": "belgorod-oblast",
-      "regionName": "Белгородская область",
-      "level": "danger",
-      "summary": "Волоконовский МО Опасность по БПЛА Белгородская область",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-17T22:11:43Z",
-      "expiresAt": "2026-12-18T02:11:43Z"
-    },
-    {
-      "id": "zaporizhzhia-oblast-attention-1797555482",
-      "regionId": "zaporizhzhia-oblast",
-      "regionName": "Запорожская область",
+      "id": "rostov-oblast-attention-1797565927",
+      "regionId": "rostov-oblast",
+      "regionName": "Ростовская область",
       "level": "attention",
-      "summary": "Через Бановку с севера на юг Фиксация БПЛА Запорожская область РФ",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-18T00:58:02Z",
-      "expiresAt": "2026-12-18T04:58:02Z"
+      "summary": "Минувшей ночью в ходе отражения воздушной атаки на Ростовскую область БПЛА уничтожены в городе Таганроге и 3 районах области: Матвеево-Курганском, Неклиновском, Мясниковском. Информация о пострадавших и разрушениях на земле не поступала. Будет уточняться. ‼️ На Дону продолжает действовать запрет на фото- и видеосъемку беспилотных атак, а также размещение так",
+      "sourceName": "Юрий Слюсарь",
+      "sourceURL": "https://t.me/Yuri_Slusar/8264",
+      "timestamp": "2026-12-18T03:52:07Z",
+      "expiresAt": "2026-12-18T07:52:07Z",
+      "locality": "Таганрог"
     }
   ]
 }
