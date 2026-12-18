@@ -1,39 +1,82 @@
 {
-  "updatedAt": "2026-12-18T07:27:11Z",
+  "updatedAt": "2026-12-18T14:18:17Z",
   "alerts": [
     {
-      "id": "lnr-danger-1797578208",
-      "regionId": "lnr",
-      "regionName": "Луганская Народная Республика",
-      "level": "danger",
-      "summary": "Лисичанск и близлежащие ЛНР опасность по БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-18T07:16:48Z",
-      "expiresAt": "2026-12-18T11:16:48Z"
-    },
-    {
-      "id": "crimea-danger-1797574518",
+      "id": "crimea-danger-1797602620",
       "regionId": "crimea",
       "regionName": "Республика Крым",
       "level": "danger",
-      "summary": "⚡️ Ночью дежурными средствами ПВО над Крымом, Черным и Азовским морями, а также регионами России уничтожено 341 БПЛА — Минобороны РФ #РеспубликаКрым | Читайте нас в MAX",
-      "sourceName": "Правительство Республики Крым",
-      "sourceURL": "https://t.me/rk_gov/52235",
-      "timestamp": "2026-12-18T06:15:18Z",
-      "expiresAt": "2026-12-18T10:15:18Z"
+      "summary": "Ленинский район Кировский район Чауда Феодосийский район Опасность по БПЛА Республика Крым",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-18T14:03:40Z",
+      "expiresAt": "2026-12-18T18:03:40Z"
     },
     {
-      "id": "rostov-oblast-attention-1797565927",
-      "regionId": "rostov-oblast",
-      "regionName": "Ростовская область",
+      "id": "lnr-danger-1797602386",
+      "regionId": "lnr",
+      "regionName": "Луганская Народная Республика",
+      "level": "danger",
+      "summary": "Старобельский район Старобельск и близлежащие Тревога по БПЛА ЛНР",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-18T13:59:46Z",
+      "expiresAt": "2026-12-18T17:59:46Z"
+    },
+    {
+      "id": "zaporizhzhia-oblast-attention-1797602534",
+      "regionId": "zaporizhzhia-oblast",
+      "regionName": "Запорожская область",
       "level": "attention",
-      "summary": "Минувшей ночью в ходе отражения воздушной атаки на Ростовскую область БПЛА уничтожены в городе Таганроге и 3 районах области: Матвеево-Курганском, Неклиновском, Мясниковском. Информация о пострадавших и разрушениях на земле не поступала. Будет уточняться. ‼️ На Дону продолжает действовать запрет на фото- и видеосъемку беспилотных атак, а также размещение так",
-      "sourceName": "Юрий Слюсарь",
-      "sourceURL": "https://t.me/Yuri_Slusar/8264",
-      "timestamp": "2026-12-18T03:52:07Z",
-      "expiresAt": "2026-12-18T07:52:07Z",
-      "locality": "Таганрог"
+      "summary": "Между Черниговкой и Стульнево на ЮЗ фиксация БПЛА Запорожская область РФ",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-18T14:02:14Z",
+      "expiresAt": "2026-12-18T18:02:14Z"
+    },
+    {
+      "id": "kherson-oblast-attention-1797599055",
+      "regionId": "kherson-oblast",
+      "regionName": "Херсонская область",
+      "level": "attention",
+      "summary": "С св а направлении Каланчак Фиксация БПЛА Херсонская область РФ",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-18T13:04:15Z",
+      "expiresAt": "2026-12-18T17:04:15Z"
+    },
+    {
+      "id": "belgorod-oblast-attention-1797596553",
+      "regionId": "belgorod-oblast",
+      "regionName": "Белгородская область",
+      "level": "attention",
+      "summary": "Брянская область, Курская область, Белгородская область - возможны единичные фиксации БПЛА. 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-18T12:22:33Z",
+      "expiresAt": "2026-12-18T16:22:33Z"
+    },
+    {
+      "id": "bryansk-oblast-attention-1797596553",
+      "regionId": "bryansk-oblast",
+      "regionName": "Брянская область",
+      "level": "attention",
+      "summary": "Брянская область, Курская область, Белгородская область - возможны единичные фиксации БПЛА. 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-18T12:22:33Z",
+      "expiresAt": "2026-12-18T16:22:33Z"
+    },
+    {
+      "id": "kursk-oblast-attention-1797596553",
+      "regionId": "kursk-oblast",
+      "regionName": "Курская область",
+      "level": "attention",
+      "summary": "Брянская область, Курская область, Белгородская область - возможны единичные фиксации БПЛА. 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-18T12:22:33Z",
+      "expiresAt": "2026-12-18T16:22:33Z"
     }
   ]
 }
