@@ -1,86 +1,137 @@
 {
-  "updatedAt": "2026-12-19T07:03:49Z",
+  "updatedAt": "2026-12-19T13:12:03Z",
   "alerts": [
     {
-      "id": "belgorod-oblast-danger-1797663336",
-      "regionId": "belgorod-oblast",
-      "regionName": "Белгородская область",
-      "level": "danger",
-      "summary": "Валуйки и близлежащие Тревога по БПЛА Белгородская область",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-19T06:55:36Z",
-      "expiresAt": "2026-12-19T10:55:36Z",
-      "locality": "Валуйки"
-    },
-    {
-      "id": "lnr-danger-1797662952",
+      "id": "lnr-danger-1797681153",
       "regionId": "lnr",
       "regionName": "Луганская Народная Республика",
       "level": "danger",
-      "summary": "Тошковка и близлежащие Опасность по БПЛА ЛНР",
+      "summary": "ЛНР Ракетная опасность",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-19T06:49:12Z",
-      "expiresAt": "2026-12-19T10:49:12Z"
+      "timestamp": "2026-12-19T11:52:33Z",
+      "expiresAt": "2026-12-19T15:52:33Z"
     },
     {
-      "id": "dnr-danger-1797658491",
+      "id": "belgorod-oblast-danger-1797680847",
+      "regionId": "belgorod-oblast",
+      "regionName": "Белгородская область",
+      "level": "danger",
+      "summary": "Купино Короча и близлежащие Тревога по БПЛА Белгородская область",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-19T11:47:27Z",
+      "expiresAt": "2026-12-19T15:47:27Z"
+    },
+    {
+      "id": "kursk-oblast-danger-1797680765",
+      "regionId": "kursk-oblast",
+      "regionName": "Курская область",
+      "level": "danger",
+      "summary": "Пристень Курская область Опасность по БПЛА",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-19T11:46:05Z",
+      "expiresAt": "2026-12-19T15:46:05Z"
+    },
+    {
+      "id": "oryol-oblast-danger-1797680219",
+      "regionId": "oryol-oblast",
+      "regionName": "Орловская область",
+      "level": "danger",
+      "summary": "Орловская область Опасность по БПЛА",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-19T11:36:59Z",
+      "expiresAt": "2026-12-19T15:36:59Z"
+    },
+    {
+      "id": "dnr-danger-1797678737",
       "regionId": "dnr",
       "regionName": "Донецкая Народная Республика",
       "level": "danger",
-      "summary": "Горловка и близлежащие Опасность по БПЛА ДНР",
+      "summary": "Новосёловка, Чермалык Тельмановский район ДНР Опасность по БПЛА",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-19T05:34:51Z",
-      "expiresAt": "2026-12-19T09:34:51Z",
-      "locality": "Горловка"
+      "timestamp": "2026-12-19T11:12:17Z",
+      "expiresAt": "2026-12-19T15:12:17Z"
     },
     {
-      "id": "crimea-danger-1797658395",
-      "regionId": "crimea",
-      "regionName": "Республика Крым",
-      "level": "danger",
-      "summary": "В течение прошедшей ночи дежурными силами ПВО уничтожены 180 украинских БПЛА самолетного типа над Крымом, Ростовской областью Краснодарским краем и над акваториями Азовского и Черного морей, сообщили в Минобороны Росси #РеспубликаКрым",
-      "sourceName": "Правительство Республики Крым",
-      "sourceURL": "https://t.me/rk_gov/52325",
-      "timestamp": "2026-12-19T05:33:15Z",
-      "expiresAt": "2026-12-19T09:33:15Z"
-    },
-    {
-      "id": "zaporizhzhia-oblast-danger-1797657927",
+      "id": "zaporizhzhia-oblast-danger-1797678026",
       "regionId": "zaporizhzhia-oblast",
       "regionName": "Запорожская область",
       "level": "danger",
-      "summary": "Ботиево Строгановка и близлежащие Опасность по БПЛА Запорожская область РФ",
+      "summary": "дорога Приморск- Осипенко- Червоное поле Запорожская область РФ опасность по БПЛА сохраняется",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-19T05:25:27Z",
-      "expiresAt": "2026-12-19T09:25:27Z"
+      "timestamp": "2026-12-19T11:00:26Z",
+      "expiresAt": "2026-12-19T15:00:26Z"
     },
     {
-      "id": "dnr-danger-1797654591",
-      "regionId": "dnr",
-      "regionName": "Донецкая Народная Республика",
+      "id": "voronezh-oblast-danger-1797676262",
+      "regionId": "voronezh-oblast",
+      "regionName": "Воронежская область",
       "level": "danger",
-      "summary": "В дополнение к ранее опубликованной информации. В результате ночной воздушной атаки ещё два человека - мужчина и женщина, пострадали в городе Донецке Ростовской области. Врачи оказали всю необходимую помощь на месте, оба пострадавших от госпитализации отказались. Желаю скорейшего выздоровления. В ходе отражения атаки более 40 БПЛА уничтожены в городах Ростов",
-      "sourceName": "Юрий Слюсарь",
-      "sourceURL": "https://t.me/Yuri_Slusar/8280",
-      "timestamp": "2026-12-19T04:29:51Z",
-      "expiresAt": "2026-12-19T08:29:51Z",
-      "locality": "Донецк"
+      "summary": "Отбой опасности атаки БПЛА в регионе!",
+      "sourceName": "Александр Гусев",
+      "sourceURL": "https://t.me/gusev_36/8247",
+      "timestamp": "2026-12-19T10:31:02Z",
+      "expiresAt": "2026-12-19T14:31:02Z"
     },
     {
-      "id": "rostov-oblast-danger-1797654591",
-      "regionId": "rostov-oblast",
-      "regionName": "Ростовская область",
+      "id": "kherson-oblast-danger-1797674895",
+      "regionId": "kherson-oblast",
+      "regionName": "Херсонская область",
       "level": "danger",
-      "summary": "Каменск-Шахтинский, Ростов-на-Дону, Таганрог. В дополнение к ранее опубликованной информации. В результате ночной воздушной атаки ещё два человека - мужчина и женщина, пострадали в городе Донецке Ростовской области. Врачи оказали всю необходимую помощь на месте, оба пострадавших от госпитализации отказались. Желаю скорейшего выздоровления. В ходе отражения а",
-      "sourceName": "Юрий Слюсарь",
-      "sourceURL": "https://t.me/Yuri_Slusar/8280",
-      "timestamp": "2026-12-19T04:29:51Z",
-      "expiresAt": "2026-12-19T08:29:51Z",
-      "locality": "Каменск-Шахтинский, Ростов-на-Дону, Таганрог"
+      "summary": "Чаплынка и близлежащие Опасность по БПЛА Хорнет Херсонская область РФ",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-19T10:08:15Z",
+      "expiresAt": "2026-12-19T14:08:15Z"
+    },
+    {
+      "id": "crimea-danger-1797674397",
+      "regionId": "crimea",
+      "regionName": "Республика Крым",
+      "level": "danger",
+      "summary": "На территории Крыма действует запрет на распространение фото- и видеоматериалов, географических координат и иных данных о работе систем противовоздушной обороны, последствиях применения беспилотных летательных аппаратов и других чрезвычайных происшествиях 📝 Соответствующий указ принят с целью обеспечения общественной безопасности, охраны военных, важных госу",
+      "sourceName": "Правительство Республики Крым",
+      "sourceURL": "https://t.me/rk_gov/52335",
+      "timestamp": "2026-12-19T09:59:57Z",
+      "expiresAt": "2026-12-19T13:59:57Z"
+    },
+    {
+      "id": "voronezh-oblast-danger-1797672038",
+      "regionId": "voronezh-oblast",
+      "regionName": "Воронежская область",
+      "level": "danger",
+      "summary": "Внимание! Уважаемые жители Воронежской области, на территории региона объявлена опасность атаки БПЛА. Зайдите в помещение, отойдите от окон. Если увидели БПЛА — сразу уходите из зоны его видимости и позвоните по телефону 112.",
+      "sourceName": "Александр Гусев",
+      "sourceURL": "https://t.me/gusev_36/8246",
+      "timestamp": "2026-12-19T09:20:38Z",
+      "expiresAt": "2026-12-19T13:20:38Z"
+    },
+    {
+      "id": "crimea-attention-1797682074",
+      "regionId": "crimea",
+      "regionName": "Республика Крым",
+      "level": "attention",
+      "summary": "Выдача оборудования Республика Крым. ❤️ ❤️ ❤️ внимание по бпла",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-19T12:07:54Z",
+      "expiresAt": "2026-12-19T16:07:54Z"
+    },
+    {
+      "id": "voronezh-oblast-attention-1797681017",
+      "regionId": "voronezh-oblast",
+      "regionName": "Воронежская область",
+      "level": "attention",
+      "summary": "Воронежская область Внимание по БПЛА от Белгородской области",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-19T11:50:17Z",
+      "expiresAt": "2026-12-19T15:50:17Z"
     }
   ]
 }
