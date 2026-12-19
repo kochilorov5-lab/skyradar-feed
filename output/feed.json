@@ -1,96 +1,86 @@
 {
-  "updatedAt": "2026-12-19T01:44:37Z",
+  "updatedAt": "2026-12-19T07:03:49Z",
   "alerts": [
     {
-      "id": "voronezh-oblast-danger-1797643725",
-      "regionId": "voronezh-oblast",
-      "regionName": "Воронежская область",
+      "id": "belgorod-oblast-danger-1797663336",
+      "regionId": "belgorod-oblast",
+      "regionName": "Белгородская область",
       "level": "danger",
-      "summary": "Ольховатский район, Воронежская область - опасность по БПЛА. 📡",
+      "summary": "Валуйки и близлежащие Тревога по БПЛА Белгородская область",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-19T01:28:45Z",
-      "expiresAt": "2026-12-19T05:28:45Z"
+      "timestamp": "2026-12-19T06:55:36Z",
+      "expiresAt": "2026-12-19T10:55:36Z",
+      "locality": "Валуйки"
     },
     {
-      "id": "crimea-danger-1797639966",
-      "regionId": "crimea",
-      "regionName": "Республика Крым",
+      "id": "lnr-danger-1797662952",
+      "regionId": "lnr",
+      "regionName": "Луганская Народная Республика",
       "level": "danger",
-      "summary": "Мыс Чауда Отбой тревоги по БПЛА Режим внимание остаётся Республика Крым",
+      "summary": "Тошковка и близлежащие Опасность по БПЛА ЛНР",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-19T00:26:06Z",
-      "expiresAt": "2026-12-19T04:26:06Z"
+      "timestamp": "2026-12-19T06:49:12Z",
+      "expiresAt": "2026-12-19T10:49:12Z"
     },
     {
-      "id": "krasnodar-krai-danger-1797637130",
-      "regionId": "krasnodar-krai",
-      "regionName": "Краснодарский край",
-      "level": "danger",
-      "summary": "Ильский Афипский Краснодар и близлежащие Тревога по БПЛА Краснодарский край",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-18T23:38:50Z",
-      "expiresAt": "2026-12-19T03:38:50Z",
-      "locality": "Краснодар"
-    },
-    {
-      "id": "zaporizhzhia-oblast-danger-1797634979",
-      "regionId": "zaporizhzhia-oblast",
-      "regionName": "Запорожская область",
-      "level": "danger",
-      "summary": "Мелитополь и близлежащие Тревога по БПЛА Запорожская область РФ",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-18T23:02:59Z",
-      "expiresAt": "2026-12-19T03:02:59Z",
-      "locality": "Мелитополь"
-    },
-    {
-      "id": "voronezh-oblast-danger-1797634878",
-      "regionId": "voronezh-oblast",
-      "regionName": "Воронежская область",
-      "level": "danger",
-      "summary": "Внимание! Россошанский и Ольховатский районы — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. Зайдите в помещение, отойдите от окон. Если увидели БПЛА — сразу уходите из зоны его видимости и позвоните по телефону 112.",
-      "sourceName": "Александр Гусев",
-      "sourceURL": "https://t.me/gusev_36/8243",
-      "timestamp": "2026-12-18T23:01:18Z",
-      "expiresAt": "2026-12-19T03:01:18Z"
-    },
-    {
-      "id": "rostov-oblast-danger-1797634229",
-      "regionId": "rostov-oblast",
-      "regionName": "Ростовская область",
-      "level": "danger",
-      "summary": "Ростов-на-Дону. ‼️ Прямо сейчас идет отражение воздушной атаки в Ростове-на-Дону. Работают силы ПВО. Ранен один человек. Он госпитализирован в больницу. Медики оказывают всю необходимую помощь. Желаю скорейшего выздоровления пострадавшему. В Ворошиловском районе эвакуированы 350 жителей многоквартирного дома, который поврежден в результате падения обломков Б",
-      "sourceName": "Юрий Слюсарь",
-      "sourceURL": "https://t.me/Yuri_Slusar/8279",
-      "timestamp": "2026-12-18T22:50:29Z",
-      "expiresAt": "2026-12-19T02:50:29Z",
-      "locality": "Ростов-на-Дону"
-    },
-    {
-      "id": "rostov-oblast-danger-1797632849",
-      "regionId": "rostov-oblast",
-      "regionName": "Ростовская область",
-      "level": "danger",
-      "summary": "Неклиновский район Ростовская область Тревога по БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-18T22:27:29Z",
-      "expiresAt": "2026-12-19T02:27:29Z"
-    },
-    {
-      "id": "dnr-danger-1797632795",
+      "id": "dnr-danger-1797658491",
       "regionId": "dnr",
       "regionName": "Донецкая Народная Республика",
       "level": "danger",
-      "summary": "Волноваха и близлежащие Тревога по БПЛА ДНР",
+      "summary": "Горловка и близлежащие Опасность по БПЛА ДНР",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-18T22:26:35Z",
-      "expiresAt": "2026-12-19T02:26:35Z"
+      "timestamp": "2026-12-19T05:34:51Z",
+      "expiresAt": "2026-12-19T09:34:51Z",
+      "locality": "Горловка"
+    },
+    {
+      "id": "crimea-danger-1797658395",
+      "regionId": "crimea",
+      "regionName": "Республика Крым",
+      "level": "danger",
+      "summary": "В течение прошедшей ночи дежурными силами ПВО уничтожены 180 украинских БПЛА самолетного типа над Крымом, Ростовской областью Краснодарским краем и над акваториями Азовского и Черного морей, сообщили в Минобороны Росси #РеспубликаКрым",
+      "sourceName": "Правительство Республики Крым",
+      "sourceURL": "https://t.me/rk_gov/52325",
+      "timestamp": "2026-12-19T05:33:15Z",
+      "expiresAt": "2026-12-19T09:33:15Z"
+    },
+    {
+      "id": "zaporizhzhia-oblast-danger-1797657927",
+      "regionId": "zaporizhzhia-oblast",
+      "regionName": "Запорожская область",
+      "level": "danger",
+      "summary": "Ботиево Строгановка и близлежащие Опасность по БПЛА Запорожская область РФ",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-19T05:25:27Z",
+      "expiresAt": "2026-12-19T09:25:27Z"
+    },
+    {
+      "id": "dnr-danger-1797654591",
+      "regionId": "dnr",
+      "regionName": "Донецкая Народная Республика",
+      "level": "danger",
+      "summary": "В дополнение к ранее опубликованной информации. В результате ночной воздушной атаки ещё два человека - мужчина и женщина, пострадали в городе Донецке Ростовской области. Врачи оказали всю необходимую помощь на месте, оба пострадавших от госпитализации отказались. Желаю скорейшего выздоровления. В ходе отражения атаки более 40 БПЛА уничтожены в городах Ростов",
+      "sourceName": "Юрий Слюсарь",
+      "sourceURL": "https://t.me/Yuri_Slusar/8280",
+      "timestamp": "2026-12-19T04:29:51Z",
+      "expiresAt": "2026-12-19T08:29:51Z",
+      "locality": "Донецк"
+    },
+    {
+      "id": "rostov-oblast-danger-1797654591",
+      "regionId": "rostov-oblast",
+      "regionName": "Ростовская область",
+      "level": "danger",
+      "summary": "Каменск-Шахтинский, Ростов-на-Дону, Таганрог. В дополнение к ранее опубликованной информации. В результате ночной воздушной атаки ещё два человека - мужчина и женщина, пострадали в городе Донецке Ростовской области. Врачи оказали всю необходимую помощь на месте, оба пострадавших от госпитализации отказались. Желаю скорейшего выздоровления. В ходе отражения а",
+      "sourceName": "Юрий Слюсарь",
+      "sourceURL": "https://t.me/Yuri_Slusar/8280",
+      "timestamp": "2026-12-19T04:29:51Z",
+      "expiresAt": "2026-12-19T08:29:51Z",
+      "locality": "Каменск-Шахтинский, Ростов-на-Дону, Таганрог"
     }
   ]
 }
