@@ -1,38 +1,74 @@
 {
-  "updatedAt": "2026-12-18T22:44:04Z",
+  "updatedAt": "2026-12-19T01:44:37Z",
   "alerts": [
     {
-      "id": "krasnodar-krai-danger-1797633471",
-      "regionId": "krasnodar-krai",
-      "regionName": "Краснодарский край",
+      "id": "voronezh-oblast-danger-1797643725",
+      "regionId": "voronezh-oblast",
+      "regionName": "Воронежская область",
       "level": "danger",
-      "summary": "Причерноморье Краснодарского края Ракетная опасность В том числе Крымский мост Керченский полуостров Таманский полуостров",
+      "summary": "Ольховатский район, Воронежская область - опасность по БПЛА. 📡",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-18T22:37:51Z",
-      "expiresAt": "2026-12-19T02:37:51Z"
+      "timestamp": "2026-12-19T01:28:45Z",
+      "expiresAt": "2026-12-19T05:28:45Z"
     },
     {
-      "id": "adygea-danger-1797633471",
-      "regionId": "adygea",
-      "regionName": "Республика Адыгея",
-      "level": "danger",
-      "summary": "Причерноморье Краснодарского края Ракетная опасность В том числе Крымский мост Керченский полуостров Таманский полуостров",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-18T22:37:51Z",
-      "expiresAt": "2026-12-19T02:37:51Z"
-    },
-    {
-      "id": "crimea-danger-1797633360",
+      "id": "crimea-danger-1797639966",
       "regionId": "crimea",
       "regionName": "Республика Крым",
       "level": "danger",
-      "summary": "Войково Глазовка и близлежащие Тревога по БПЛА Республика Крым",
+      "summary": "Мыс Чауда Отбой тревоги по БПЛА Режим внимание остаётся Республика Крым",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-18T22:36:00Z",
-      "expiresAt": "2026-12-19T02:36:00Z"
+      "timestamp": "2026-12-19T00:26:06Z",
+      "expiresAt": "2026-12-19T04:26:06Z"
+    },
+    {
+      "id": "krasnodar-krai-danger-1797637130",
+      "regionId": "krasnodar-krai",
+      "regionName": "Краснодарский край",
+      "level": "danger",
+      "summary": "Ильский Афипский Краснодар и близлежащие Тревога по БПЛА Краснодарский край",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-18T23:38:50Z",
+      "expiresAt": "2026-12-19T03:38:50Z",
+      "locality": "Краснодар"
+    },
+    {
+      "id": "zaporizhzhia-oblast-danger-1797634979",
+      "regionId": "zaporizhzhia-oblast",
+      "regionName": "Запорожская область",
+      "level": "danger",
+      "summary": "Мелитополь и близлежащие Тревога по БПЛА Запорожская область РФ",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-18T23:02:59Z",
+      "expiresAt": "2026-12-19T03:02:59Z",
+      "locality": "Мелитополь"
+    },
+    {
+      "id": "voronezh-oblast-danger-1797634878",
+      "regionId": "voronezh-oblast",
+      "regionName": "Воронежская область",
+      "level": "danger",
+      "summary": "Внимание! Россошанский и Ольховатский районы — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. Зайдите в помещение, отойдите от окон. Если увидели БПЛА — сразу уходите из зоны его видимости и позвоните по телефону 112.",
+      "sourceName": "Александр Гусев",
+      "sourceURL": "https://t.me/gusev_36/8243",
+      "timestamp": "2026-12-18T23:01:18Z",
+      "expiresAt": "2026-12-19T03:01:18Z"
+    },
+    {
+      "id": "rostov-oblast-danger-1797634229",
+      "regionId": "rostov-oblast",
+      "regionName": "Ростовская область",
+      "level": "danger",
+      "summary": "Ростов-на-Дону. ‼️ Прямо сейчас идет отражение воздушной атаки в Ростове-на-Дону. Работают силы ПВО. Ранен один человек. Он госпитализирован в больницу. Медики оказывают всю необходимую помощь. Желаю скорейшего выздоровления пострадавшему. В Ворошиловском районе эвакуированы 350 жителей многоквартирного дома, который поврежден в результате падения обломков Б",
+      "sourceName": "Юрий Слюсарь",
+      "sourceURL": "https://t.me/Yuri_Slusar/8279",
+      "timestamp": "2026-12-18T22:50:29Z",
+      "expiresAt": "2026-12-19T02:50:29Z",
+      "locality": "Ростов-на-Дону"
     },
     {
       "id": "rostov-oblast-danger-1797632849",
@@ -55,106 +91,6 @@
       "sourceURL": "https://radar-map.ru/",
       "timestamp": "2026-12-18T22:26:35Z",
       "expiresAt": "2026-12-19T02:26:35Z"
-    },
-    {
-      "id": "lnr-danger-1797630013",
-      "regionId": "lnr",
-      "regionName": "Луганская Народная Республика",
-      "level": "danger",
-      "summary": "Красный Луч и близлежащие Тревога по БПЛА ЛНР",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-18T21:40:13Z",
-      "expiresAt": "2026-12-19T01:40:13Z"
-    },
-    {
-      "id": "kherson-oblast-danger-1797629792",
-      "regionId": "kherson-oblast",
-      "regionName": "Херсонская область",
-      "level": "danger",
-      "summary": "Херсонская область РФ Тревога по БПЛА от р Днепр",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-18T21:36:32Z",
-      "expiresAt": "2026-12-19T01:36:32Z"
-    },
-    {
-      "id": "zaporizhzhia-oblast-danger-1797629236",
-      "regionId": "zaporizhzhia-oblast",
-      "regionName": "Запорожская область",
-      "level": "danger",
-      "summary": "Великая Белозерка и близлежащие Тревога по БПЛА Запорожская область РФ",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-18T21:27:16Z",
-      "expiresAt": "2026-12-19T01:27:16Z"
-    },
-    {
-      "id": "belgorod-oblast-danger-1797627817",
-      "regionId": "belgorod-oblast",
-      "regionName": "Белгородская область",
-      "level": "danger",
-      "summary": "Белгородская область Воронежская область Тревога по БПЛА От ЛНР",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-18T21:03:37Z",
-      "expiresAt": "2026-12-19T01:03:37Z"
-    },
-    {
-      "id": "voronezh-oblast-danger-1797627817",
-      "regionId": "voronezh-oblast",
-      "regionName": "Воронежская область",
-      "level": "danger",
-      "summary": "Белгородская область Воронежская область Тревога по БПЛА От ЛНР",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-18T21:03:37Z",
-      "expiresAt": "2026-12-19T01:03:37Z"
-    },
-    {
-      "id": "vladimir-oblast-danger-1797624248",
-      "regionId": "vladimir-oblast",
-      "regionName": "Владимирская область",
-      "level": "danger",
-      "summary": "Ивановская область Владимирская область Опасность по БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-18T20:04:08Z",
-      "expiresAt": "2026-12-19T00:04:08Z"
-    },
-    {
-      "id": "ivanovo-oblast-danger-1797624248",
-      "regionId": "ivanovo-oblast",
-      "regionName": "Ивановская область",
-      "level": "danger",
-      "summary": "Ивановская область Владимирская область Опасность по БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-18T20:04:08Z",
-      "expiresAt": "2026-12-19T00:04:08Z"
-    },
-    {
-      "id": "bryansk-oblast-danger-1797619710",
-      "regionId": "bryansk-oblast",
-      "regionName": "Брянская область",
-      "level": "danger",
-      "summary": "Брянск, Сельцо и близлежащие, Брянская область - опасность по БПЛА. 📡",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-18T18:48:30Z",
-      "expiresAt": "2026-12-18T22:48:30Z",
-      "locality": "Брянск"
-    },
-    {
-      "id": "volgograd-oblast-attention-1797625040",
-      "regionId": "volgograd-oblast",
-      "regionName": "Волгоградская область",
-      "level": "attention",
-      "summary": "Кумылженский район Волгоградская область Фиксация БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-18T20:17:20Z",
-      "expiresAt": "2026-12-19T00:17:20Z"
     }
   ]
 }
