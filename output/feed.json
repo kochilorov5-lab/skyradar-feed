@@ -1,149 +1,197 @@
 {
-  "updatedAt": "2026-12-19T23:31:41Z",
+  "updatedAt": "2026-12-20T02:21:59Z",
   "alerts": [
     {
-      "id": "krasnodar-krai-danger-1797723050",
-      "regionId": "krasnodar-krai",
-      "regionName": "Краснодарский край",
-      "level": "danger",
-      "summary": "Сивашское Новотроицкий МО Тревога по БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-19T23:30:50Z",
-      "expiresAt": "2026-12-20T03:30:50Z"
-    },
-    {
-      "id": "crimea-danger-1797723023",
+      "id": "crimea-danger-1797733120",
       "regionId": "crimea",
       "regionName": "Республика Крым",
       "level": "danger",
-      "summary": "Донузлав Мирный Молочное Витино Уютное Заозёрное Евпатория Опасность по БПЛА с моря Республика Крым",
+      "summary": "Курортное и близлежащие Ракетная опасность Республика Крым",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-19T23:30:23Z",
-      "expiresAt": "2026-12-20T03:30:23Z",
-      "locality": "Евпатория"
+      "timestamp": "2026-12-20T02:18:40Z",
+      "expiresAt": "2026-12-20T06:18:40Z"
     },
     {
-      "id": "kherson-oblast-danger-1797722606",
-      "regionId": "kherson-oblast",
-      "regionName": "Херсонская область",
+      "id": "kirov-oblast-danger-1797733108",
+      "regionId": "kirov-oblast",
+      "regionName": "Кировская область",
       "level": "danger",
-      "summary": "Чаплынский район Тревога по БПЛА Херсонская область РФ",
+      "summary": "Кировская область Опасность по БПЛА",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-19T23:23:26Z",
-      "expiresAt": "2026-12-20T03:23:26Z"
+      "timestamp": "2026-12-20T02:18:28Z",
+      "expiresAt": "2026-12-20T06:18:28Z"
     },
     {
-      "id": "lnr-danger-1797722434",
-      "regionId": "lnr",
-      "regionName": "Луганская Народная Республика",
+      "id": "udmurtia-danger-1797733108",
+      "regionId": "udmurtia",
+      "regionName": "Удмуртская Республика",
       "level": "danger",
-      "summary": "Новопсков и близлежащие Тревога по БПЛА ЛНР",
+      "summary": "Республика Удмуртия Опасность по БПЛА",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-19T23:20:34Z",
-      "expiresAt": "2026-12-20T03:20:34Z"
+      "timestamp": "2026-12-20T02:18:28Z",
+      "expiresAt": "2026-12-20T06:18:28Z"
     },
     {
-      "id": "zaporizhzhia-oblast-danger-1797722433",
+      "id": "krasnodar-krai-danger-1797732654",
+      "regionId": "krasnodar-krai",
+      "regionName": "Краснодарский край",
+      "level": "danger",
+      "summary": "Анапский район Темрюкский район Краснодарский край Продолжаются сбития и работа ПВО по БПЛА",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-20T02:10:54Z",
+      "expiresAt": "2026-12-20T06:10:54Z"
+    },
+    {
+      "id": "perm-krai-danger-1797732622",
+      "regionId": "perm-krai",
+      "regionName": "Пермский край",
+      "level": "danger",
+      "summary": "Закамск, Култаево, г.Пермь, Березники, Губаха, Соликамск, Пермский край - опасность по БПЛА. 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-20T02:10:22Z",
+      "expiresAt": "2026-12-20T06:10:22Z",
+      "locality": "Березники, Пермь"
+    },
+    {
+      "id": "zaporizhzhia-oblast-danger-1797732397",
       "regionId": "zaporizhzhia-oblast",
       "regionName": "Запорожская область",
       "level": "danger",
-      "summary": "Запорожская область РФ Тревога по БПЛА сохраняется Возможно со сбросами ФПВ",
+      "summary": "ЛДНР Запорожская область РФ Авиационная ракетно-бомбовая опасность",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-19T23:20:33Z",
-      "expiresAt": "2026-12-20T03:20:33Z"
+      "timestamp": "2026-12-20T02:06:37Z",
+      "expiresAt": "2026-12-20T06:06:37Z"
     },
     {
-      "id": "kabardino-balkaria-danger-1797722332",
-      "regionId": "kabardino-balkaria",
-      "regionName": "Кабардино-Балкарская Республика",
+      "id": "kherson-oblast-danger-1797731103",
+      "regionId": "kherson-oblast",
+      "regionName": "Херсонская область",
       "level": "danger",
-      "summary": "Карачаево-Черкесская Республика Кабардино-Балкарская Республика Республика Северная Осетия — Алания Республика Ингушетия Республика Дагестан Чеченская Республика Опасность по БПЛА",
+      "summary": "Херсонская область РФ Авиационная ракетно бомбовая опасность",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-19T23:18:52Z",
-      "expiresAt": "2026-12-20T03:18:52Z"
+      "timestamp": "2026-12-20T01:45:03Z",
+      "expiresAt": "2026-12-20T05:45:03Z"
     },
     {
-      "id": "karachay-cherkessia-danger-1797722332",
-      "regionId": "karachay-cherkessia",
-      "regionName": "Карачаево-Черкесская Республика",
+      "id": "penza-oblast-danger-1797728764",
+      "regionId": "penza-oblast",
+      "regionName": "Пензенская область",
       "level": "danger",
-      "summary": "Карачаево-Черкесская Республика Кабардино-Балкарская Республика Республика Северная Осетия — Алания Республика Ингушетия Республика Дагестан Чеченская Республика Опасность по БПЛА",
+      "summary": "Саратовская область Пензенская область Опасность по БПЛА",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-19T23:18:52Z",
-      "expiresAt": "2026-12-20T03:18:52Z"
+      "timestamp": "2026-12-20T01:06:04Z",
+      "expiresAt": "2026-12-20T05:06:04Z"
     },
     {
-      "id": "dagestan-danger-1797722332",
-      "regionId": "dagestan",
-      "regionName": "Республика Дагестан",
+      "id": "saratov-oblast-danger-1797728764",
+      "regionId": "saratov-oblast",
+      "regionName": "Саратовская область",
       "level": "danger",
-      "summary": "Карачаево-Черкесская Республика Кабардино-Балкарская Республика Республика Северная Осетия — Алания Республика Ингушетия Республика Дагестан Чеченская Республика Опасность по БПЛА",
+      "summary": "Саратовская область Пензенская область Опасность по БПЛА",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-19T23:18:52Z",
-      "expiresAt": "2026-12-20T03:18:52Z"
+      "timestamp": "2026-12-20T01:06:04Z",
+      "expiresAt": "2026-12-20T05:06:04Z"
     },
     {
-      "id": "ingushetia-danger-1797722332",
-      "regionId": "ingushetia",
-      "regionName": "Республика Ингушетия",
+      "id": "bryansk-oblast-danger-1797728269",
+      "regionId": "bryansk-oblast",
+      "regionName": "Брянская область",
       "level": "danger",
-      "summary": "Карачаево-Черкесская Республика Кабардино-Балкарская Республика Республика Северная Осетия — Алания Республика Ингушетия Республика Дагестан Чеченская Республика Опасность по БПЛА",
+      "summary": "Клинцы и близлежащие, Брянская область - опасность по БПЛА. 📡",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-19T23:18:52Z",
-      "expiresAt": "2026-12-20T03:18:52Z"
+      "timestamp": "2026-12-20T00:57:49Z",
+      "expiresAt": "2026-12-20T04:57:49Z",
+      "locality": "Клинцы"
     },
     {
-      "id": "north-ossetia-danger-1797722332",
-      "regionId": "north-ossetia",
-      "regionName": "Республика Северная Осетия — Алания",
-      "level": "danger",
-      "summary": "Карачаево-Черкесская Республика Кабардино-Балкарская Республика Республика Северная Осетия — Алания Республика Ингушетия Республика Дагестан Чеченская Республика Опасность по БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-19T23:18:52Z",
-      "expiresAt": "2026-12-20T03:18:52Z"
-    },
-    {
-      "id": "chechnya-danger-1797722332",
-      "regionId": "chechnya",
-      "regionName": "Чеченская Республика",
-      "level": "danger",
-      "summary": "Карачаево-Черкесская Республика Кабардино-Балкарская Республика Республика Северная Осетия — Алания Республика Ингушетия Республика Дагестан Чеченская Республика Опасность по БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-19T23:18:52Z",
-      "expiresAt": "2026-12-20T03:18:52Z"
-    },
-    {
-      "id": "stavropol-krai-danger-1797722058",
+      "id": "stavropol-krai-danger-1797723439",
       "regionId": "stavropol-krai",
       "regionName": "Ставропольский край",
       "level": "danger",
-      "summary": "Ставропольский край Опасность по БПЛА",
+      "summary": "Ставропольский край - опасность по БПЛА. 📡",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-19T23:14:18Z",
-      "expiresAt": "2026-12-20T03:14:18Z"
+      "timestamp": "2026-12-19T23:37:19Z",
+      "expiresAt": "2026-12-20T03:37:19Z"
     },
     {
-      "id": "dnr-danger-1797722021",
-      "regionId": "dnr",
-      "regionName": "Донецкая Народная Республика",
+      "id": "dagestan-danger-1797723406",
+      "regionId": "dagestan",
+      "regionName": "Республика Дагестан",
       "level": "danger",
-      "summary": "Иловайск Харцызск и близлежащие Тревога по БПЛА ЛДНР",
+      "summary": "Владикавказ, Моздок, Республика Северная Осетия —Алания / Грозный, Чеченская Республика / Каспийск, Порт Каспийск, Республика Дагестан - опасность по БПЛА. 📡",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-19T23:13:41Z",
-      "expiresAt": "2026-12-20T03:13:41Z"
+      "timestamp": "2026-12-19T23:36:46Z",
+      "expiresAt": "2026-12-20T03:36:46Z",
+      "locality": "Каспийск"
+    },
+    {
+      "id": "north-ossetia-danger-1797723406",
+      "regionId": "north-ossetia",
+      "regionName": "Республика Северная Осетия — Алания",
+      "level": "danger",
+      "summary": "Владикавказ, Моздок, Республика Северная Осетия —Алания / Грозный, Чеченская Республика / Каспийск, Порт Каспийск, Республика Дагестан - опасность по БПЛА. 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-19T23:36:46Z",
+      "expiresAt": "2026-12-20T03:36:46Z",
+      "locality": "Владикавказ"
+    },
+    {
+      "id": "chechnya-danger-1797723406",
+      "regionId": "chechnya",
+      "regionName": "Чеченская Республика",
+      "level": "danger",
+      "summary": "Владикавказ, Моздок, Республика Северная Осетия —Алания / Грозный, Чеченская Республика / Каспийск, Порт Каспийск, Республика Дагестан - опасность по БПЛА. 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-19T23:36:46Z",
+      "expiresAt": "2026-12-20T03:36:46Z",
+      "locality": "Грозный"
+    },
+    {
+      "id": "kabardino-balkaria-danger-1797723386",
+      "regionId": "kabardino-balkaria",
+      "regionName": "Кабардино-Балкарская Республика",
+      "level": "danger",
+      "summary": "Кабардино-Балкарская Республика, Карачаево-Черкесская Республика, Республика Дагестан, Республика Ингушетия, Республика Северная Осетия - Алания, Чеченская Республика - опасность по БПЛА. 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-19T23:36:26Z",
+      "expiresAt": "2026-12-20T03:36:26Z"
+    },
+    {
+      "id": "karachay-cherkessia-danger-1797723386",
+      "regionId": "karachay-cherkessia",
+      "regionName": "Карачаево-Черкесская Республика",
+      "level": "danger",
+      "summary": "Кабардино-Балкарская Республика, Карачаево-Черкесская Республика, Республика Дагестан, Республика Ингушетия, Республика Северная Осетия - Алания, Чеченская Республика - опасность по БПЛА. 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-19T23:36:26Z",
+      "expiresAt": "2026-12-20T03:36:26Z"
+    },
+    {
+      "id": "ingushetia-danger-1797723386",
+      "regionId": "ingushetia",
+      "regionName": "Республика Ингушетия",
+      "level": "danger",
+      "summary": "Кабардино-Балкарская Республика, Карачаево-Черкесская Республика, Республика Дагестан, Республика Ингушетия, Республика Северная Осетия - Алания, Чеченская Республика - опасность по БПЛА. 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-19T23:36:26Z",
+      "expiresAt": "2026-12-20T03:36:26Z"
     },
     {
       "id": "kostroma-oblast-danger-1797721027",
@@ -190,60 +238,26 @@
       "expiresAt": "2026-12-20T02:30:40Z"
     },
     {
-      "id": "chuvashia-danger-1797717801",
-      "regionId": "chuvashia",
-      "regionName": "Чувашская Республика",
-      "level": "danger",
-      "summary": "Порецкий район Шумерлинский район Алатырский район Республика Чувашия Опасность по БПЛА",
+      "id": "rostov-oblast-attention-1797729100",
+      "regionId": "rostov-oblast",
+      "regionName": "Ростовская область",
+      "level": "attention",
+      "summary": "Верхнедонской район Чертковский район Ростовская область Фиксации БПЛА",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-19T22:03:21Z",
-      "expiresAt": "2026-12-20T02:03:21Z"
+      "timestamp": "2026-12-20T01:11:40Z",
+      "expiresAt": "2026-12-20T05:11:40Z"
     },
     {
-      "id": "moscow-oblast-danger-1797717431",
-      "regionId": "moscow-oblast",
-      "regionName": "Московская область",
-      "level": "danger",
-      "summary": "Московская область - опасность по БПЛА от Рязанской области. 📡",
+      "id": "voronezh-oblast-attention-1797729072",
+      "regionId": "voronezh-oblast",
+      "regionName": "Воронежская область",
+      "level": "attention",
+      "summary": "Богучарский район Кантемировский район Воронежская область Фиксации БПЛА",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-19T21:57:11Z",
-      "expiresAt": "2026-12-20T01:57:11Z"
-    },
-    {
-      "id": "yaroslavl-oblast-danger-1797717051",
-      "regionId": "yaroslavl-oblast",
-      "regionName": "Ярославская область",
-      "level": "danger",
-      "summary": "Ярославская область Опасность по БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-19T21:50:51Z",
-      "expiresAt": "2026-12-20T01:50:51Z"
-    },
-    {
-      "id": "bryansk-oblast-danger-1797712638",
-      "regionId": "bryansk-oblast",
-      "regionName": "Брянская область",
-      "level": "danger",
-      "summary": "Брянская область - опасность по БПЛА. 📡",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-19T20:37:18Z",
-      "expiresAt": "2026-12-20T00:37:18Z"
-    },
-    {
-      "id": "kursk-oblast-danger-1797712518",
-      "regionId": "kursk-oblast",
-      "regionName": "Курская область",
-      "level": "danger",
-      "summary": "Курчатов и близлежащие Опасность по БПЛА Курская область",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-19T20:35:18Z",
-      "expiresAt": "2026-12-20T00:35:18Z",
-      "locality": "Курчатов"
+      "timestamp": "2026-12-20T01:11:12Z",
+      "expiresAt": "2026-12-20T05:11:12Z"
     },
     {
       "id": "ivanovo-oblast-attention-1797723016",
@@ -268,17 +282,6 @@
       "expiresAt": "2026-12-20T03:05:15Z"
     },
     {
-      "id": "voronezh-oblast-attention-1797720856",
-      "regionId": "voronezh-oblast",
-      "regionName": "Воронежская область",
-      "level": "attention",
-      "summary": "Ольховатский район Воронежская область Фиксация БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-19T22:54:16Z",
-      "expiresAt": "2026-12-20T02:54:16Z"
-    },
-    {
       "id": "vladimir-oblast-attention-1797720721",
       "regionId": "vladimir-oblast",
       "regionName": "Владимирская область",
@@ -288,50 +291,6 @@
       "sourceURL": "https://radar-map.ru/",
       "timestamp": "2026-12-19T22:52:01Z",
       "expiresAt": "2026-12-20T02:52:01Z"
-    },
-    {
-      "id": "kirov-oblast-attention-1797719776",
-      "regionId": "kirov-oblast",
-      "regionName": "Кировская область",
-      "level": "attention",
-      "summary": "Шабалинский район Свечинский район Тужинский район Кировская область Внимание по БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-19T22:36:16Z",
-      "expiresAt": "2026-12-20T02:36:16Z"
-    },
-    {
-      "id": "rostov-oblast-attention-1797716971",
-      "regionId": "rostov-oblast",
-      "regionName": "Ростовская область",
-      "level": "attention",
-      "summary": "Донецк Ростовская область Фиксации БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-19T21:49:31Z",
-      "expiresAt": "2026-12-20T01:49:31Z"
-    },
-    {
-      "id": "mordovia-attention-1797715826",
-      "regionId": "mordovia",
-      "regionName": "Республика Мордовия",
-      "level": "attention",
-      "summary": "Темниковский район Республика Мордовия Фиксация БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-19T21:30:26Z",
-      "expiresAt": "2026-12-20T01:30:26Z"
-    },
-    {
-      "id": "tambov-oblast-attention-1797713717",
-      "regionId": "tambov-oblast",
-      "regionName": "Тамбовская область",
-      "level": "attention",
-      "summary": "Моршанский район Тамбовская область Фиксация БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-19T20:55:17Z",
-      "expiresAt": "2026-12-20T00:55:17Z"
     }
   ]
 }
