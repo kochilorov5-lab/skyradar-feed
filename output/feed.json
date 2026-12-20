@@ -1,183 +1,94 @@
 {
-  "updatedAt": "2026-12-20T08:38:53Z",
+  "updatedAt": "2026-12-20T14:52:15Z",
   "alerts": [
     {
-      "id": "oryol-oblast-danger-1797755784",
-      "regionId": "oryol-oblast",
-      "regionName": "Орловская область",
+      "id": "sevastopol-danger-1797777699",
+      "regionId": "sevastopol",
+      "regionName": "Севастополь",
       "level": "danger",
-      "summary": "Орловская область опасность по БПЛА",
+      "summary": "Севастополь Беспилотная опасность Мыс Херсонес, Фиолент С моря фиксации БПЛА",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-20T08:36:24Z",
-      "expiresAt": "2026-12-20T12:36:24Z"
+      "timestamp": "2026-12-20T14:41:39Z",
+      "expiresAt": "2026-12-20T18:41:39Z"
     },
     {
-      "id": "kursk-oblast-danger-1797755753",
-      "regionId": "kursk-oblast",
-      "regionName": "Курская область",
-      "level": "danger",
-      "summary": "Обоянь Пристень и близлежащие Тревога по БПЛА Курская область",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-20T08:35:53Z",
-      "expiresAt": "2026-12-20T12:35:53Z"
-    },
-    {
-      "id": "belgorod-oblast-danger-1797755042",
-      "regionId": "belgorod-oblast",
-      "regionName": "Белгородская область",
-      "level": "danger",
-      "summary": "Ракитянский район, Прохоровский район, Ивнянский район, Белгородская область - опасность по БПЛА. 📡",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-20T08:24:02Z",
-      "expiresAt": "2026-12-20T12:24:02Z"
-    },
-    {
-      "id": "zaporizhzhia-oblast-danger-1797754300",
-      "regionId": "zaporizhzhia-oblast",
-      "regionName": "Запорожская область",
-      "level": "danger",
-      "summary": "Участок трассы Р—280 Акимовка- Мелитополь, Мелитополь-Владимировка, Владимировка-Приморск, Приморск-Бердянск, Бердянск-Червоное Поле Опасность по БПЛА Минимизировать передвижение Запорожская область РФ",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-20T08:11:40Z",
-      "expiresAt": "2026-12-20T12:11:40Z",
-      "locality": "Мелитополь, Бердянск"
-    },
-    {
-      "id": "arkhangelsk-oblast-danger-1797754242",
-      "regionId": "arkhangelsk-oblast",
-      "regionName": "Архангельская область",
-      "level": "danger",
-      "summary": "Архангельская область Опасность по БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-20T08:10:42Z",
-      "expiresAt": "2026-12-20T12:10:42Z"
-    },
-    {
-      "id": "komi-danger-1797753351",
-      "regionId": "komi",
-      "regionName": "Республика Коми",
-      "level": "danger",
-      "summary": "Архангельская область - опасность по БПЛА. Республика Коми - опасность по БПЛА сохраняется. 📡",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-20T07:55:51Z",
-      "expiresAt": "2026-12-20T11:55:51Z"
-    },
-    {
-      "id": "voronezh-oblast-danger-1797752274",
-      "regionId": "voronezh-oblast",
-      "regionName": "Воронежская область",
-      "level": "danger",
-      "summary": "Воронежская область Опасность по БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-20T07:37:54Z",
-      "expiresAt": "2026-12-20T11:37:54Z"
-    },
-    {
-      "id": "lnr-danger-1797752248",
+      "id": "lnr-danger-1797777538",
       "regionId": "lnr",
       "regionName": "Луганская Народная Республика",
       "level": "danger",
-      "summary": "Воронежская область - опасность по БПЛА от ЛНР. 📡",
+      "summary": "Старобельск и близлежащие Опасность по БПЛА ЛНР",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-20T07:37:28Z",
-      "expiresAt": "2026-12-20T11:37:28Z"
+      "timestamp": "2026-12-20T14:38:58Z",
+      "expiresAt": "2026-12-20T18:38:58Z"
     },
     {
-      "id": "kostroma-oblast-danger-1797750213",
-      "regionId": "kostroma-oblast",
-      "regionName": "Костромская область",
+      "id": "zaporizhzhia-oblast-danger-1797777266",
+      "regionId": "zaporizhzhia-oblast",
+      "regionName": "Запорожская область",
       "level": "danger",
-      "summary": "Нижегородская область, Костромская область - опасность по БПЛА. 📡",
+      "summary": "Р—280 Акимовка- Мелитополь Мелитополь-Владимировка Владимировка-Приморск Приморск-Бердянск Бердянск-Червоное Поле Запорожская область РФ опасность по БПЛА",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-20T07:03:33Z",
-      "expiresAt": "2026-12-20T11:03:33Z"
+      "timestamp": "2026-12-20T14:34:26Z",
+      "expiresAt": "2026-12-20T18:34:26Z",
+      "locality": "Мелитополь, Бердянск"
     },
     {
-      "id": "crimea-danger-1797745940",
+      "id": "rostov-oblast-danger-1797776926",
+      "regionId": "rostov-oblast",
+      "regionName": "Ростовская область",
+      "level": "danger",
+      "summary": "северная часть Ростовской области опасность по БПЛА",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-20T14:28:46Z",
+      "expiresAt": "2026-12-20T18:28:46Z"
+    },
+    {
+      "id": "dnr-danger-1797776527",
+      "regionId": "dnr",
+      "regionName": "Донецкая Народная Республика",
+      "level": "danger",
+      "summary": "Часов Яр Артёмовск и близлежащие ДНР опасность по БПЛА",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-20T14:22:07Z",
+      "expiresAt": "2026-12-20T18:22:07Z"
+    },
+    {
+      "id": "krasnodar-krai-danger-1797774263",
+      "regionId": "krasnodar-krai",
+      "regionName": "Краснодарский край",
+      "level": "danger",
+      "summary": "Волна Тамань и близлежащие Опасность по БПЛА с моря Краснодарский край",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-20T13:44:23Z",
+      "expiresAt": "2026-12-20T17:44:23Z"
+    },
+    {
+      "id": "crimea-danger-1797774227",
       "regionId": "crimea",
       "regionName": "Республика Крым",
       "level": "danger",
-      "summary": "Враг в очередной раз атаковал Крымский мост. Всего противник выпустил более 200 дронов и ракет. На данный момент движение транспорта приостановлено. О развитии ситуации будет сообщено дополнительно.",
-      "sourceName": "Правительство Республики Крым",
-      "sourceURL": "https://t.me/rk_gov/52346",
-      "timestamp": "2026-12-20T05:52:20Z",
-      "expiresAt": "2026-12-20T09:52:20Z"
+      "summary": "Яковенково Заветное Набережное Тревога по БПЛА с Черного моря Принять меры безопасности Ленинский район",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-20T13:43:47Z",
+      "expiresAt": "2026-12-20T17:43:47Z"
     },
     {
-      "id": "voronezh-oblast-danger-1797744924",
+      "id": "voronezh-oblast-danger-1797770389",
       "regionId": "voronezh-oblast",
       "regionName": "Воронежская область",
       "level": "danger",
-      "summary": "Отбой опасности атаки БПЛА в регионе! Минувшей ночью в небе над одним из районов Воронежской области были обнаружены и уничтожены 10 беспилотных летательных аппаратов. По предварительным данным, пострадавших и разрушений нет.",
+      "summary": "Отбой опасности атаки БПЛА в регионе!",
       "sourceName": "Александр Гусев",
-      "sourceURL": "https://t.me/gusev_36/8254",
-      "timestamp": "2026-12-20T05:35:24Z",
-      "expiresAt": "2026-12-20T09:35:24Z"
-    },
-    {
-      "id": "vologda-oblast-attention-1797755737",
-      "regionId": "vologda-oblast",
-      "regionName": "Вологодская область",
-      "level": "attention",
-      "summary": "Бабушкинский район Вологодская область Фиксация БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-20T08:35:37Z",
-      "expiresAt": "2026-12-20T12:35:37Z"
-    },
-    {
-      "id": "nizhny-novgorod-oblast-attention-1797755724",
-      "regionId": "nizhny-novgorod-oblast",
-      "regionName": "Нижегородская область",
-      "level": "attention",
-      "summary": "Воскресенский район Нижегородская область Фиксация БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-20T08:35:24Z",
-      "expiresAt": "2026-12-20T12:35:24Z"
-    },
-    {
-      "id": "krasnodar-krai-attention-1797754918",
-      "regionId": "krasnodar-krai",
-      "regionName": "Краснодарский край",
-      "level": "attention",
-      "summary": "Дагомыс Сочи и близлежащие Внимание по БПЛА Краснодарский край",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-20T08:21:58Z",
-      "expiresAt": "2026-12-20T12:21:58Z",
-      "locality": "Сочи"
-    },
-    {
-      "id": "kherson-oblast-attention-1797754343",
-      "regionId": "kherson-oblast",
-      "regionName": "Херсонская область",
-      "level": "attention",
-      "summary": "В направлении Каланчак фиксация БПЛА Хорнет Херсонская область РФ",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-20T08:12:23Z",
-      "expiresAt": "2026-12-20T12:12:23Z"
-    },
-    {
-      "id": "crimea-attention-1797754236",
-      "regionId": "crimea",
-      "regionName": "Республика Крым",
-      "level": "attention",
-      "summary": "От Оленевки вдоль трассы на Красносельское Республика Крым Фиксация БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-20T08:10:36Z",
-      "expiresAt": "2026-12-20T12:10:36Z"
+      "sourceURL": "https://t.me/gusev_36/8256",
+      "timestamp": "2026-12-20T12:39:49Z",
+      "expiresAt": "2026-12-20T16:39:49Z"
     }
   ]
 }
