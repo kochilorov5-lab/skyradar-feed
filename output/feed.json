@@ -1,163 +1,93 @@
 {
-  "updatedAt": "2026-12-21T01:29:44Z",
+  "updatedAt": "2026-12-21T17:18:30Z",
   "alerts": [
     {
-      "id": "kabardino-balkaria-danger-1797814289",
-      "regionId": "kabardino-balkaria",
-      "regionName": "Кабардино-Балкарская Республика",
+      "id": "crimea-danger-1797873293",
+      "regionId": "crimea",
+      "regionName": "Республика Крым",
       "level": "danger",
-      "summary": "Кабардино-Балкарская Республика, Карачаево-Черкесская Республика, Республика Дагестан, Республика Ингушетия, Республика Северная Осетия - Алания, Чеченская Республика - опасность по БПЛА от Ставропольского края. 📡",
+      "summary": "Геройское Яркое Крымское и близлежащие Опасность по БПЛА Республика Крым",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-21T00:51:29Z",
-      "expiresAt": "2026-12-21T04:51:29Z"
+      "timestamp": "2026-12-21T17:14:53Z",
+      "expiresAt": "2026-12-21T21:14:53Z"
     },
     {
-      "id": "karachay-cherkessia-danger-1797814289",
-      "regionId": "karachay-cherkessia",
-      "regionName": "Карачаево-Черкесская Республика",
-      "level": "danger",
-      "summary": "Кабардино-Балкарская Республика, Карачаево-Черкесская Республика, Республика Дагестан, Республика Ингушетия, Республика Северная Осетия - Алания, Чеченская Республика - опасность по БПЛА от Ставропольского края. 📡",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-21T00:51:29Z",
-      "expiresAt": "2026-12-21T04:51:29Z"
-    },
-    {
-      "id": "dagestan-danger-1797814289",
-      "regionId": "dagestan",
-      "regionName": "Республика Дагестан",
-      "level": "danger",
-      "summary": "Кабардино-Балкарская Республика, Карачаево-Черкесская Республика, Республика Дагестан, Республика Ингушетия, Республика Северная Осетия - Алания, Чеченская Республика - опасность по БПЛА от Ставропольского края. 📡",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-21T00:51:29Z",
-      "expiresAt": "2026-12-21T04:51:29Z"
-    },
-    {
-      "id": "ingushetia-danger-1797814289",
-      "regionId": "ingushetia",
-      "regionName": "Республика Ингушетия",
-      "level": "danger",
-      "summary": "Кабардино-Балкарская Республика, Карачаево-Черкесская Республика, Республика Дагестан, Республика Ингушетия, Республика Северная Осетия - Алания, Чеченская Республика - опасность по БПЛА от Ставропольского края. 📡",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-21T00:51:29Z",
-      "expiresAt": "2026-12-21T04:51:29Z"
-    },
-    {
-      "id": "north-ossetia-danger-1797814289",
-      "regionId": "north-ossetia",
-      "regionName": "Республика Северная Осетия — Алания",
-      "level": "danger",
-      "summary": "Кабардино-Балкарская Республика, Карачаево-Черкесская Республика, Республика Дагестан, Республика Ингушетия, Республика Северная Осетия - Алания, Чеченская Республика - опасность по БПЛА от Ставропольского края. 📡",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-21T00:51:29Z",
-      "expiresAt": "2026-12-21T04:51:29Z"
-    },
-    {
-      "id": "chechnya-danger-1797814289",
-      "regionId": "chechnya",
-      "regionName": "Чеченская Республика",
-      "level": "danger",
-      "summary": "Кабардино-Балкарская Республика, Карачаево-Черкесская Республика, Республика Дагестан, Республика Ингушетия, Республика Северная Осетия - Алания, Чеченская Республика - опасность по БПЛА от Ставропольского края. 📡",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-21T00:51:29Z",
-      "expiresAt": "2026-12-21T04:51:29Z"
-    },
-    {
-      "id": "lnr-danger-1797812472",
-      "regionId": "lnr",
-      "regionName": "Луганская Народная Республика",
-      "level": "danger",
-      "summary": "Воронежская область Опасность по БПЛА от ЛНР Продолжаются фиксации в направлении",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-21T00:21:12Z",
-      "expiresAt": "2026-12-21T04:21:12Z"
-    },
-    {
-      "id": "kherson-oblast-danger-1797808363",
+      "id": "kherson-oblast-danger-1797872311",
       "regionId": "kherson-oblast",
       "regionName": "Херсонская область",
       "level": "danger",
-      "summary": "Каланчак Опасность по БПЛА Херсонская область РФ",
+      "summary": "Рыково и близлежащие Опасность по БПЛА Херсонская область РФ",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-20T23:12:43Z",
-      "expiresAt": "2026-12-21T03:12:43Z"
+      "timestamp": "2026-12-21T16:58:31Z",
+      "expiresAt": "2026-12-21T20:58:31Z"
     },
     {
-      "id": "rostov-oblast-danger-1797807695",
+      "id": "lnr-danger-1797871276",
+      "regionId": "lnr",
+      "regionName": "Луганская Народная Республика",
+      "level": "danger",
+      "summary": "Подгоровка Курячевка Старобельский МО Тревога по БПЛА В том числе на электротяге ЛНР",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-21T16:41:16Z",
+      "expiresAt": "2026-12-21T20:41:16Z"
+    },
+    {
+      "id": "zaporizhzhia-oblast-danger-1797871244",
+      "regionId": "zaporizhzhia-oblast",
+      "regionName": "Запорожская область",
+      "level": "danger",
+      "summary": "Осипенко и близлежащие Опасность по БПЛА Запорожская область РФ",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-21T16:40:44Z",
+      "expiresAt": "2026-12-21T20:40:44Z"
+    },
+    {
+      "id": "belgorod-oblast-danger-1797868484",
+      "regionId": "belgorod-oblast",
+      "regionName": "Белгородская область",
+      "level": "danger",
+      "summary": "Курская область, Белгородская область - опасность по БПЛА. 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-21T15:54:44Z",
+      "expiresAt": "2026-12-21T19:54:44Z"
+    },
+    {
+      "id": "kursk-oblast-danger-1797868484",
+      "regionId": "kursk-oblast",
+      "regionName": "Курская область",
+      "level": "danger",
+      "summary": "Курская область, Белгородская область - опасность по БПЛА. 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-21T15:54:44Z",
+      "expiresAt": "2026-12-21T19:54:44Z"
+    },
+    {
+      "id": "rostov-oblast-attention-1797866943",
       "regionId": "rostov-oblast",
       "regionName": "Ростовская область",
-      "level": "danger",
-      "summary": "Азов Батайск Ростов-на-Дону и близлежащие Опасность по БПЛА сохраняется",
+      "level": "attention",
+      "summary": "Группа БПЛА над Старобельским районом, ЛНР в направлении Марковка, Никольское, возможно дальше пойдёт на Кантемировский район, Воронежской области. Чертковский район, Ростовская область - внимательно от Никольское. 📡",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-20T23:01:35Z",
-      "expiresAt": "2026-12-21T03:01:35Z",
-      "locality": "Ростов-на-Дону, Батайск, Азов"
+      "timestamp": "2026-12-21T15:29:03Z",
+      "expiresAt": "2026-12-21T19:29:03Z"
     },
     {
-      "id": "voronezh-oblast-danger-1797807540",
-      "regionId": "voronezh-oblast",
-      "regionName": "Воронежская область",
-      "level": "danger",
-      "summary": "Внимание! Богучарский, Кантемировский и Россошанский районы — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. Зайдите в помещение, отойдите от окон. Если увидели БПЛА — сразу уходите из зоны его видимости и позвоните по телефону 112.",
-      "sourceName": "Александр Гусев",
-      "sourceURL": "https://t.me/gusev_36/8260",
-      "timestamp": "2026-12-20T22:59:00Z",
-      "expiresAt": "2026-12-21T02:59:00Z"
-    },
-    {
-      "id": "dnr-danger-1797806254",
-      "regionId": "dnr",
-      "regionName": "Донецкая Народная Республика",
-      "level": "danger",
-      "summary": "Мангуш Покровское Ялта ДНР Мелекино Мариуполь и близлежащие Тревога по БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-20T22:37:34Z",
-      "expiresAt": "2026-12-21T02:37:34Z",
-      "locality": "Мариуполь"
-    },
-    {
-      "id": "voronezh-oblast-attention-1797816179",
+      "id": "voronezh-oblast-attention-1797866830",
       "regionId": "voronezh-oblast",
       "regionName": "Воронежская область",
       "level": "attention",
-      "summary": "Борисоглебск Борисоглебский район Воронежская область Сбития БПЛА",
+      "summary": "Воронежская область Внимание по БПЛА от ЛНР",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-21T01:22:59Z",
-      "expiresAt": "2026-12-21T05:22:59Z",
-      "locality": "Борисоглебск"
-    },
-    {
-      "id": "stavropol-krai-attention-1797816117",
-      "regionId": "stavropol-krai",
-      "regionName": "Ставропольский край",
-      "level": "attention",
-      "summary": "Донское, Ставропольский край - пролёты БПЛА в сторону Михайловск, Ставрополь. От 4. 📡",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-21T01:21:57Z",
-      "expiresAt": "2026-12-21T05:21:57Z",
-      "locality": "Ставрополь"
-    },
-    {
-      "id": "krasnodar-krai-attention-1797814720",
-      "regionId": "krasnodar-krai",
-      "regionName": "Краснодарский край",
-      "level": "attention",
-      "summary": "Старомышастовская, Краснодарский край - ещё пролёты БПЛА в сторону Динская. 📡",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-21T00:58:40Z",
-      "expiresAt": "2026-12-21T04:58:40Z"
+      "timestamp": "2026-12-21T15:27:10Z",
+      "expiresAt": "2026-12-21T19:27:10Z"
     }
   ]
 }
