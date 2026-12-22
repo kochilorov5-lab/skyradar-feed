@@ -1,27 +1,118 @@
 {
-  "updatedAt": "2026-12-22T04:23:54Z",
+  "updatedAt": "2026-12-22T11:58:27Z",
   "alerts": [
     {
-      "id": "voronezh-oblast-danger-1797913214",
-      "regionId": "voronezh-oblast",
-      "regionName": "Воронежская область",
+      "id": "kherson-oblast-danger-1797938838",
+      "regionId": "kherson-oblast",
+      "regionName": "Херсонская область",
       "level": "danger",
-      "summary": "Отбой опасности атаки БПЛА в регионе!",
-      "sourceName": "Александр Гусев",
-      "sourceURL": "https://t.me/gusev_36/8268",
-      "timestamp": "2026-12-22T04:20:14Z",
-      "expiresAt": "2026-12-22T08:20:14Z"
-    },
-    {
-      "id": "zaporizhzhia-oblast-attention-1797913385",
-      "regionId": "zaporizhzhia-oblast",
-      "regionName": "Запорожская область",
-      "level": "attention",
-      "summary": "Восточнее Андреевки с севера на юг фиксация БПЛА Запорожская область РФ",
+      "summary": "Новониколаевка и близлежащие Опасность по БПЛА Хорнет Херсонская область РФ",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-22T04:23:05Z",
-      "expiresAt": "2026-12-22T08:23:05Z"
+      "timestamp": "2026-12-22T11:27:18Z",
+      "expiresAt": "2026-12-22T15:27:18Z"
+    },
+    {
+      "id": "zaporizhzhia-oblast-danger-1797938825",
+      "regionId": "zaporizhzhia-oblast",
+      "regionName": "Запорожская область",
+      "level": "danger",
+      "summary": "Опасность по БПЛА и ФПВ на участке трассы р—280 Акимовка- Мелитополь, Мелитополь-Владимировка, Владимировка-Приморск, Приморск-Бердянск, Бердянск-Червоное Поле Запорожская область РФ",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-22T11:27:05Z",
+      "expiresAt": "2026-12-22T15:27:05Z",
+      "locality": "Мелитополь, Бердянск"
+    },
+    {
+      "id": "belgorod-oblast-danger-1797938813",
+      "regionId": "belgorod-oblast",
+      "regionName": "Белгородская область",
+      "level": "danger",
+      "summary": "Яковлевский МО Опасность по БПЛА Белгородская область",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-22T11:26:53Z",
+      "expiresAt": "2026-12-22T15:26:53Z"
+    },
+    {
+      "id": "bryansk-oblast-danger-1797937643",
+      "regionId": "bryansk-oblast",
+      "regionName": "Брянская область",
+      "level": "danger",
+      "summary": "Суземка и близлежащие Опасность по БПЛА Хорнет Брянская область",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-22T11:07:23Z",
+      "expiresAt": "2026-12-22T15:07:23Z",
+      "locality": "Суземка"
+    },
+    {
+      "id": "kursk-oblast-danger-1797936777",
+      "regionId": "kursk-oblast",
+      "regionName": "Курская область",
+      "level": "danger",
+      "summary": "Дьяконово Прямицыно и близлежащие Курская область опасность по БПЛА",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-22T10:52:57Z",
+      "expiresAt": "2026-12-22T14:52:57Z"
+    },
+    {
+      "id": "dnr-danger-1797935089",
+      "regionId": "dnr",
+      "regionName": "Донецкая Народная Республика",
+      "level": "danger",
+      "summary": "Донецк ДНР Ракетная опасность",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-22T10:24:49Z",
+      "expiresAt": "2026-12-22T14:24:49Z",
+      "locality": "Донецк"
+    },
+    {
+      "id": "crimea-danger-1797933598",
+      "regionId": "crimea",
+      "regionName": "Республика Крым",
+      "level": "danger",
+      "summary": "На территории Крыма действует запрет на распространение фото- и видеоматериалов, географических координат и иных данных о работе систем противовоздушной обороны, последствиях применения беспилотных летательных аппаратов и других чрезвычайных происшествиях 📝 Соответствующий указ принят с целью обеспечения общественной безопасности, охраны военных, важных госу",
+      "sourceName": "Правительство Республики Крым",
+      "sourceURL": "https://t.me/rk_gov/52443",
+      "timestamp": "2026-12-22T09:59:58Z",
+      "expiresAt": "2026-12-22T13:59:58Z"
+    },
+    {
+      "id": "crimea-danger-1797931609",
+      "regionId": "crimea",
+      "regionName": "Республика Крым",
+      "level": "danger",
+      "summary": "Наши энергетики, ликвидируя последствия ударов врага по электроэнергетической системе, каждый день совершают настоящий подвиг. Зачастую специалисты продолжают ремонт даже во время объявленной беспилотной и ракетной опасности. Работы на объектах ведутся круглые сутки, чтобы вернуть в дома крымчан свет и тепло, чтобы ключевые генерирующие мощности, прежде всег",
+      "sourceName": "Правительство Республики Крым",
+      "sourceURL": "https://t.me/rk_gov/52433",
+      "timestamp": "2026-12-22T09:26:49Z",
+      "expiresAt": "2026-12-22T13:26:49Z"
+    },
+    {
+      "id": "lnr-danger-1797928995",
+      "regionId": "lnr",
+      "regionName": "Луганская Народная Республика",
+      "level": "danger",
+      "summary": "Изварино - Краснодон Опасность по БПЛА ЛНР",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-22T08:43:15Z",
+      "expiresAt": "2026-12-22T12:43:15Z"
+    },
+    {
+      "id": "rostov-oblast-danger-1797927914",
+      "regionId": "rostov-oblast",
+      "regionName": "Ростовская область",
+      "level": "danger",
+      "summary": "Донецк Ростовская область Опасность по БПЛА",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-22T08:25:14Z",
+      "expiresAt": "2026-12-22T12:25:14Z"
     }
   ]
 }
