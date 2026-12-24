@@ -1,16 +1,27 @@
 {
-  "updatedAt": "2026-12-24T17:21:04Z",
+  "updatedAt": "2026-12-24T22:08:17Z",
   "alerts": [
     {
-      "id": "crimea-attention-1798127066",
-      "regionId": "crimea",
-      "regionName": "Республика Крым",
-      "level": "attention",
-      "summary": "Республика Крым ❤️ ❤️ ❤️ внимание по бпла",
+      "id": "zaporizhzhia-oblast-danger-1798146090",
+      "regionId": "zaporizhzhia-oblast",
+      "regionName": "Запорожская область",
+      "level": "danger",
+      "summary": "Приморск- Бановка опасность по БПЛА на электротяге Запорожская область РФ",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-24T15:44:26Z",
-      "expiresAt": "2026-12-24T19:44:26Z"
+      "timestamp": "2026-12-24T21:01:30Z",
+      "expiresAt": "2026-12-25T01:01:30Z"
+    },
+    {
+      "id": "dnr-danger-1798136718",
+      "regionId": "dnr",
+      "regionName": "Донецкая Народная Республика",
+      "level": "danger",
+      "summary": "Ясиноватая ДКАД Опасность по БПЛА на электротяге ДНР",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-24T18:25:18Z",
+      "expiresAt": "2026-12-24T22:25:18Z"
     }
   ]
 }
