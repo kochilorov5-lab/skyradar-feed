@@ -1,38 +1,16 @@
 {
-  "updatedAt": "2026-12-24T10:11:54Z",
+  "updatedAt": "2026-12-24T17:21:04Z",
   "alerts": [
     {
-      "id": "crimea-danger-1798106397",
+      "id": "crimea-attention-1798127066",
       "regionId": "crimea",
       "regionName": "Республика Крым",
-      "level": "danger",
-      "summary": "На территории Крыма действует запрет на распространение фото- и видеоматериалов, географических координат и иных данных о работе систем противовоздушной обороны, последствиях применения беспилотных летательных аппаратов и других чрезвычайных происшествиях 📝 Соответствующий указ принят с целью обеспечения общественной безопасности, охраны военных, важных госу",
-      "sourceName": "Правительство Республики Крым",
-      "sourceURL": "https://t.me/rk_gov/52541",
-      "timestamp": "2026-12-24T09:59:57Z",
-      "expiresAt": "2026-12-24T13:59:57Z"
-    },
-    {
-      "id": "kherson-oblast-danger-1798104265",
-      "regionId": "kherson-oblast",
-      "regionName": "Херсонская область",
-      "level": "danger",
-      "summary": "Новогригоровка-Рыково Опасность по БПЛА Особое внимание трассы Херсонская область РФ",
+      "level": "attention",
+      "summary": "Республика Крым ❤️ ❤️ ❤️ внимание по бпла",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-24T09:24:25Z",
-      "expiresAt": "2026-12-24T13:24:25Z"
-    },
-    {
-      "id": "zaporizhzhia-oblast-danger-1798104013",
-      "regionId": "zaporizhzhia-oblast",
-      "regionName": "Запорожская область",
-      "level": "danger",
-      "summary": "Приморск Азовское Опасность по БПЛА Особое внимание трассы Запорожская область РФ",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-24T09:20:13Z",
-      "expiresAt": "2026-12-24T13:20:13Z"
+      "timestamp": "2026-12-24T15:44:26Z",
+      "expiresAt": "2026-12-24T19:44:26Z"
     }
   ]
 }
