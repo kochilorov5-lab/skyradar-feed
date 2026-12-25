@@ -1,39 +1,94 @@
 {
-  "updatedAt": "2026-12-25T16:48:16Z",
+  "updatedAt": "2026-12-25T21:41:40Z",
   "alerts": [
     {
-      "id": "tula-oblast-danger-1798204021",
-      "regionId": "tula-oblast",
-      "regionName": "Тульская область",
+      "id": "bryansk-oblast-danger-1798234795",
+      "regionId": "bryansk-oblast",
+      "regionName": "Брянская область",
       "level": "danger",
-      "summary": "Тула. Сегодня в Туле чествовали тех, кто первым приходит на помощь людям В Доме Дворянского собрания поздравил сотрудников и ветеранов служб спасения с наступающим профессиональным праздником – Днем спасателя, который ежегодно отмечается 27 декабря. В нашем регионе трудятся более 3,5 тысячи спасателей. В этом году в Тульской области на пожарах и при ликвидац",
-      "sourceName": "Дмитрий Миляев",
-      "sourceURL": "https://t.me/dmilyaev/24814",
-      "timestamp": "2026-12-25T13:07:01Z",
-      "expiresAt": "2026-12-25T17:07:01Z",
-      "locality": "Тула"
+      "summary": "Брянская область Тревога по БПЛА",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-25T21:39:55Z",
+      "expiresAt": "2026-12-26T01:39:55Z"
     },
     {
-      "id": "crimea-attention-1798212567",
+      "id": "dnr-danger-1798234786",
+      "regionId": "dnr",
+      "regionName": "Донецкая Народная Республика",
+      "level": "danger",
+      "summary": "Донецк и близлежащие Тревога по БПЛА Особое внимание аэропорт Спартак ДНР",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-25T21:39:46Z",
+      "expiresAt": "2026-12-26T01:39:46Z",
+      "locality": "Донецк"
+    },
+    {
+      "id": "crimea-danger-1798234427",
       "regionId": "crimea",
       "regionName": "Республика Крым",
-      "level": "attention",
-      "summary": "Республика Крым ❤️ ❤️ ❤️ внимание по бпла",
+      "level": "danger",
+      "summary": "Перекоп Опасность по БПЛА на электротяге Республика Крым",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-25T15:29:27Z",
-      "expiresAt": "2026-12-25T19:29:27Z"
+      "timestamp": "2026-12-25T21:33:47Z",
+      "expiresAt": "2026-12-26T01:33:47Z"
     },
     {
-      "id": "kherson-oblast-attention-1798209865",
-      "regionId": "kherson-oblast",
-      "regionName": "Херсонская область",
-      "level": "attention",
-      "summary": "Нижние Серегозы Верхние Торгаи и близлежащие Внимание по БПЛА Особое внимание дороги Херсонская область РФ",
+      "id": "belgorod-oblast-danger-1798234047",
+      "regionId": "belgorod-oblast",
+      "regionName": "Белгородская область",
+      "level": "danger",
+      "summary": "Пушкарное и близлежащие Опасность по БПЛА Белгородская область",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-25T14:44:25Z",
-      "expiresAt": "2026-12-25T18:44:25Z"
+      "timestamp": "2026-12-25T21:27:27Z",
+      "expiresAt": "2026-12-26T01:27:27Z"
+    },
+    {
+      "id": "kherson-oblast-danger-1798233980",
+      "regionId": "kherson-oblast",
+      "regionName": "Херсонская область",
+      "level": "danger",
+      "summary": "Каланчак Чаплинка и близлежащие Тревога по БПЛА с северо-запада Херсонская область РФ",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-25T21:26:20Z",
+      "expiresAt": "2026-12-26T01:26:20Z"
+    },
+    {
+      "id": "zaporizhzhia-oblast-danger-1798233241",
+      "regionId": "zaporizhzhia-oblast",
+      "regionName": "Запорожская область",
+      "level": "danger",
+      "summary": "Васильевка Михайловка Молочанск Токмак и близлежащие Ракетная опасность Запорожская область РФ",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-25T21:14:01Z",
+      "expiresAt": "2026-12-26T01:14:01Z"
+    },
+    {
+      "id": "lnr-attention-1798234764",
+      "regionId": "lnr",
+      "regionName": "Луганская Народная Республика",
+      "level": "attention",
+      "summary": "Северная часть ЛНР: Группа БПЛА от Беловодск на Старобельск. Группа БПЛА от Белокуракино на Новопсков. 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-25T21:39:24Z",
+      "expiresAt": "2026-12-26T01:39:24Z"
+    },
+    {
+      "id": "krasnodar-krai-attention-1798227174",
+      "regionId": "krasnodar-krai",
+      "regionName": "Краснодарский край",
+      "level": "attention",
+      "summary": "Приазовье Краснодарский край Внимание по БПЛА с моря. В том числе на электротяге",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-25T19:32:54Z",
+      "expiresAt": "2026-12-25T23:32:54Z"
     }
   ]
 }
