@@ -1,27 +1,29 @@
 {
-  "updatedAt": "2026-12-24T22:08:17Z",
+  "updatedAt": "2026-12-25T02:34:42Z",
   "alerts": [
     {
-      "id": "zaporizhzhia-oblast-danger-1798146090",
-      "regionId": "zaporizhzhia-oblast",
-      "regionName": "Запорожская область",
+      "id": "oryol-oblast-danger-1798163244",
+      "regionId": "oryol-oblast",
+      "regionName": "Орловская область",
       "level": "danger",
-      "summary": "Приморск- Бановка опасность по БПЛА на электротяге Запорожская область РФ",
+      "summary": "Ливны и близлежащие Тревога по БПЛА Орловская область Единичная фиксация",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-24T21:01:30Z",
-      "expiresAt": "2026-12-25T01:01:30Z"
+      "timestamp": "2026-12-25T01:47:24Z",
+      "expiresAt": "2026-12-25T05:47:24Z",
+      "locality": "Ливны"
     },
     {
-      "id": "dnr-danger-1798136718",
-      "regionId": "dnr",
-      "regionName": "Донецкая Народная Республика",
+      "id": "kursk-oblast-danger-1798159394",
+      "regionId": "kursk-oblast",
+      "regionName": "Курская область",
       "level": "danger",
-      "summary": "Ясиноватая ДКАД Опасность по БПЛА на электротяге ДНР",
+      "summary": "Льгов Курск и близлежащие Тревога по БПЛА Курская область",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-24T18:25:18Z",
-      "expiresAt": "2026-12-24T22:25:18Z"
+      "timestamp": "2026-12-25T00:43:14Z",
+      "expiresAt": "2026-12-25T04:43:14Z",
+      "locality": "Курск, Льгов"
     }
   ]
 }
