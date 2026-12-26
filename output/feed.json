@@ -1,28 +1,152 @@
 {
-  "updatedAt": "2026-12-26T19:25:14Z",
+  "updatedAt": "2026-12-26T22:57:13Z",
   "alerts": [
     {
-      "id": "lnr-danger-1798313014",
-      "regionId": "lnr",
-      "regionName": "Луганская Народная Республика",
+      "id": "kursk-oblast-danger-1798325704",
+      "regionId": "kursk-oblast",
+      "regionName": "Курская область",
       "level": "danger",
-      "summary": "Антрацит Ровеньки и близлежащие Тревога по БПЛА ЛНР",
+      "summary": "Льгов Курчатов И близлежащие Опасность по БПЛА Курская область",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-26T19:23:34Z",
-      "expiresAt": "2026-12-26T23:23:34Z"
+      "timestamp": "2026-12-26T22:55:04Z",
+      "expiresAt": "2026-12-27T02:55:04Z",
+      "locality": "Курчатов, Льгов"
     },
     {
-      "id": "krasnodar-krai-danger-1798312881",
+      "id": "krasnodar-krai-danger-1798325557",
       "regionId": "krasnodar-krai",
       "regionName": "Краснодарский край",
       "level": "danger",
-      "summary": "Абинск, Крымск и близлежащие, Краснодарский край - опасность по БПЛА сохраняется. 📡",
+      "summary": "Гостагаевская И близлежащие Тревога по БПЛА сохраняется Краснодарский край",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-26T19:21:21Z",
-      "expiresAt": "2026-12-26T23:21:21Z",
-      "locality": "Крымск"
+      "timestamp": "2026-12-26T22:52:37Z",
+      "expiresAt": "2026-12-27T02:52:37Z"
+    },
+    {
+      "id": "bryansk-oblast-danger-1798323772",
+      "regionId": "bryansk-oblast",
+      "regionName": "Брянская область",
+      "level": "danger",
+      "summary": "Брянская область, Курская область - опасность по БПЛА сохраняется. 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-26T22:22:52Z",
+      "expiresAt": "2026-12-27T02:22:52Z"
+    },
+    {
+      "id": "crimea-danger-1798321632",
+      "regionId": "crimea",
+      "regionName": "Республика Крым",
+      "level": "danger",
+      "summary": "Оленевка Тарханкут Маяк Принять меры безопасности Фиксация БПЛА с моря Республика Крым",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-26T21:47:12Z",
+      "expiresAt": "2026-12-27T01:47:12Z"
+    },
+    {
+      "id": "volgograd-oblast-danger-1798320941",
+      "regionId": "volgograd-oblast",
+      "regionName": "Волгоградская область",
+      "level": "danger",
+      "summary": "Волгоград Волгоградская область Опасность по БПЛА",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-26T21:35:41Z",
+      "expiresAt": "2026-12-27T01:35:41Z",
+      "locality": "Волгоград"
+    },
+    {
+      "id": "zaporizhzhia-oblast-danger-1798320158",
+      "regionId": "zaporizhzhia-oblast",
+      "regionName": "Запорожская область",
+      "level": "danger",
+      "summary": "Мелитопольский район Мелитополь и близлежащие Опасность по БПЛА Запорожская область РФ",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-26T21:22:38Z",
+      "expiresAt": "2026-12-27T01:22:38Z",
+      "locality": "Мелитополь"
+    },
+    {
+      "id": "tambov-oblast-danger-1798318739",
+      "regionId": "tambov-oblast",
+      "regionName": "Тамбовская область",
+      "level": "danger",
+      "summary": "Тамбовский район Тамбовская область Работа ПВО по БПЛА",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-26T20:58:59Z",
+      "expiresAt": "2026-12-27T00:58:59Z"
+    },
+    {
+      "id": "nizhny-novgorod-oblast-danger-1798316827",
+      "regionId": "nizhny-novgorod-oblast",
+      "regionName": "Нижегородская область",
+      "level": "danger",
+      "summary": "Нижегородская область Опасность по БПЛА",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-26T20:27:07Z",
+      "expiresAt": "2026-12-27T00:27:07Z"
+    },
+    {
+      "id": "smolensk-oblast-danger-1798316767",
+      "regionId": "smolensk-oblast",
+      "regionName": "Смоленская область",
+      "level": "danger",
+      "summary": "Смоленская область - опасность по БПЛА. 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-26T20:26:07Z",
+      "expiresAt": "2026-12-27T00:26:07Z"
+    },
+    {
+      "id": "stavropol-krai-danger-1798316431",
+      "regionId": "stavropol-krai",
+      "regionName": "Ставропольский край",
+      "level": "danger",
+      "summary": "Невинномысск, Ставропольский край - опасность по БПЛА от Кочубеевское. 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-26T20:20:31Z",
+      "expiresAt": "2026-12-27T00:20:31Z",
+      "locality": "Невинномысск"
+    },
+    {
+      "id": "mordovia-danger-1798316284",
+      "regionId": "mordovia",
+      "regionName": "Республика Мордовия",
+      "level": "danger",
+      "summary": "Республика Мордовия - опасность по БПЛА. 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-26T20:18:04Z",
+      "expiresAt": "2026-12-27T00:18:04Z"
+    },
+    {
+      "id": "penza-oblast-danger-1798314316",
+      "regionId": "penza-oblast",
+      "regionName": "Пензенская область",
+      "level": "danger",
+      "summary": "Пензенская область Опасность по БПЛА Повторно",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-26T19:45:16Z",
+      "expiresAt": "2026-12-26T23:45:16Z"
+    },
+    {
+      "id": "saratov-oblast-danger-1798313925",
+      "regionId": "saratov-oblast",
+      "regionName": "Саратовская область",
+      "level": "danger",
+      "summary": "Тамбовская область, Саратовская область, Пензенская область - опасность по БПЛА от Архангельское, Абрамовка, Борисоглебск. 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-26T19:38:45Z",
+      "expiresAt": "2026-12-26T23:38:45Z"
     },
     {
       "id": "voronezh-oblast-danger-1798312869",
@@ -36,72 +160,6 @@
       "expiresAt": "2026-12-26T23:21:09Z"
     },
     {
-      "id": "stavropol-krai-danger-1798312652",
-      "regionId": "stavropol-krai",
-      "regionName": "Ставропольский край",
-      "level": "danger",
-      "summary": "Ставропольский край - опасность по БПЛА. 📡",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-26T19:17:32Z",
-      "expiresAt": "2026-12-26T23:17:32Z"
-    },
-    {
-      "id": "crimea-danger-1798312274",
-      "regionId": "crimea",
-      "regionName": "Республика Крым",
-      "level": "danger",
-      "summary": "Республика Крым отбой опасности по БПЛА по ранее объявленным Режим повышенного внимания сохраняется",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-26T19:11:14Z",
-      "expiresAt": "2026-12-26T23:11:14Z"
-    },
-    {
-      "id": "volgograd-oblast-danger-1798312078",
-      "regionId": "volgograd-oblast",
-      "regionName": "Волгоградская область",
-      "level": "danger",
-      "summary": "Волгоградская область Опасность по БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-26T19:07:58Z",
-      "expiresAt": "2026-12-26T23:07:58Z"
-    },
-    {
-      "id": "zaporizhzhia-oblast-danger-1798312054",
-      "regionId": "zaporizhzhia-oblast",
-      "regionName": "Запорожская область",
-      "level": "danger",
-      "summary": "Осипенко - Червоное Поле И близлежащие Тревога по БПЛА Запорожская область",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-26T19:07:34Z",
-      "expiresAt": "2026-12-26T23:07:34Z"
-    },
-    {
-      "id": "tambov-oblast-danger-1798311908",
-      "regionId": "tambov-oblast",
-      "regionName": "Тамбовская область",
-      "level": "danger",
-      "summary": "Тамбовская область Опасность по БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-26T19:05:08Z",
-      "expiresAt": "2026-12-26T23:05:08Z"
-    },
-    {
-      "id": "saratov-oblast-danger-1798311731",
-      "regionId": "saratov-oblast",
-      "regionName": "Саратовская область",
-      "level": "danger",
-      "summary": "Саратовская область Опасность по БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-26T19:02:11Z",
-      "expiresAt": "2026-12-26T23:02:11Z"
-    },
-    {
       "id": "voronezh-oblast-danger-1798311504",
       "regionId": "voronezh-oblast",
       "regionName": "Воронежская область",
@@ -113,117 +171,72 @@
       "expiresAt": "2026-12-26T22:58:24Z"
     },
     {
-      "id": "bryansk-oblast-danger-1798311459",
-      "regionId": "bryansk-oblast",
-      "regionName": "Брянская область",
-      "level": "danger",
-      "summary": "Салтановка, Навлинский район, Брянская область - опасность по БПЛА. 📡",
+      "id": "ryazan-oblast-attention-1798325398",
+      "regionId": "ryazan-oblast",
+      "regionName": "Рязанская область",
+      "level": "attention",
+      "summary": "Скопинский район Рязанская область Фиксация БПЛА",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-26T18:57:39Z",
-      "expiresAt": "2026-12-26T22:57:39Z"
+      "timestamp": "2026-12-26T22:49:58Z",
+      "expiresAt": "2026-12-27T02:49:58Z"
     },
     {
-      "id": "belgorod-oblast-danger-1798310788",
-      "regionId": "belgorod-oblast",
-      "regionName": "Белгородская область",
-      "level": "danger",
-      "summary": "Белгород и близлежащие Тревога по БПЛА Белгородская область",
+      "id": "oryol-oblast-attention-1798323313",
+      "regionId": "oryol-oblast",
+      "regionName": "Орловская область",
+      "level": "attention",
+      "summary": "Троснянский район Орловская область Фиксация БПЛА",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-26T18:46:28Z",
-      "expiresAt": "2026-12-26T22:46:28Z",
-      "locality": "Белгород"
+      "timestamp": "2026-12-26T22:15:13Z",
+      "expiresAt": "2026-12-27T02:15:13Z"
     },
     {
-      "id": "penza-oblast-danger-1798310355",
-      "regionId": "penza-oblast",
-      "regionName": "Пензенская область",
-      "level": "danger",
-      "summary": "Саратовская область, Пензенская область, Тамбовская область - опасность по БПЛА от Воронежской области. 📡",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-26T18:39:15Z",
-      "expiresAt": "2026-12-26T22:39:15Z"
-    },
-    {
-      "id": "voronezh-oblast-danger-1798310231",
+      "id": "voronezh-oblast-attention-1798318578",
       "regionId": "voronezh-oblast",
       "regionName": "Воронежская область",
-      "level": "danger",
-      "summary": "Внимание! Бобровский, Бутурлиновский, Воробьевский, Калачеевский, Петропавловский и Лискинский районы — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. Зайдите в помещение, отойдите от окон. Если увидели БПЛА — сразу уходите из зоны его видимости и позвоните по телефону 112.",
-      "sourceName": "Александр Гусев",
-      "sourceURL": "https://t.me/gusev_36/8316",
-      "timestamp": "2026-12-26T18:37:11Z",
-      "expiresAt": "2026-12-26T22:37:11Z"
-    },
-    {
-      "id": "voronezh-oblast-danger-1798308248",
-      "regionId": "voronezh-oblast",
-      "regionName": "Воронежская область",
-      "level": "danger",
-      "summary": "Внимание! Богучарский, Верхнемамонский, Каменский, Острогожский, Подгоренский и Павловский районы — тревога в связи с угрозой непосредственного удара БПЛА. Работают системы оповещения. Зайдите в помещение, отойдите от окон. Если увидели БПЛА — сразу уходите из зоны его видимости и позвоните по телефону 112.",
-      "sourceName": "Александр Гусев",
-      "sourceURL": "https://t.me/gusev_36/8315",
-      "timestamp": "2026-12-26T18:04:08Z",
-      "expiresAt": "2026-12-26T22:04:08Z"
-    },
-    {
-      "id": "kherson-oblast-danger-1798305879",
-      "regionId": "kherson-oblast",
-      "regionName": "Херсонская область",
-      "level": "danger",
-      "summary": "Чаплинка и близлежащие Тревога по БПЛА Херсонская область РФ",
+      "level": "attention",
+      "summary": "Бутурлиновский район Воронежская область Фиксации БПЛА",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-26T17:24:39Z",
-      "expiresAt": "2026-12-26T21:24:39Z"
+      "timestamp": "2026-12-26T20:56:18Z",
+      "expiresAt": "2026-12-27T00:56:18Z"
     },
     {
-      "id": "kursk-oblast-danger-1798305041",
-      "regionId": "kursk-oblast",
-      "regionName": "Курская область",
-      "level": "danger",
-      "summary": "Курск и близлежащие, Курская область - опасность по БПЛА. 📡",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-26T17:10:41Z",
-      "expiresAt": "2026-12-26T21:10:41Z",
-      "locality": "Курск"
-    },
-    {
-      "id": "dnr-danger-1798304986",
-      "regionId": "dnr",
-      "regionName": "Донецкая Народная Республика",
-      "level": "danger",
-      "summary": "Донецк, посёлок Октябрьский, со стороны Песок фиксации БПЛА. Принять меры безопасности ДНР",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-26T17:09:46Z",
-      "expiresAt": "2026-12-26T21:09:46Z",
-      "locality": "Донецк"
-    },
-    {
-      "id": "rostov-oblast-attention-1798312909",
+      "id": "rostov-oblast-attention-1798318578",
       "regionId": "rostov-oblast",
       "regionName": "Ростовская область",
       "level": "attention",
-      "summary": "Тарасовский район Ростовская область Фиксации БПЛА",
+      "summary": "Боковский район Ростовская область Фиксации БПЛА",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-26T19:21:49Z",
-      "expiresAt": "2026-12-26T23:21:49Z"
+      "timestamp": "2026-12-26T20:56:18Z",
+      "expiresAt": "2026-12-27T00:56:18Z"
     },
     {
-      "id": "lipetsk-oblast-attention-1798311735",
+      "id": "lnr-attention-1798317904",
+      "regionId": "lnr",
+      "regionName": "Луганская Народная Республика",
+      "level": "attention",
+      "summary": "Брянка единичные фиксации БПЛА в направление Ивановка, Красный Луч ЛНР",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-26T20:45:04Z",
+      "expiresAt": "2026-12-27T00:45:04Z",
+      "locality": "Брянка"
+    },
+    {
+      "id": "lipetsk-oblast-attention-1798317614",
       "regionId": "lipetsk-oblast",
       "regionName": "Липецкая область",
       "level": "attention",
-      "summary": "Тамбовская область Липецкая область внимание по бпла",
+      "summary": "Липецк Липецкая область Сбитие БПЛА",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-26T19:02:15Z",
-      "expiresAt": "2026-12-26T23:02:15Z"
+      "timestamp": "2026-12-26T20:40:14Z",
+      "expiresAt": "2026-12-27T00:40:14Z",
+      "locality": "Липецк"
     }
   ]
 }
