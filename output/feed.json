@@ -1,61 +1,149 @@
 {
-  "updatedAt": "2026-12-27T09:16:36Z",
+  "updatedAt": "2026-12-27T16:23:01Z",
   "alerts": [
     {
-      "id": "kherson-oblast-danger-1798362879",
+      "id": "zaporizhzhia-oblast-danger-1798388024",
+      "regionId": "zaporizhzhia-oblast",
+      "regionName": "Запорожская область",
+      "level": "danger",
+      "summary": "Токмакский район Токмак и близлежащие Опасность по БПЛА Запорожская область РФ",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-27T16:13:44Z",
+      "expiresAt": "2026-12-27T20:13:44Z"
+    },
+    {
+      "id": "belgorod-oblast-danger-1798388005",
+      "regionId": "belgorod-oblast",
+      "regionName": "Белгородская область",
+      "level": "danger",
+      "summary": "Ровеньки и близлежащие Белгородская область Опасность по БПЛА от ЛНР",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-27T16:13:25Z",
+      "expiresAt": "2026-12-27T20:13:25Z"
+    },
+    {
+      "id": "lnr-danger-1798388005",
+      "regionId": "lnr",
+      "regionName": "Луганская Народная Республика",
+      "level": "danger",
+      "summary": "Ровеньки и близлежащие Белгородская область Опасность по БПЛА от ЛНР",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-27T16:13:25Z",
+      "expiresAt": "2026-12-27T20:13:25Z"
+    },
+    {
+      "id": "kherson-oblast-danger-1798387570",
       "regionId": "kherson-oblast",
       "regionName": "Херсонская область",
       "level": "danger",
-      "summary": "Алексеевка Опасность по БПЛА Хорнет с севера Херсонская область РФ",
+      "summary": "Каланчак и близлежащие Тревога по БПЛА Херсонская область РФ",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-27T09:14:39Z",
-      "expiresAt": "2026-12-27T13:14:39Z"
+      "timestamp": "2026-12-27T16:06:10Z",
+      "expiresAt": "2026-12-27T20:06:10Z"
     },
     {
-      "id": "crimea-danger-1798362856",
-      "regionId": "crimea",
-      "regionName": "Республика Крым",
-      "level": "danger",
-      "summary": "Север Республика Крым Опасность по БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-27T09:14:16Z",
-      "expiresAt": "2026-12-27T13:14:16Z"
-    },
-    {
-      "id": "dnr-danger-1798361496",
+      "id": "dnr-danger-1798387160",
       "regionId": "dnr",
       "regionName": "Донецкая Народная Республика",
       "level": "danger",
-      "summary": "Шахтёрск Торез и близлежащие Опасность по БПЛА ДНР",
+      "summary": "Трасса Енакиево-Никишино, район Ольховатки Опасность по БПЛА ДНР",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-27T08:51:36Z",
-      "expiresAt": "2026-12-27T12:51:36Z"
+      "timestamp": "2026-12-27T15:59:20Z",
+      "expiresAt": "2026-12-27T19:59:20Z"
     },
     {
-      "id": "voronezh-oblast-danger-1798349581",
+      "id": "crimea-danger-1798386581",
+      "regionId": "crimea",
+      "regionName": "Республика Крым",
+      "level": "danger",
+      "summary": "ЮБК Алупка, Ялта, Гурзуф Опасность по БПЛА Сохраняется",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-27T15:49:41Z",
+      "expiresAt": "2026-12-27T19:49:41Z",
+      "locality": "Ялта"
+    },
+    {
+      "id": "kursk-oblast-danger-1798382428",
+      "regionId": "kursk-oblast",
+      "regionName": "Курская область",
+      "level": "danger",
+      "summary": "Конышевка Дмитриев-Льговский Фатеж и близлежащие Опасность по БПЛА Курская область",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-27T14:40:28Z",
+      "expiresAt": "2026-12-27T18:40:28Z"
+    },
+    {
+      "id": "krasnodar-krai-danger-1798379116",
+      "regionId": "krasnodar-krai",
+      "regionName": "Краснодарский край",
+      "level": "danger",
+      "summary": "Краснодарский край Республика Адыгея Опасность по БПЛА",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-27T13:45:16Z",
+      "expiresAt": "2026-12-27T17:45:16Z"
+    },
+    {
+      "id": "adygea-danger-1798379116",
+      "regionId": "adygea",
+      "regionName": "Республика Адыгея",
+      "level": "danger",
+      "summary": "Краснодарский край Республика Адыгея Опасность по БПЛА",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-27T13:45:16Z",
+      "expiresAt": "2026-12-27T17:45:16Z"
+    },
+    {
+      "id": "bryansk-oblast-danger-1798376438",
+      "regionId": "bryansk-oblast",
+      "regionName": "Брянская область",
+      "level": "danger",
+      "summary": "Климово и близлежащие Тревога по БПЛА Брянская область",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-27T13:00:38Z",
+      "expiresAt": "2026-12-27T17:00:38Z"
+    },
+    {
+      "id": "voronezh-oblast-danger-1798375424",
       "regionId": "voronezh-oblast",
       "regionName": "Воронежская область",
       "level": "danger",
-      "summary": "Отбой опасности атаки БПЛА в регионе! Дежурными силами ПВО вечером 26 декабря в небе над одним городским округом и одним из районов региона было обнаружено и уничтожено восемь беспилотных летательных аппаратов. По предварительным данным, пострадавших нет. В городском округе обломком БПЛА повреждена стена нежилого здания в детском оздоровительном лагере, возн",
-      "sourceName": "Александр Гусев",
-      "sourceURL": "https://t.me/gusev_36/8322",
-      "timestamp": "2026-12-27T05:33:01Z",
-      "expiresAt": "2026-12-27T09:33:01Z"
-    },
-    {
-      "id": "belgorod-oblast-attention-1798358885",
-      "regionId": "belgorod-oblast",
-      "regionName": "Белгородская область",
-      "level": "attention",
-      "summary": "От Мапп в направлении Шебекино Белгородская область внимание по БПЛА",
+      "summary": "Воронежская область Опасность по БПЛА",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-27T08:08:05Z",
-      "expiresAt": "2026-12-27T12:08:05Z",
-      "locality": "Шебекино"
+      "timestamp": "2026-12-27T12:43:44Z",
+      "expiresAt": "2026-12-27T16:43:44Z"
+    },
+    {
+      "id": "oryol-oblast-danger-1798374740",
+      "regionId": "oryol-oblast",
+      "regionName": "Орловская область",
+      "level": "danger",
+      "summary": "Орловская область Опасность по БПЛА от Брянской области",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-27T12:32:20Z",
+      "expiresAt": "2026-12-27T16:32:20Z"
+    },
+    {
+      "id": "tula-oblast-attention-1798376041",
+      "regionId": "tula-oblast",
+      "regionName": "Тульская область",
+      "level": "attention",
+      "summary": "36 выпускников «Школы фермера» получили дипломы На базе Тульского сельскохозяйственного колледжа имени И.С. Ефанова состоялся выпуск 14-й волны слушателей федерального образовательного проекта «Школа фермера». 36 выпускников получили дипломы о профессиональной переподготовке. Среди них – 11 ветеранов СВО и члены их семей. В течение 2,5 месяцев слушатели полу",
+      "sourceName": "Дмитрий Миляев",
+      "sourceURL": "https://t.me/dmilyaev/24941",
+      "timestamp": "2026-12-27T12:54:01Z",
+      "expiresAt": "2026-12-27T16:54:01Z"
     }
   ]
 }
