@@ -1,129 +1,141 @@
 {
-  "updatedAt": "2026-12-29T17:28:58Z",
+  "updatedAt": "2026-12-29T22:49:25Z",
   "alerts": [
     {
-      "id": "crimea-danger-1798564412",
-      "regionId": "crimea",
-      "regionName": "Республика Крым",
+      "id": "krasnodar-krai-danger-1798584367",
+      "regionId": "krasnodar-krai",
+      "regionName": "Краснодарский край",
       "level": "danger",
-      "summary": "⚡️ Дежурными средствами ПВО над Крымом и Азовским морем уничтожено 10 БПЛА — Минобороны РФ #РеспубликаКрым | Читайте нас в MAX",
-      "sourceName": "Правительство Республики Крым",
-      "sourceURL": "https://t.me/rk_gov/52777",
-      "timestamp": "2026-12-29T17:13:32Z",
-      "expiresAt": "2026-12-29T21:13:32Z"
-    },
-    {
-      "id": "belgorod-oblast-danger-1798563882",
-      "regionId": "belgorod-oblast",
-      "regionName": "Белгородская область",
-      "level": "danger",
-      "summary": "Белгородская область ракетная опасность На Старый Оскол РСЗО либо баллистика",
+      "summary": "Краснодарский край, Динской район,Пластуновская фиксации ракет в направлении Усть Лабинск внимание по бпла",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-29T17:04:42Z",
-      "expiresAt": "2026-12-29T21:04:42Z",
-      "locality": "Старый Оскол"
+      "timestamp": "2026-12-29T22:46:07Z",
+      "expiresAt": "2026-12-30T02:46:07Z"
     },
     {
-      "id": "zaporizhzhia-oblast-danger-1798563473",
+      "id": "lnr-danger-1798584221",
+      "regionId": "lnr",
+      "regionName": "Луганская Народная Республика",
+      "level": "danger",
+      "summary": "Стаханов Ракетная опасность ЛНР внимание по бпла",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-29T22:43:41Z",
+      "expiresAt": "2026-12-30T02:43:41Z",
+      "locality": "Стаханов"
+    },
+    {
+      "id": "zaporizhzhia-oblast-danger-1798584139",
       "regionId": "zaporizhzhia-oblast",
       "regionName": "Запорожская область",
       "level": "danger",
-      "summary": "Приморск-Борисовка-Партизаны Запорожская область РФ Тревога по БПЛА на электротяге Особое внимание трассы",
+      "summary": "Керченский полуостров Таманский полуостров Опасность по БПЛА не снимаем. Фиксации БПЛА от Запорожской области РФ в Азовское море. внимание по бпла",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-29T16:57:53Z",
-      "expiresAt": "2026-12-29T20:57:53Z"
+      "timestamp": "2026-12-29T22:42:19Z",
+      "expiresAt": "2026-12-30T02:42:19Z"
     },
     {
-      "id": "kherson-oblast-danger-1798562861",
-      "regionId": "kherson-oblast",
-      "regionName": "Херсонская область",
-      "level": "danger",
-      "summary": "Трасса Софиевка -Чкалово Новотроицкий МО Херсонская область РФ Тревога по БПЛА на электротяге",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-29T16:47:41Z",
-      "expiresAt": "2026-12-29T20:47:41Z"
-    },
-    {
-      "id": "dnr-danger-1798562128",
-      "regionId": "dnr",
-      "regionName": "Донецкая Народная Республика",
-      "level": "danger",
-      "summary": "Веселое Киевский район Донецк ДНР Опасность по БПЛА на электротяге",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-29T16:35:28Z",
-      "expiresAt": "2026-12-29T20:35:28Z",
-      "locality": "Донецк"
-    },
-    {
-      "id": "crimea-danger-1798558725",
+      "id": "crimea-danger-1798583120",
       "regionId": "crimea",
       "regionName": "Республика Крым",
       "level": "danger",
-      "summary": "Чонгар АПП Джанкой и близлежащие Опасность по БПЛА",
+      "summary": "Ленинский район Керченский полуостров Керчь Порт Крым Таманский полуостров Опасность по БПЛА Принять меры безопасности внимание по бпла",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-29T15:38:45Z",
-      "expiresAt": "2026-12-29T19:38:45Z",
-      "locality": "Джанкой"
+      "timestamp": "2026-12-29T22:25:20Z",
+      "expiresAt": "2026-12-30T02:25:20Z",
+      "locality": "Керчь"
     },
     {
-      "id": "bryansk-oblast-danger-1798558123",
-      "regionId": "bryansk-oblast",
-      "regionName": "Брянская область",
+      "id": "rostov-oblast-danger-1798581763",
+      "regionId": "rostov-oblast",
+      "regionName": "Ростовская область",
       "level": "danger",
-      "summary": "Брянская область Опасность по БПЛА",
+      "summary": "Таганрог и близлежащие Опасность по БПЛА Ростовская область внимание по бпла",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-29T15:28:43Z",
-      "expiresAt": "2026-12-29T19:28:43Z"
+      "timestamp": "2026-12-29T22:02:43Z",
+      "expiresAt": "2026-12-30T02:02:43Z",
+      "locality": "Таганрог"
     },
     {
-      "id": "kursk-oblast-danger-1798551809",
+      "id": "dnr-danger-1798581522",
+      "regionId": "dnr",
+      "regionName": "Донецкая Народная Республика",
+      "level": "danger",
+      "summary": "Красный Луч Антрацит Ровеньки И близлежащие ЛДНР Тревога по БПЛА сохраняется Ещё фиксации",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-29T21:58:42Z",
+      "expiresAt": "2026-12-30T01:58:42Z"
+    },
+    {
+      "id": "kherson-oblast-danger-1798581003",
+      "regionId": "kherson-oblast",
+      "regionName": "Херсонская область",
+      "level": "danger",
+      "summary": "Хорлы Лазурное Железнодорожный порт Опасность по БПЛА Хорнет Херсонская область РФ внимание по бпла",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-29T21:50:03Z",
+      "expiresAt": "2026-12-30T01:50:03Z"
+    },
+    {
+      "id": "kursk-oblast-danger-1798580344",
       "regionId": "kursk-oblast",
       "regionName": "Курская область",
       "level": "danger",
-      "summary": "Бобрышево Обоянь Пристень Кировский и близлежащие Опасность по БПЛА сохраняется Курская область",
+      "summary": "Конышевка, Курчатов, Курск, Курская область - опасность по БПЛА. 📡",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-29T13:43:29Z",
-      "expiresAt": "2026-12-29T17:43:29Z"
+      "timestamp": "2026-12-29T21:39:04Z",
+      "expiresAt": "2026-12-30T01:39:04Z",
+      "locality": "Курчатов, Курск"
     },
     {
-      "id": "lnr-attention-1798565102",
-      "regionId": "lnr",
-      "regionName": "Луганская Народная Республика",
-      "level": "attention",
-      "summary": "Николаевка, ЛНР - ещё фиксации БПЛА в сторону Логачевка, Двулучное, Валуйки, Белгородская область. 📡",
+      "id": "oryol-oblast-danger-1798578840",
+      "regionId": "oryol-oblast",
+      "regionName": "Орловская область",
+      "level": "danger",
+      "summary": "Орловская область Опасность по БПЛА повторно внимание по бпла",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-29T17:25:02Z",
-      "expiresAt": "2026-12-29T21:25:02Z"
+      "timestamp": "2026-12-29T21:14:00Z",
+      "expiresAt": "2026-12-30T01:14:00Z"
     },
     {
-      "id": "voronezh-oblast-attention-1798561539",
+      "id": "voronezh-oblast-danger-1798576402",
       "regionId": "voronezh-oblast",
       "regionName": "Воронежская область",
-      "level": "attention",
-      "summary": "Северодонецк, ЛНР пролёты БПЛА на Новоайдар(северная часть) Воронежская область, Ростовская область - внимание по БПЛА от ЛНР. 📡",
+      "level": "danger",
+      "summary": "Ростовская область Воронежская область Опасность по БПЛА от ЛНР Повторно",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-29T16:25:39Z",
-      "expiresAt": "2026-12-29T20:25:39Z"
+      "timestamp": "2026-12-29T20:33:22Z",
+      "expiresAt": "2026-12-30T00:33:22Z"
     },
     {
-      "id": "rostov-oblast-attention-1798561539",
-      "regionId": "rostov-oblast",
-      "regionName": "Ростовская область",
+      "id": "bryansk-oblast-attention-1798581469",
+      "regionId": "bryansk-oblast",
+      "regionName": "Брянская область",
       "level": "attention",
-      "summary": "Северодонецк, ЛНР пролёты БПЛА на Новоайдар(северная часть) Воронежская область, Ростовская область - внимание по БПЛА от ЛНР. 📡",
+      "summary": "Погар и район, Брянская область - пролёты БПЛА в тыл. 📡",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-29T16:25:39Z",
-      "expiresAt": "2026-12-29T20:25:39Z"
+      "timestamp": "2026-12-29T21:57:49Z",
+      "expiresAt": "2026-12-30T01:57:49Z"
+    },
+    {
+      "id": "kaluga-oblast-attention-1798573335",
+      "regionId": "kaluga-oblast",
+      "regionName": "Калужская область",
+      "level": "attention",
+      "summary": "Хвастовичский район Калужская область Фиксация БПЛА",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-29T19:42:15Z",
+      "expiresAt": "2026-12-29T23:42:15Z"
     }
   ]
 }
