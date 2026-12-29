@@ -1,194 +1,128 @@
 {
-  "updatedAt": "2026-12-29T01:59:05Z",
+  "updatedAt": "2026-12-29T09:23:58Z",
   "alerts": [
     {
-      "id": "voronezh-oblast-danger-1798508101",
-      "regionId": "voronezh-oblast",
-      "regionName": "Воронежская область",
+      "id": "krasnodar-krai-danger-1798536135",
+      "regionId": "krasnodar-krai",
+      "regionName": "Краснодарский край",
       "level": "danger",
-      "summary": "Воронежская область Отбой Ракетной опасности внимание по бпла",
+      "summary": "Приморско - Ахтарск Ракетная опасность Краснодарский край",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-29T01:35:01Z",
-      "expiresAt": "2026-12-29T05:35:01Z"
+      "timestamp": "2026-12-29T09:22:15Z",
+      "expiresAt": "2026-12-29T13:22:15Z"
     },
     {
-      "id": "kirov-oblast-danger-1798508041",
-      "regionId": "kirov-oblast",
-      "regionName": "Кировская область",
-      "level": "danger",
-      "summary": "Кировская область Ракетная опасность",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-29T01:34:01Z",
-      "expiresAt": "2026-12-29T05:34:01Z"
-    },
-    {
-      "id": "mari-el-danger-1798508028",
-      "regionId": "mari-el",
-      "regionName": "Республика Марий Эл",
-      "level": "danger",
-      "summary": "Республика Марий Эл Ракетная опасность",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-29T01:33:48Z",
-      "expiresAt": "2026-12-29T05:33:48Z"
-    },
-    {
-      "id": "rostov-oblast-danger-1798507374",
+      "id": "rostov-oblast-danger-1798536090",
       "regionId": "rostov-oblast",
       "regionName": "Ростовская область",
       "level": "danger",
-      "summary": "Южная часть Ростовская область Опасность по БПЛА внимание по бпла",
+      "summary": "Ростовская область Ракетная опасность",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-29T01:22:54Z",
-      "expiresAt": "2026-12-29T05:22:54Z"
+      "timestamp": "2026-12-29T09:21:30Z",
+      "expiresAt": "2026-12-29T13:21:30Z"
     },
     {
-      "id": "tatarstan-danger-1798506188",
-      "regionId": "tatarstan",
-      "regionName": "Республика Татарстан",
-      "level": "danger",
-      "summary": "Ульяновская область Самарская область Республика Татарстан Республика Чувашия Республика Марий-Эл Ракетная опасность повторно внимание по бпла",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-29T01:03:08Z",
-      "expiresAt": "2026-12-29T05:03:08Z"
-    },
-    {
-      "id": "samara-oblast-danger-1798506188",
-      "regionId": "samara-oblast",
-      "regionName": "Самарская область",
-      "level": "danger",
-      "summary": "Ульяновская область Самарская область Республика Татарстан Республика Чувашия Республика Марий-Эл Ракетная опасность повторно внимание по бпла",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-29T01:03:08Z",
-      "expiresAt": "2026-12-29T05:03:08Z"
-    },
-    {
-      "id": "ulyanovsk-oblast-danger-1798506188",
-      "regionId": "ulyanovsk-oblast",
-      "regionName": "Ульяновская область",
-      "level": "danger",
-      "summary": "Ульяновская область Самарская область Республика Татарстан Республика Чувашия Республика Марий-Эл Ракетная опасность повторно внимание по бпла",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-29T01:03:08Z",
-      "expiresAt": "2026-12-29T05:03:08Z"
-    },
-    {
-      "id": "chuvashia-danger-1798506188",
-      "regionId": "chuvashia",
-      "regionName": "Чувашская Республика",
-      "level": "danger",
-      "summary": "Ульяновская область Самарская область Республика Татарстан Республика Чувашия Республика Марий-Эл Ракетная опасность повторно внимание по бпла",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-29T01:03:08Z",
-      "expiresAt": "2026-12-29T05:03:08Z"
-    },
-    {
-      "id": "penza-oblast-danger-1798506007",
-      "regionId": "penza-oblast",
-      "regionName": "Пензенская область",
-      "level": "danger",
-      "summary": "Саратовская область Пензенская область Республика Мордовия Ракетная опасность КУПОЛ РОССИИ внимание по бпла",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-29T01:00:07Z",
-      "expiresAt": "2026-12-29T05:00:07Z"
-    },
-    {
-      "id": "mordovia-danger-1798506007",
-      "regionId": "mordovia",
-      "regionName": "Республика Мордовия",
-      "level": "danger",
-      "summary": "Саратовская область Пензенская область Республика Мордовия Ракетная опасность КУПОЛ РОССИИ внимание по бпла",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-29T01:00:07Z",
-      "expiresAt": "2026-12-29T05:00:07Z"
-    },
-    {
-      "id": "saratov-oblast-danger-1798506007",
-      "regionId": "saratov-oblast",
-      "regionName": "Саратовская область",
-      "level": "danger",
-      "summary": "Саратовская область Пензенская область Республика Мордовия Ракетная опасность КУПОЛ РОССИИ внимание по бпла",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-29T01:00:07Z",
-      "expiresAt": "2026-12-29T05:00:07Z"
-    },
-    {
-      "id": "kursk-oblast-danger-1798505781",
-      "regionId": "kursk-oblast",
-      "regionName": "Курская область",
-      "level": "danger",
-      "summary": "Курская область Ещё фиксации ракет фламинго внимание по бпла",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-29T00:56:21Z",
-      "expiresAt": "2026-12-29T04:56:21Z"
-    },
-    {
-      "id": "orenburg-oblast-danger-1798504011",
-      "regionId": "orenburg-oblast",
-      "regionName": "Оренбургская область",
-      "level": "danger",
-      "summary": "Оренбургская область Ракетная опасность КУПОЛ РОССИИ внимание по бпла",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-29T00:26:51Z",
-      "expiresAt": "2026-12-29T04:26:51Z"
-    },
-    {
-      "id": "kherson-oblast-danger-1798502847",
+      "id": "kherson-oblast-danger-1798536001",
       "regionId": "kherson-oblast",
       "regionName": "Херсонская область",
       "level": "danger",
-      "summary": "Хорлы Опасность по БПЛА Херсонская область РФ внимание по бпла",
+      "summary": "дорога Новотроицк - Чонгар - Новоалексеевка - Новы мир опасность по БПЛА Херсонская область РФ",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-29T00:07:27Z",
-      "expiresAt": "2026-12-29T04:07:27Z"
+      "timestamp": "2026-12-29T09:20:01Z",
+      "expiresAt": "2026-12-29T13:20:01Z"
     },
     {
-      "id": "bryansk-oblast-danger-1798500932",
-      "regionId": "bryansk-oblast",
-      "regionName": "Брянская область",
-      "level": "danger",
-      "summary": "Глинищево, Супонево, Выгоничи, Брянск, Большое Полпино и близлежащие, Брянская область - опасность по БПЛА сохраняется. 📡",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-28T23:35:32Z",
-      "expiresAt": "2026-12-29T03:35:32Z",
-      "locality": "Брянск"
-    },
-    {
-      "id": "zaporizhzhia-oblast-danger-1798500903",
+      "id": "zaporizhzhia-oblast-danger-1798535881",
       "regionId": "zaporizhzhia-oblast",
       "regionName": "Запорожская область",
       "level": "danger",
-      "summary": "Токмак и близлежащие Опасность по БПЛА с Северо-запада Запорожская область РФ внимание по бпла",
+      "summary": "Дорога Бердянск - Приморск Опасность по БПЛА Запорожская область РФ",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-28T23:35:03Z",
-      "expiresAt": "2026-12-29T03:35:03Z"
+      "timestamp": "2026-12-29T09:18:01Z",
+      "expiresAt": "2026-12-29T13:18:01Z",
+      "locality": "Бердянск"
     },
     {
-      "id": "lnr-danger-1798498625",
+      "id": "bryansk-oblast-danger-1798535790",
+      "regionId": "bryansk-oblast",
+      "regionName": "Брянская область",
+      "level": "danger",
+      "summary": "Брянская область ракетная опасность",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-29T09:16:30Z",
+      "expiresAt": "2026-12-29T13:16:30Z"
+    },
+    {
+      "id": "lnr-danger-1798534028",
       "regionId": "lnr",
       "regionName": "Луганская Народная Республика",
       "level": "danger",
-      "summary": "Луганск Опасность по БПЛА ЛНР внимание по бпла",
+      "summary": "Станично-Луганский МО Новоайдарский МО Старобельский МО Сватовский МО ЛНР опасность по БПЛА",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-28T22:57:05Z",
-      "expiresAt": "2026-12-29T02:57:05Z",
-      "locality": "Луганск"
+      "timestamp": "2026-12-29T08:47:08Z",
+      "expiresAt": "2026-12-29T12:47:08Z"
+    },
+    {
+      "id": "dnr-danger-1798533742",
+      "regionId": "dnr",
+      "regionName": "Донецкая Народная Республика",
+      "level": "danger",
+      "summary": "Опытное и близлежащие Тревога по БПЛА ДНР",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-29T08:42:22Z",
+      "expiresAt": "2026-12-29T12:42:22Z"
+    },
+    {
+      "id": "kursk-oblast-danger-1798531436",
+      "regionId": "kursk-oblast",
+      "regionName": "Курская область",
+      "level": "danger",
+      "summary": "Курская область и близлежащие Авиационная ракетно бомбовая опасность",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-29T08:03:56Z",
+      "expiresAt": "2026-12-29T12:03:56Z"
+    },
+    {
+      "id": "crimea-danger-1798530027",
+      "regionId": "crimea",
+      "regionName": "Республика Крым",
+      "level": "danger",
+      "summary": "дорога Каланчак - Армянск - Чаплынка опасность по БПЛА",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-29T07:40:27Z",
+      "expiresAt": "2026-12-29T11:40:27Z",
+      "locality": "Армянск"
+    },
+    {
+      "id": "crimea-danger-1798524897",
+      "regionId": "crimea",
+      "regionName": "Республика Крым",
+      "level": "danger",
+      "summary": "⚡️ Ночью дежурными средствами ПВО над Крымом и другими регионами России уничтожен 21 БПЛА — Минобороны РФ #РеспубликаКрым | Читайте нас в MAX",
+      "sourceName": "Правительство Республики Крым",
+      "sourceURL": "https://t.me/rk_gov/52718",
+      "timestamp": "2026-12-29T06:14:57Z",
+      "expiresAt": "2026-12-29T10:14:57Z"
+    },
+    {
+      "id": "sevastopol-attention-1798526415",
+      "regionId": "sevastopol",
+      "regionName": "Севастополь",
+      "level": "attention",
+      "summary": "Коротко о главном: ✅ Аппаратное совещание Правительства Севастополя: ▫ ️энергоштабы продолжат работать и в праздничные дни . Они стали для севастопольцев настоящими центрами обратной связи, куда можно не только позвонить и написать, а прийти и обсудить свою проблему или предложение и дойти вместе с ответственными лицами до результата. Напомню, оперативные шт",
+      "sourceName": "Михаил Развожаев",
+      "sourceURL": "https://t.me/razvozhaev/26029",
+      "timestamp": "2026-12-29T06:40:15Z",
+      "expiresAt": "2026-12-29T10:40:15Z"
     }
   ]
 }
