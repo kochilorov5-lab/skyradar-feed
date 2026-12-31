@@ -1,60 +1,17 @@
 {
-  "updatedAt": "2026-12-30T23:37:44Z",
+  "updatedAt": "2026-12-31T03:53:29Z",
   "alerts": [
     {
-      "id": "voronezh-oblast-danger-1798670886",
-      "regionId": "voronezh-oblast",
-      "regionName": "Воронежская область",
-      "level": "danger",
-      "summary": "Отбой опасности атаки БПЛА в регионе!",
-      "sourceName": "Александр Гусев",
-      "sourceURL": "https://t.me/gusev_36/8353",
-      "timestamp": "2026-12-30T22:48:06Z",
-      "expiresAt": "2026-12-31T02:48:06Z"
-    },
-    {
-      "id": "voronezh-oblast-danger-1798665564",
-      "regionId": "voronezh-oblast",
-      "regionName": "Воронежская область",
-      "level": "danger",
-      "summary": "Отмена непосредственной опасности атаки БПЛА в Воронежской агломераци! Режим опасности атаки БПЛА сохраняется на всей территории региона.",
-      "sourceName": "Александр Гусев",
-      "sourceURL": "https://t.me/gusev_36/8352",
-      "timestamp": "2026-12-30T21:19:24Z",
-      "expiresAt": "2026-12-31T01:19:24Z"
-    },
-    {
-      "id": "krasnodar-krai-danger-1798664997",
-      "regionId": "krasnodar-krai",
-      "regionName": "Краснодарский край",
-      "level": "danger",
-      "summary": "Краснодарский край Республика Адыгея Отбой опасности БПЛА Режим повышенного внимания сохраняется",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-30T21:09:57Z",
-      "expiresAt": "2026-12-31T01:09:57Z"
-    },
-    {
-      "id": "adygea-danger-1798664997",
-      "regionId": "adygea",
-      "regionName": "Республика Адыгея",
-      "level": "danger",
-      "summary": "Краснодарский край Республика Адыгея Отбой опасности БПЛА Режим повышенного внимания сохраняется",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-30T21:09:57Z",
-      "expiresAt": "2026-12-31T01:09:57Z"
-    },
-    {
-      "id": "kherson-oblast-danger-1798660392",
-      "regionId": "kherson-oblast",
-      "regionName": "Херсонская область",
-      "level": "danger",
-      "summary": "Чонгар Атамань Новый Труд и близлежащие Опасность по МРШ со сбросами Херсонская область РФ",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-30T19:53:12Z",
-      "expiresAt": "2026-12-30T23:53:12Z"
+      "id": "rostov-oblast-attention-1798688654",
+      "regionId": "rostov-oblast",
+      "regionName": "Ростовская область",
+      "level": "attention",
+      "summary": "Каменск-Шахтинский. Минувшей ночью в ходе отражения воздушной атаки на Ростовскую область БПЛА уничтожены в городе Каменске-Шахтинском и Неклиновском районе. Информация о пострадавших и разрушениях на земле не поступала. Будет уточняться. ‼️ На Дону продолжает действовать запрет на фото- и видеосъемку беспилотных атак, а также размещение такой информации в с",
+      "sourceName": "Юрий Слюсарь",
+      "sourceURL": "https://t.me/Yuri_Slusar/8388",
+      "timestamp": "2026-12-31T03:44:14Z",
+      "expiresAt": "2026-12-31T07:44:14Z",
+      "locality": "Каменск-Шахтинский"
     }
   ]
 }
