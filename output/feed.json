@@ -1,50 +1,50 @@
 {
-  "updatedAt": "2026-12-31T12:00:03Z",
+  "updatedAt": "2026-12-31T19:46:03Z",
   "alerts": [
     {
-      "id": "bryansk-oblast-danger-1798718276",
-      "regionId": "bryansk-oblast",
-      "regionName": "Брянская область",
+      "id": "belgorod-oblast-danger-1798744371",
+      "regionId": "belgorod-oblast",
+      "regionName": "Белгородская область",
       "level": "danger",
-      "summary": "Подводя итоги 2026 года, хотим выразить благодарность каждому, кто на протяжении всего этого времени оставался с нами, поддерживал нашу работу и доверял публикуемой информации. По имеющимся данным, с января по декабрь 2026 года было сбито и уничтожено: 🔻 Более 135 200 БПЛА; 🔻 150 крылатых ракет «Фламинго»; 🔻 46 крылатых ракет «Нептун»; 🔻 18 крылатых ракет St",
+      "summary": "Белгородский район опасность по БПЛА",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-31T11:57:56Z",
-      "expiresAt": "2026-12-31T15:57:56Z"
+      "timestamp": "2026-12-31T19:12:51Z",
+      "expiresAt": "2026-12-31T23:12:51Z"
     },
     {
-      "id": "zaporizhzhia-oblast-danger-1798718048",
+      "id": "lnr-danger-1798738415",
+      "regionId": "lnr",
+      "regionName": "Луганская Народная Республика",
+      "level": "danger",
+      "summary": "Новопсков и близлежащие Тревога по БПЛА сохраняется ЛНР",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2026-12-31T17:33:35Z",
+      "expiresAt": "2026-12-31T21:33:35Z"
+    },
+    {
+      "id": "zaporizhzhia-oblast-danger-1798738051",
       "regionId": "zaporizhzhia-oblast",
       "regionName": "Запорожская область",
       "level": "danger",
-      "summary": "Токмак Новомихайловка и близлежащие Опасность по БПЛА Запорожская область РФ",
+      "summary": "Трасса от Весёлое до Мелитополь Тревога по БПЛА Запорожская область РФ",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-31T11:54:08Z",
-      "expiresAt": "2026-12-31T15:54:08Z"
+      "timestamp": "2026-12-31T17:27:31Z",
+      "expiresAt": "2026-12-31T21:27:31Z",
+      "locality": "Мелитополь"
     },
     {
-      "id": "dnr-danger-1798717992",
-      "regionId": "dnr",
-      "regionName": "Донецкая Народная Республика",
+      "id": "bryansk-oblast-danger-1798737703",
+      "regionId": "bryansk-oblast",
+      "regionName": "Брянская область",
       "level": "danger",
-      "summary": "Спартак Донецкий аэропорт и близлежащие Опасность по БПЛА ДНР",
+      "summary": "Выгоничи Бежица и близлежащие Опасность по БПЛА Шарк. Брянская область",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-31T11:53:12Z",
-      "expiresAt": "2026-12-31T15:53:12Z"
-    },
-    {
-      "id": "lnr-attention-1798708613",
-      "regionId": "lnr",
-      "regionName": "Луганская Народная Республика",
-      "level": "attention",
-      "summary": "Лисичанск Северодонецк и близлежащие ЛНР внимание по БПЛА особое внимание трассы",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-31T09:16:53Z",
-      "expiresAt": "2026-12-31T13:16:53Z",
-      "locality": "Северодонецк"
+      "timestamp": "2026-12-31T17:21:43Z",
+      "expiresAt": "2026-12-31T21:21:43Z"
     }
   ]
 }
