@@ -1,39 +1,139 @@
 {
-  "updatedAt": "2027-01-01T16:37:22Z",
+  "updatedAt": "2027-01-01T22:27:31Z",
   "alerts": [
     {
-      "id": "kursk-oblast-danger-1798820993",
-      "regionId": "kursk-oblast",
-      "regionName": "Курская область",
+      "id": "dnr-danger-1798842312",
+      "regionId": "dnr",
+      "regionName": "Донецкая Народная Республика",
       "level": "danger",
-      "summary": "Большое Солдатское и близлежащие Опасность по БПЛА Курская область",
+      "summary": "Селидово и близлежащие Опасность по БПЛА ДНР",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2027-01-01T16:29:53Z",
-      "expiresAt": "2027-01-01T20:29:53Z"
+      "timestamp": "2027-01-01T22:25:12Z",
+      "expiresAt": "2027-01-02T02:25:12Z"
     },
     {
-      "id": "bryansk-oblast-danger-1798820389",
-      "regionId": "bryansk-oblast",
-      "regionName": "Брянская область",
+      "id": "belgorod-oblast-danger-1798842295",
+      "regionId": "belgorod-oblast",
+      "regionName": "Белгородская область",
       "level": "danger",
-      "summary": "От Почепа в направлении Красного Рога Брянская область опасность по БПЛА",
+      "summary": "Вейделеевский район Волоконовский район И близлежащие Тревога по БПЛА Белгородская область",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2027-01-01T16:19:49Z",
-      "expiresAt": "2027-01-01T20:19:49Z",
-      "locality": "Почеп"
+      "timestamp": "2027-01-01T22:24:55Z",
+      "expiresAt": "2027-01-02T02:24:55Z"
     },
     {
-      "id": "lnr-danger-1798816604",
+      "id": "lnr-danger-1798841945",
       "regionId": "lnr",
       "regionName": "Луганская Народная Республика",
       "level": "danger",
-      "summary": "Трасса Старобельск - Новоайдар Опасность по БПЛА Рубака ЛНР",
+      "summary": "Старобельск Бугаевка Новопсков Тревога по БПЛА ЛНР",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2027-01-01T15:16:44Z",
-      "expiresAt": "2027-01-01T19:16:44Z"
+      "timestamp": "2027-01-01T22:19:05Z",
+      "expiresAt": "2027-01-02T02:19:05Z"
+    },
+    {
+      "id": "kherson-oblast-danger-1798841892",
+      "regionId": "kherson-oblast",
+      "regionName": "Херсонская область",
+      "level": "danger",
+      "summary": "Скадовск Скадовский район Опасность по БПЛА Херсонская область РФ",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2027-01-01T22:18:12Z",
+      "expiresAt": "2027-01-02T02:18:12Z",
+      "locality": "Скадовск"
+    },
+    {
+      "id": "voronezh-oblast-danger-1798841837",
+      "regionId": "voronezh-oblast",
+      "regionName": "Воронежская область",
+      "level": "danger",
+      "summary": "Воронежская область Опасность по БПЛА от ЛНР",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2027-01-01T22:17:17Z",
+      "expiresAt": "2027-01-02T02:17:17Z"
+    },
+    {
+      "id": "zaporizhzhia-oblast-danger-1798841419",
+      "regionId": "zaporizhzhia-oblast",
+      "regionName": "Запорожская область",
+      "level": "danger",
+      "summary": "Херсонская область РФ Запорожская область РФ Опасность по БПЛА",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2027-01-01T22:10:19Z",
+      "expiresAt": "2027-01-02T02:10:19Z"
+    },
+    {
+      "id": "kursk-oblast-danger-1798841131",
+      "regionId": "kursk-oblast",
+      "regionName": "Курская область",
+      "level": "danger",
+      "summary": "Курская область и близлежащие Авиационная ракетно бомбовая опасность",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2027-01-01T22:05:31Z",
+      "expiresAt": "2027-01-02T02:05:31Z"
+    },
+    {
+      "id": "bryansk-oblast-danger-1798839281",
+      "regionId": "bryansk-oblast",
+      "regionName": "Брянская область",
+      "level": "danger",
+      "summary": "Трубчевск и район, Брянская область - опасность по БПЛА. 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2027-01-01T21:34:41Z",
+      "expiresAt": "2027-01-02T01:34:41Z",
+      "locality": "Трубчевск"
+    },
+    {
+      "id": "crimea-danger-1798836400",
+      "regionId": "crimea",
+      "regionName": "Республика Крым",
+      "level": "danger",
+      "summary": "Стерегущее и и близлежащие Опасность по МРШ со сбросами Республика Крым",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2027-01-01T20:46:40Z",
+      "expiresAt": "2027-01-02T00:46:40Z"
+    },
+    {
+      "id": "oryol-oblast-attention-1798836930",
+      "regionId": "oryol-oblast",
+      "regionName": "Орловская область",
+      "level": "attention",
+      "summary": "Кромской район Орловская область Фиксация БПЛА",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2027-01-01T20:55:30Z",
+      "expiresAt": "2027-01-02T00:55:30Z"
+    },
+    {
+      "id": "kaluga-oblast-attention-1798836492",
+      "regionId": "kaluga-oblast",
+      "regionName": "Калужская область",
+      "level": "attention",
+      "summary": "Калужская область Смоленская область Внимание по БПЛА от Брянской области",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2027-01-01T20:48:12Z",
+      "expiresAt": "2027-01-02T00:48:12Z"
+    },
+    {
+      "id": "smolensk-oblast-attention-1798836492",
+      "regionId": "smolensk-oblast",
+      "regionName": "Смоленская область",
+      "level": "attention",
+      "summary": "Калужская область Смоленская область Внимание по БПЛА от Брянской области",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2027-01-01T20:48:12Z",
+      "expiresAt": "2027-01-02T00:48:12Z"
     }
   ]
 }
