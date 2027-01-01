@@ -1,16 +1,39 @@
 {
-  "updatedAt": "2027-01-01T00:58:47Z",
+  "updatedAt": "2027-01-01T08:03:11Z",
   "alerts": [
     {
-      "id": "lnr-danger-1798758094",
-      "regionId": "lnr",
-      "regionName": "Луганская Народная Республика",
+      "id": "dnr-danger-1798789339",
+      "regionId": "dnr",
+      "regionName": "Донецкая Народная Республика",
       "level": "danger",
-      "summary": "Белолуцк и близлежащие Опасность по БПЛА на электротяге ЛНР",
+      "summary": "Верхнеторецкое и близлежащие ДНР опасность по БПЛА",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-31T23:01:34Z",
-      "expiresAt": "2027-01-01T03:01:34Z"
+      "timestamp": "2027-01-01T07:42:19Z",
+      "expiresAt": "2027-01-01T11:42:19Z"
+    },
+    {
+      "id": "belgorod-oblast-danger-1798788388",
+      "regionId": "belgorod-oblast",
+      "regionName": "Белгородская область",
+      "level": "danger",
+      "summary": "Корочанский район Белгородская область опасность по БПЛА",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2027-01-01T07:26:28Z",
+      "expiresAt": "2027-01-01T11:26:28Z"
+    },
+    {
+      "id": "zaporizhzhia-oblast-danger-1798776545",
+      "regionId": "zaporizhzhia-oblast",
+      "regionName": "Запорожская область",
+      "level": "danger",
+      "summary": "Опасность по БПЛА и ФПВ на участке трассы Р-280 Акимовка- Мелитополь, Мелитополь-Владимировка, Владимировка-Приморск, Приморск-Бердянск, Бердянск-Червоное Поле . Запорожская область РФ",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2027-01-01T04:09:05Z",
+      "expiresAt": "2027-01-01T08:09:05Z",
+      "locality": "Мелитополь, Бердянск"
     }
   ]
 }
