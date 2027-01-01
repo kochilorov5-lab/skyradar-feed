@@ -1,39 +1,39 @@
 {
-  "updatedAt": "2027-01-01T08:03:11Z",
+  "updatedAt": "2027-01-01T16:37:22Z",
   "alerts": [
     {
-      "id": "dnr-danger-1798789339",
-      "regionId": "dnr",
-      "regionName": "Донецкая Народная Республика",
+      "id": "kursk-oblast-danger-1798820993",
+      "regionId": "kursk-oblast",
+      "regionName": "Курская область",
       "level": "danger",
-      "summary": "Верхнеторецкое и близлежащие ДНР опасность по БПЛА",
+      "summary": "Большое Солдатское и близлежащие Опасность по БПЛА Курская область",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2027-01-01T07:42:19Z",
-      "expiresAt": "2027-01-01T11:42:19Z"
+      "timestamp": "2027-01-01T16:29:53Z",
+      "expiresAt": "2027-01-01T20:29:53Z"
     },
     {
-      "id": "belgorod-oblast-danger-1798788388",
-      "regionId": "belgorod-oblast",
-      "regionName": "Белгородская область",
+      "id": "bryansk-oblast-danger-1798820389",
+      "regionId": "bryansk-oblast",
+      "regionName": "Брянская область",
       "level": "danger",
-      "summary": "Корочанский район Белгородская область опасность по БПЛА",
+      "summary": "От Почепа в направлении Красного Рога Брянская область опасность по БПЛА",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2027-01-01T07:26:28Z",
-      "expiresAt": "2027-01-01T11:26:28Z"
+      "timestamp": "2027-01-01T16:19:49Z",
+      "expiresAt": "2027-01-01T20:19:49Z",
+      "locality": "Почеп"
     },
     {
-      "id": "zaporizhzhia-oblast-danger-1798776545",
-      "regionId": "zaporizhzhia-oblast",
-      "regionName": "Запорожская область",
+      "id": "lnr-danger-1798816604",
+      "regionId": "lnr",
+      "regionName": "Луганская Народная Республика",
       "level": "danger",
-      "summary": "Опасность по БПЛА и ФПВ на участке трассы Р-280 Акимовка- Мелитополь, Мелитополь-Владимировка, Владимировка-Приморск, Приморск-Бердянск, Бердянск-Червоное Поле . Запорожская область РФ",
+      "summary": "Трасса Старобельск - Новоайдар Опасность по БПЛА Рубака ЛНР",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2027-01-01T04:09:05Z",
-      "expiresAt": "2027-01-01T08:09:05Z",
-      "locality": "Мелитополь, Бердянск"
+      "timestamp": "2027-01-01T15:16:44Z",
+      "expiresAt": "2027-01-01T19:16:44Z"
     }
   ]
 }
