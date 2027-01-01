@@ -1,50 +1,16 @@
 {
-  "updatedAt": "2026-12-31T19:46:03Z",
+  "updatedAt": "2027-01-01T00:58:47Z",
   "alerts": [
     {
-      "id": "belgorod-oblast-danger-1798744371",
-      "regionId": "belgorod-oblast",
-      "regionName": "Белгородская область",
-      "level": "danger",
-      "summary": "Белгородский район опасность по БПЛА",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-31T19:12:51Z",
-      "expiresAt": "2026-12-31T23:12:51Z"
-    },
-    {
-      "id": "lnr-danger-1798738415",
+      "id": "lnr-danger-1798758094",
       "regionId": "lnr",
       "regionName": "Луганская Народная Республика",
       "level": "danger",
-      "summary": "Новопсков и близлежащие Тревога по БПЛА сохраняется ЛНР",
+      "summary": "Белолуцк и близлежащие Опасность по БПЛА на электротяге ЛНР",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-31T17:33:35Z",
-      "expiresAt": "2026-12-31T21:33:35Z"
-    },
-    {
-      "id": "zaporizhzhia-oblast-danger-1798738051",
-      "regionId": "zaporizhzhia-oblast",
-      "regionName": "Запорожская область",
-      "level": "danger",
-      "summary": "Трасса от Весёлое до Мелитополь Тревога по БПЛА Запорожская область РФ",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-31T17:27:31Z",
-      "expiresAt": "2026-12-31T21:27:31Z",
-      "locality": "Мелитополь"
-    },
-    {
-      "id": "bryansk-oblast-danger-1798737703",
-      "regionId": "bryansk-oblast",
-      "regionName": "Брянская область",
-      "level": "danger",
-      "summary": "Выгоничи Бежица и близлежащие Опасность по БПЛА Шарк. Брянская область",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2026-12-31T17:21:43Z",
-      "expiresAt": "2026-12-31T21:21:43Z"
+      "timestamp": "2026-12-31T23:01:34Z",
+      "expiresAt": "2027-01-01T03:01:34Z"
     }
   ]
 }
