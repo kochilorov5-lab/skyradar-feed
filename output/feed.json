@@ -1,94 +1,61 @@
 {
-  "updatedAt": "2027-01-02T10:01:14Z",
+  "updatedAt": "2027-01-02T16:53:21Z",
   "alerts": [
     {
-      "id": "crimea-danger-1798883997",
-      "regionId": "crimea",
-      "regionName": "Республика Крым",
+      "id": "voronezh-oblast-danger-1798907474",
+      "regionId": "voronezh-oblast",
+      "regionName": "Воронежская область",
       "level": "danger",
-      "summary": "На территории Крыма действует запрет на распространение фото- и видеоматериалов, географических координат и иных данных о работе систем противовоздушной обороны, последствиях применения беспилотных летательных аппаратов и других чрезвычайных происшествиях 📝 Соответствующий указ принят с целью обеспечения общественной безопасности, охраны военных, важных госу",
-      "sourceName": "Правительство Республики Крым",
-      "sourceURL": "https://t.me/rk_gov/52855",
-      "timestamp": "2027-01-02T09:59:57Z",
-      "expiresAt": "2027-01-02T13:59:57Z"
+      "summary": "Отбой опасности атаки БПЛА в регионе!",
+      "sourceName": "Александр Гусев",
+      "sourceURL": "https://t.me/gusev_36/8367",
+      "timestamp": "2027-01-02T16:31:14Z",
+      "expiresAt": "2027-01-02T20:31:14Z"
     },
     {
-      "id": "kherson-oblast-danger-1798883964",
+      "id": "kherson-oblast-danger-1798905122",
       "regionId": "kherson-oblast",
       "regionName": "Херсонская область",
       "level": "danger",
-      "summary": "Трасса Бехтери-Хорлы Тревога по БПЛА Хорнет Херсонская область РФ",
+      "summary": "Скадовск Скадовский район Опасность по БПЛА с севера Херсонская область РФ",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2027-01-02T09:59:24Z",
-      "expiresAt": "2027-01-02T13:59:24Z"
+      "timestamp": "2027-01-02T15:52:02Z",
+      "expiresAt": "2027-01-02T19:52:02Z",
+      "locality": "Скадовск"
     },
     {
-      "id": "dnr-danger-1798883340",
-      "regionId": "dnr",
-      "regionName": "Донецкая Народная Республика",
-      "level": "danger",
-      "summary": "Донецкий аэропорт Спартак и близлежащие Опасность по БПЛА ДНР",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2027-01-02T09:49:00Z",
-      "expiresAt": "2027-01-02T13:49:00Z"
-    },
-    {
-      "id": "lnr-danger-1798882136",
-      "regionId": "lnr",
-      "regionName": "Луганская Народная Республика",
-      "level": "danger",
-      "summary": "Трасса Луганск-Алчевск Опасность по БПЛА ЛНР",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2027-01-02T09:28:56Z",
-      "expiresAt": "2027-01-02T13:28:56Z",
-      "locality": "Луганск, Алчевск"
-    },
-    {
-      "id": "belgorod-oblast-danger-1798880860",
-      "regionId": "belgorod-oblast",
-      "regionName": "Белгородская область",
-      "level": "danger",
-      "summary": "Белгородский МО Опасность по БПЛА повторно Белгородская область",
-      "sourceName": "radar-map.ru",
-      "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2027-01-02T09:07:40Z",
-      "expiresAt": "2027-01-02T13:07:40Z"
-    },
-    {
-      "id": "zaporizhzhia-oblast-danger-1798878372",
+      "id": "zaporizhzhia-oblast-danger-1798902734",
       "regionId": "zaporizhzhia-oblast",
       "regionName": "Запорожская область",
       "level": "danger",
-      "summary": "Трасса Новоукраинка- Куйбышево Опасность по БПЛА Запорожская область РФ",
+      "summary": "Трасса Акимовка Приазовсокое Опасность по БПЛА Запорожская область РФ",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2027-01-02T08:26:12Z",
-      "expiresAt": "2027-01-02T12:26:12Z"
+      "timestamp": "2027-01-02T15:12:14Z",
+      "expiresAt": "2027-01-02T19:12:14Z"
     },
     {
-      "id": "crimea-danger-1798873816",
-      "regionId": "crimea",
-      "regionName": "Республика Крым",
+      "id": "dnr-danger-1798900436",
+      "regionId": "dnr",
+      "regionName": "Донецкая Народная Республика",
       "level": "danger",
-      "summary": "⚡️ Ночью дежурными средствами ПВО над Крымом, Черным и морем и регионами России уничтожен 91 БПЛА — Минобороны РФ #РеспубликаКрым | Читайте нас в MAX",
-      "sourceName": "Правительство Республики Крым",
-      "sourceURL": "https://t.me/rk_gov/52849",
-      "timestamp": "2027-01-02T07:10:16Z",
-      "expiresAt": "2027-01-02T11:10:16Z"
-    },
-    {
-      "id": "bryansk-oblast-attention-1798879959",
-      "regionId": "bryansk-oblast",
-      "regionName": "Брянская область",
-      "level": "attention",
-      "summary": "Жирятино Брянская обл фиксация бпла в направлении Сеща Брянская область",
+      "summary": "Селидово и близлежащие Опасность по БПЛА ДНР",
       "sourceName": "radar-map.ru",
       "sourceURL": "https://radar-map.ru/",
-      "timestamp": "2027-01-02T08:52:39Z",
-      "expiresAt": "2027-01-02T12:52:39Z"
+      "timestamp": "2027-01-02T14:33:56Z",
+      "expiresAt": "2027-01-02T18:33:56Z"
+    },
+    {
+      "id": "lnr-danger-1798898918",
+      "regionId": "lnr",
+      "regionName": "Луганская Народная Республика",
+      "level": "danger",
+      "summary": "Опасность по БПЛА со стороны северной части ЛНР. 📡",
+      "sourceName": "radar-map.ru",
+      "sourceURL": "https://radar-map.ru/",
+      "timestamp": "2027-01-02T14:08:38Z",
+      "expiresAt": "2027-01-02T18:08:38Z"
     }
   ]
 }
